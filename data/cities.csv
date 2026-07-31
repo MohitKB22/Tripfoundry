@@ -1,0 +1,212 @@
+city_id,country_id,name,latitude,longitude,tagline,tags,best_months,is_primary,rating,avg_stay_nights,popularity
+india-new-delhi,india,New Delhi,28.6139,77.209,Mughal monuments and the country's best street food,heritage|food|shopping,10|11|2|3,1,4.9,2,82.0
+india-goa,india,Goa,15.2993,74.124,"Portuguese churches, beach shacks and susegad afternoons",beach|nightlife|relax,11|12|1|2,0,4.7,3,80.7
+india-jaipur,india,Jaipur,26.9124,75.7873,"The Pink City of forts, palaces and block-printing",heritage|shopping|photography,10|11|12|2,0,4.2,2,80.9
+india-manali,india,Manali,32.2396,77.1887,"Himalayan base camp for snow, treks and Old Manali cafés",mountains|snow|adventure,3|4|5|12|1,0,4.7,3,60.5
+india-kochi,india,Kochi,9.9312,76.2673,"Chinese fishing nets, backwaters and Kerala spice trade history",backwaters|food|heritage,11|12|1|2,0,4.2,3,98.5
+india-udaipur,india,Udaipur,24.5854,73.7125,Lake palaces and the most romantic sunsets in Rajasthan,romance|heritage|lakes,10|11|2|3,0,4.8,2,76.2
+india-rishikesh,india,Rishikesh,30.0869,78.2676,Yoga capital on the Ganges with white-water rafting,spiritual|adventure|wellness,9|10|2|3,0,4.1,3,85.3
+india-leh,india,Leh,34.1526,77.5771,"High-altitude desert, monasteries and the Khardung La pass",mountains|adventure|roadtrip,6|7|8|9,0,4.7,4,66.3
+thailand-bangkok,thailand,Bangkok,13.7563,100.5018,"Grand Palace, rooftop bars and 24-hour street kitchens",cities|food|nightlife,11|12|1|2,1,4.9,2,55.1
+thailand-chiang-mai,thailand,Chiang Mai,18.7883,98.9853,"Old-city temples, ethical elephant sanctuaries and cooking schools",culture|nature|food,11|12|1|2,0,4.8,2,83.1
+thailand-phuket,thailand,Phuket,7.8804,98.3923,"Andaman beaches, island-hopping and Old Town shophouses",beach|islands|nightlife,11|12|1|2|3,0,4.4,4,75.0
+thailand-krabi,thailand,Krabi,8.0863,98.9063,"Limestone karsts, Railay climbing and long-tail boat coves",beach|climbing|islands,11|12|1|2|3,0,4.4,2,67.6
+thailand-koh-samui,thailand,Koh Samui,9.512,100.0136,"Palm-fringed bays, wellness retreats and full-moon proximity",beach|wellness|relax,1|2|3|7|8,0,4.5,3,79.2
+thailand-ayutthaya,thailand,Ayutthaya,14.3532,100.5689,"Ruined capital of a 400-year kingdom, one hour from Bangkok",history|ruins|daytrip,11|12|1|2,0,4.2,3,90.9
+indonesia-bali-seminyak,indonesia,Bali (Seminyak),-8.6913,115.1683,"Beach clubs, boutique surf and sunset dining",beach|nightlife|surf,4|5|6|9,1,4.9,3,95.0
+indonesia-ubud,indonesia,Ubud,-8.5069,115.2625,"Rice terraces, monkey forest and Bali's wellness heartland",wellness|nature|culture,4|5|6|9,0,4.4,4,83.8
+indonesia-jakarta,indonesia,Jakarta,-6.2088,106.8456,"Megacity of malls, museums and Betawi food streets",cities|shopping|food,5|6|7|8,0,4.8,4,93.3
+indonesia-yogyakarta,indonesia,Yogyakarta,-7.7956,110.3695,"Gateway to Borobudur and Prambanan, plus batik workshops",culture|ruins|art,5|6|7|8,0,4.4,4,85.6
+indonesia-labuan-bajo,indonesia,Labuan Bajo,-8.4964,119.8877,Launch point for Komodo dragons and Pink Beach,diving|islands|wildlife,4|5|6|9,0,4.4,2,77.3
+indonesia-lombok,indonesia,Lombok,-8.65,116.3249,Rinjani volcano treks and the quieter Gili islands,volcano|beach|surf,5|6|7|8,0,4.8,4,94.3
+japan-tokyo,japan,Tokyo,35.6762,139.6503,"Neon districts, 200+ Michelin stars and pristine transit",cities|food|shopping,3|4|10|11,1,4.2,2,98.0
+japan-kyoto,japan,Kyoto,35.0116,135.7681,"1,600 temples, geisha districts and bamboo groves",culture|temples|autumn,3|4|11,0,4.4,4,79.6
+japan-osaka,japan,Osaka,34.6937,135.5023,"Japan's kitchen — takoyaki, okonomiyaki and Dotonbori",food|nightlife|cities,3|4|10|11,0,4.4,3,88.6
+japan-hakone,japan,Hakone,35.2324,139.1069,Onsen ryokans with Mount Fuji views and open-air art,onsen|nature|scenic,4|5|10|11,0,4.6,2,94.3
+japan-sapporo,japan,Sapporo,43.0618,141.3545,"Powder-snow gateway, snow festival and miso ramen",snow|food|winter,12|1|2,0,4.9,2,77.8
+japan-hiroshima,japan,Hiroshima,34.3853,132.4553,Peace Memorial and the floating torii of Miyajima,history|culture|coast,4|5|10|11,0,4.9,2,75.5
+singapore-marina-bay,singapore,Marina Bay,1.283,103.8607,"Gardens by the Bay, the Sands skypark and light shows",architecture|family|nightlife,2|3|7|8,1,4.7,4,99.3
+singapore-sentosa,singapore,Sentosa,1.2494,103.8303,"Island resorts, Universal Studios and beach clubs",family|beach|theme-parks,2|3|6|7,0,4.4,3,76.0
+singapore-chinatown,singapore,Chinatown,1.2838,103.8437,Hawker centres with Michelin stars and heritage shophouses,food|heritage|shopping,2|3|7|8,0,4.3,3,61.9
+singapore-orchard-road,singapore,Orchard Road,1.3048,103.8318,Two kilometres of continuous shopping,shopping|cities|luxury,6|7|11|12,0,4.1,2,87.8
+uae-dubai,uae,Dubai,25.2048,55.2708,"Burj Khalifa, desert safaris and the world's largest mall",luxury|shopping|desert,11|12|1|2|3,1,4.4,3,61.8
+uae-abu-dhabi,uae,Abu Dhabi,24.4539,54.3773,"Sheikh Zayed Mosque, Louvre Abu Dhabi and F1 at Yas",culture|architecture|family,11|12|1|2|3,0,4.5,4,79.2
+uae-sharjah,uae,Sharjah,25.3463,55.4209,The emirates' cultural capital — museums and old souks,culture|museums|value,11|12|1|2,0,4.7,2,63.7
+uae-ras-al-khaimah,uae,Ras Al Khaimah,25.7895,55.9432,"Jebel Jais mountain, the world's longest zipline",adventure|mountains|beach,11|12|1|2|3,0,4.6,3,93.4
+france-paris,france,Paris,48.8566,2.3522,"The Louvre, Left Bank cafés and the Eiffel Tower at night",art|romance|food,4|5|6|9|10,1,4.1,4,68.3
+france-nice,france,Nice,43.7102,7.262,Promenade des Anglais and a base for the whole Riviera,beach|coast|art,5|6|9|10,0,4.3,3,68.1
+france-lyon,france,Lyon,45.764,4.8357,France's gastronomic capital and Roman amphitheatres,food|wine|history,5|6|9|10,0,4.2,3,63.3
+france-chamonix,france,Chamonix,45.9237,6.8694,"Mont Blanc, the Aiguille du Midi cable car and off-piste skiing",mountains|snow|hiking,1|2|7|8,0,4.4,4,81.2
+france-bordeaux,france,Bordeaux,44.8378,-0.5792,"Wine country, 18th-century stone and the Cité du Vin",wine|food|architecture,5|6|9|10,0,4.2,4,65.6
+france-provence-avignon,france,Provence (Avignon),43.9493,4.8055,"Lavender fields, papal palaces and hilltop villages",scenic|wine|photography,6|7,0,4.1,2,84.6
+italy-rome,italy,Rome,41.9028,12.4964,"The Colosseum, the Vatican and carbonara done right",history|art|food,4|5|9|10,1,4.9,2,90.5
+italy-venice,italy,Venice,45.4408,12.3155,"Canals, Cannaregio bacari and the Doge's Palace",romance|art|canals,4|5|9|10,0,4.8,3,79.4
+italy-florence,italy,Florence,43.7696,11.2558,Renaissance in one square mile plus Tuscan day trips,art|wine|history,4|5|9|10,0,4.7,3,88.5
+italy-amalfi-coast,italy,Amalfi Coast,40.634,14.6027,Cliffside lemon groves and the Path of the Gods,coast|scenic|romance,5|6|9,0,4.7,2,60.6
+italy-milan,italy,Milan,45.4642,9.19,"Fashion, the Duomo and the Last Supper",shopping|design|cities,4|5|9|10,0,4.6,2,81.0
+italy-cinque-terre,italy,Cinque Terre,44.1461,9.6439,Five pastel villages linked by clifftop trails,coast|hiking|scenic,5|6|9,0,4.3,2,72.3
+spain-barcelona,spain,Barcelona,41.3851,2.1734,"Sagrada Família, Gothic Quarter tapas and city beaches",architecture|beach|food,4|5|6|9|10,1,4.9,4,73.0
+spain-madrid,spain,Madrid,40.4168,-3.7038,"The Prado, Retiro Park and Spain's late-night rhythm",art|nightlife|food,4|5|9|10,0,4.6,4,71.4
+spain-seville,spain,Seville,37.3891,-5.9845,"Flamenco, the Alcázar and orange-tree streets",culture|history|food,3|4|10|11,0,4.5,4,94.2
+spain-granada,spain,Granada,37.1773,-3.5986,"The Alhambra, free tapas and the Sierra Nevada behind it",history|value|mountains,4|5|9|10,0,4.4,3,87.3
+spain-ibiza,spain,Ibiza,38.9067,1.4206,"Superclubs by night, hidden calas by day",nightlife|beach|islands,6|7|8|9,0,4.8,3,89.1
+spain-san-sebastian,spain,San Sebastián,43.3183,-1.9812,Pintxos bars and three Michelin-three-star restaurants,food|beach|wine,6|7|8|9,0,4.8,4,59.2
+uk-london,uk,London,51.5074,-0.1278,"Free national museums, West End theatre and market food",museums|theatre|shopping,5|6|7|9,1,4.5,3,69.7
+uk-edinburgh,uk,Edinburgh,55.9533,-3.1883,"Castle rock, Arthur's Seat and the world's biggest arts festival",history|festival|scenic,5|6|8|9,0,4.3,3,89.4
+uk-scottish-highlands,uk,Scottish Highlands,57.12,-4.71,"Glencoe, Skye and single-track roads through empty glens",nature|roadtrip|hiking,5|6|7|9,0,4.9,4,84.0
+uk-bath,uk,Bath,51.3811,-2.359,Roman baths and honey-coloured Georgian crescents,history|spa|architecture,5|6|9,0,4.4,3,65.4
+uk-cotswolds,uk,Cotswolds,51.833,-1.8433,Chocolate-box villages and country pubs with rooms,countryside|scenic|relax,5|6|7|9,0,4.7,2,78.6
+switzerland-zermatt,switzerland,Zermatt,46.0207,7.7491,"Car-free village under the Matterhorn, skiing year-round",mountains|snow|scenic,1|2|7|8|12,1,4.7,4,59.0
+switzerland-interlaken,switzerland,Interlaken,46.6863,7.8632,"Paragliding between two lakes, gateway to the Jungfrau",adventure|lakes|mountains,6|7|8|9,0,4.2,3,59.7
+switzerland-lucerne,switzerland,Lucerne,47.0502,8.3093,"Chapel Bridge, Mount Pilatus and the prettiest old town",scenic|lakes|history,5|6|7|9,0,4.4,4,71.6
+switzerland-zurich,switzerland,Zurich,47.3769,8.5417,Lakefront finance capital with a strong art and club scene,cities|shopping|art,6|7|8|12,0,4.8,3,59.2
+switzerland-grindelwald,switzerland,Grindelwald,46.6242,8.0414,"Eiger north face, First cliff walk and alpine meadows",mountains|hiking|snow,6|7|8|1|2,0,4.6,4,82.3
+switzerland-geneva,switzerland,Geneva,46.2044,6.1432,"Jet d'Eau, watchmaking and the French Alps next door",cities|luxury|lakes,5|6|9,0,4.2,2,71.4
+greece-santorini,greece,Santorini,36.3932,25.4615,"Caldera sunsets, blue domes and volcanic black-sand beaches",romance|islands|scenic,5|6|9|10,1,4.9,3,88.2
+greece-athens,greece,Athens,37.9838,23.7275,The Acropolis above a city of rooftop bars and ruins,history|food|cities,4|5|9|10,0,4.7,2,91.6
+greece-mykonos,greece,Mykonos,37.4467,25.3289,"Whitewashed lanes, windmills and Europe's beach-club circuit",nightlife|beach|luxury,6|7|8|9,0,4.9,3,58.5
+greece-crete,greece,Crete,35.2401,24.8093,"Samaria Gorge, Minoan palaces and the pink sand of Elafonissi",beach|hiking|history,5|6|9|10,0,4.2,2,98.7
+greece-rhodes,greece,Rhodes,36.4341,28.2176,A walled medieval city that's still lived in,history|beach|value,5|6|9|10,0,4.9,2,79.2
+turkey-istanbul,turkey,Istanbul,41.0082,28.9784,"Hagia Sophia, the Grand Bazaar and Bosphorus ferries",history|food|bazaar,4|5|9|10,1,4.9,4,88.6
+turkey-cappadocia,turkey,Cappadocia,38.6431,34.8289,Hot-air balloons over fairy chimneys and cave hotels,balloon|scenic|unique,4|5|6|9|10,0,4.5,4,88.0
+turkey-antalya,turkey,Antalya,36.8969,30.7133,"Turquoise coast, Roman harbours and all-inclusive resorts",beach|history|family,5|6|9|10,0,4.5,3,65.4
+turkey-pamukkale,turkey,Pamukkale,37.9203,29.1206,White travertine terraces above the ruins of Hierapolis,unique|history|spa,4|5|9|10,0,4.2,2,73.0
+turkey-fethiye,turkey,Fethiye,36.621,29.1164,"Blue-cruise gulets, Ölüdeniz lagoon and Lycian Way trailheads",sailing|beach|hiking,5|6|9|10,0,4.3,4,60.1
+portugal-lisbon,portugal,Lisbon,38.7223,-9.1393,"Tram 28, miradouros, pastéis de nata and fado in Alfama",cities|food|value,4|5|6|9|10,1,4.8,3,75.9
+portugal-porto,portugal,Porto,41.1579,-8.6291,Port lodges across the Douro and blue-tiled churches,wine|food|scenic,5|6|9|10,0,4.8,2,91.4
+portugal-algarve-lagos,portugal,Algarve (Lagos),37.1028,-8.6742,"Golden sea cliffs, grottoes and 300 days of sun",beach|coast|surf,5|6|9|10,0,4.8,4,98.6
+portugal-madeira,portugal,Madeira,32.7607,-16.9595,"Levada walks, laurel forest and year-round spring",hiking|nature|scenic,4|5|6|9|10,0,4.5,3,98.3
+portugal-sintra,portugal,Sintra,38.7979,-9.3907,Pena Palace and romantic estates in a misty hill forest,heritage|daytrip|scenic,4|5|9|10,0,4.7,2,92.7
+germany-berlin,germany,Berlin,52.52,13.405,"Cold War history, Museum Island and legendary nightlife",history|nightlife|art,5|6|7|9|12,1,4.4,3,82.9
+germany-munich,germany,Munich,48.1351,11.582,"Beer gardens, BMW Welt and Alpine day trips",beer|culture|mountains,5|6|9|10|12,0,4.4,2,69.0
+germany-neuschwanstein-fussen,germany,Neuschwanstein (Füssen),47.5576,10.7498,"The castle that inspired Disney, in Bavarian foothills",castles|scenic|daytrip,5|6|9|10,0,4.7,4,97.7
+germany-hamburg,germany,Hamburg,53.5511,9.9937,"Europe's second-largest port, Elbphilharmonie and Reeperbahn",cities|music|harbour,5|6|7|8,0,4.6,4,86.1
+germany-black-forest,germany,Black Forest,48.25,8.25,"Cuckoo clocks, spa towns and dense hiking trails",nature|hiking|spa,5|6|7|9,0,4.9,4,88.1
+netherlands-amsterdam,netherlands,Amsterdam,52.3676,4.9041,"Canal-ring cycling, Rijksmuseum and Anne Frank House",canals|art|cycling,4|5|6|7,1,4.9,4,89.7
+netherlands-keukenhof-lisse,netherlands,Keukenhof (Lisse),52.2697,4.5461,"Seven million tulip bulbs, eight weeks a year",tulips|spring|photography,4|5,0,4.6,2,84.0
+netherlands-rotterdam,netherlands,Rotterdam,51.9244,4.4777,Post-war architecture playground and the Markthal,architecture|design|food,5|6|7|8,0,4.9,4,86.0
+netherlands-utrecht,netherlands,Utrecht,52.0907,5.1214,"Wharf cellars, canal cafés and a student-city buzz",canals|value|food,5|6|7|8,0,4.7,3,90.0
+netherlands-giethoorn,netherlands,Giethoorn,52.7386,6.0781,A village with canals instead of roads,scenic|unique|relax,5|6|7|8,0,4.3,2,63.4
+usa-new-york-city,usa,New York City,40.7128,-74.006,"Broadway, the Met, Central Park and every cuisine on earth",cities|theatre|food,4|5|9|10|12,1,4.2,3,96.4
+usa-san-francisco,usa,San Francisco,37.7749,-122.4194,"Golden Gate, Alcatraz and the road to wine country",cities|coast|tech,5|9|10,0,4.3,2,59.9
+usa-las-vegas,usa,Las Vegas,36.1699,-115.1398,"Residency shows, buffets and a base for three national parks",nightlife|shows|desert,3|4|10|11,0,4.6,3,70.6
+usa-orlando,usa,Orlando,28.5383,-81.3792,"Walt Disney World, Universal and the theme-park capital",theme-parks|family|shopping,2|3|4|10|11,0,4.9,2,97.0
+usa-grand-canyon,usa,Grand Canyon,36.1069,-112.1129,"A mile deep, 446 km long, best at sunrise from the South Rim",national-parks|hiking|scenic,4|5|9|10,0,4.2,2,85.6
+usa-hawaii-maui,usa,Hawaii (Maui),20.7984,-156.3319,"Road to Hana, Haleakalā sunrise and humpback season",beach|volcano|surf,4|5|9|10,0,4.5,4,95.5
+canada-banff,canada,Banff,51.1784,-115.5708,"Lake Louise, Moraine Lake and the Icefields Parkway",mountains|lakes|hiking,6|7|8|9,1,4.6,3,89.8
+canada-vancouver,canada,Vancouver,49.2827,-123.1207,"Ocean, mountains and Stanley Park inside one city",cities|nature|food,6|7|8|9,0,4.6,3,60.4
+canada-toronto,canada,Toronto,43.6532,-79.3832,"CN Tower, Niagara day trips and a genuinely global food scene",cities|food|family,5|6|7|9,0,4.8,2,96.8
+canada-quebec-city,canada,Quebec City,46.8139,-71.208,A walled French old town and Europe's closest North American twin,history|winter|romance,6|7|9|12|2,0,4.3,2,86.4
+canada-whistler,canada,Whistler,50.1163,-122.9574,North America's largest ski resort and summer bike park,snow|adventure|mountains,12|1|2|7|8,0,4.6,4,70.1
+mexico-cancun,mexico,Cancún,21.1619,-86.8515,All-inclusive Caribbean coast and a base for Chichén Itzá,beach|family|nightlife,12|1|2|3|4,1,4.4,3,85.6
+mexico-tulum,mexico,Tulum,20.2114,-87.4654,"Clifftop Mayan ruins, cenotes and beach-boho hotels",beach|ruins|wellness,11|12|1|2|3,0,4.1,3,88.2
+mexico-mexico-city,mexico,Mexico City,19.4326,-99.1332,"Frida Kahlo, Teotihuacán and one of the world's best food cities",food|art|history,3|4|10|11,0,4.2,2,75.9
+mexico-playa-del-carmen,mexico,Playa del Carmen,20.6296,-87.0739,"Fifth Avenue, Cozumel ferries and reef diving",beach|diving|nightlife,12|1|2|3,0,4.4,2,96.0
+mexico-oaxaca,mexico,Oaxaca,17.0732,-96.7266,"Mezcal, mole and the country's richest craft traditions",food|culture|value,10|11|3|4,0,4.9,2,64.0
+brazil-rio-de-janeiro,brazil,Rio de Janeiro,-22.9068,-43.1729,"Christ the Redeemer, Sugarloaf and Ipanema at golden hour",beach|nightlife|scenic,3|4|5|10|11,1,4.1,2,98.1
+brazil-iguacu-falls,brazil,Iguaçu Falls,-25.6953,-54.4367,275 waterfalls across a 2.7 km front,waterfalls|nature|scenic,3|4|5|9|10,0,4.8,4,76.2
+brazil-salvador,brazil,Salvador,-12.9777,-38.5016,"Afro-Brazilian capital of capoeira, candomblé and Pelourinho",culture|music|beach,9|10|11|3,0,4.3,4,89.7
+brazil-amazon-manaus,brazil,Amazon (Manaus),-3.119,-60.0217,"River lodges, pink dolphins and the meeting of the waters",amazon|wildlife|nature,6|7|8|9,0,4.6,3,71.3
+brazil-florianopolis,brazil,Florianópolis,-27.5954,-48.548,"42 beaches on one island, plus Brazil's best surf",beach|surf|nightlife,12|1|2|3,0,4.3,3,77.8
+argentina-buenos-aires,argentina,Buenos Aires,-34.6037,-58.3816,"Tango halls, Recoleta, parrillas and European boulevards",cities|tango|food,3|4|10|11,1,4.1,2,59.9
+argentina-el-calafate,argentina,El Calafate,-50.3379,-72.2648,Perito Moreno glacier calving into Lago Argentino,glaciers|nature|scenic,11|12|1|2|3,0,4.8,3,83.0
+argentina-el-chalten,argentina,El Chaltén,-49.3315,-72.8863,Argentina's trekking capital under Fitz Roy,trekking|mountains|adventure,11|12|1|2|3,0,4.8,4,55.8
+argentina-mendoza,argentina,Mendoza,-32.8895,-68.8458,Malbec vineyards with the Andes as a backdrop,wine|food|mountains,3|4|10|11,0,4.3,4,81.7
+argentina-bariloche,argentina,Bariloche,-41.1335,-71.3103,"Lake District chocolate, skiing and Swiss-style chalets",lakes|snow|scenic,12|1|2|7|8,0,4.9,2,65.4
+peru-cusco,peru,Cusco,-13.5319,-71.9675,"Inca walls under colonial arcades at 3,400 m",ruins|culture|altitude,5|6|7|8|9,1,4.6,2,68.1
+peru-machu-picchu,peru,Machu Picchu,-13.1631,-72.545,The Inca citadel — book entry and train months ahead,ruins|trekking|iconic,5|6|7|8|9,0,4.4,2,66.1
+peru-lima,peru,Lima,-12.0464,-77.0428,Clifftop Miraflores and two of the world's 50 best restaurants,food|coast|cities,12|1|2|3,0,4.3,3,67.0
+peru-sacred-valley,peru,Sacred Valley,-13.32,-72.08,"Ollantaytambo, Pisac market and gentler altitude",ruins|culture|scenic,5|6|7|8|9,0,4.3,2,57.6
+peru-arequipa,peru,Arequipa,-16.409,-71.5375,White volcanic stone city beside Colca Canyon,scenic|trekking|history,5|6|7|8,0,4.6,3,71.0
+australia-sydney,australia,Sydney,-33.8688,151.2093,"Opera House, Bondi to Coogee walk and harbour ferries",cities|beach|iconic,3|4|10|11,1,4.6,2,57.9
+australia-great-barrier-reef-cairns,australia,Great Barrier Reef (Cairns),-16.9186,145.7781,The largest living structure on the planet,reef|diving|nature,6|7|8|9|10,0,4.6,4,73.7
+australia-melbourne,australia,Melbourne,-37.8136,144.9631,"Laneway coffee, street art and the Great Ocean Road",food|art|roadtrip,3|4|10|11,0,4.6,4,86.0
+australia-uluru,australia,Uluru,-25.3444,131.0369,A 348 m monolith that changes colour through the day,outback|culture|scenic,5|6|7|8,0,4.7,2,83.9
+australia-gold-coast,australia,Gold Coast,-28.0167,153.4,"Surfers Paradise, theme parks and hinterland rainforest",beach|surf|family,3|4|9|10|11,0,4.4,4,97.6
+newzealand-queenstown,newzealand,Queenstown,-45.0312,168.6626,"Adventure capital: bungy, jet boats and Remarkables skiing",adventure|snow|scenic,12|1|2|6|7,1,4.7,4,85.5
+newzealand-milford-sound,newzealand,Milford Sound,-44.6714,167.9256,"Fiord cliffs rising 1,200 m straight out of the water",fjords|nature|cruise,11|12|1|2|3,0,4.7,4,67.6
+newzealand-rotorua,newzealand,Rotorua,-38.1368,176.2497,"Geysers, mud pools and living Māori culture",geothermal|culture|unique,11|12|1|2|3,0,4.5,2,57.4
+newzealand-auckland,newzealand,Auckland,-36.8485,174.7633,"City of sails, volcanic cones and Waiheke wineries",cities|wine|sailing,11|12|1|2|3,0,4.6,2,74.0
+newzealand-wanaka,newzealand,Wanaka,-44.7032,169.1321,"That tree, Roys Peak and a quieter Queenstown",lakes|hiking|scenic,12|1|2|3,0,4.8,3,74.1
+southafrica-cape-town,southafrica,Cape Town,-33.9249,18.4241,"Table Mountain, Cape Point and Camps Bay sunsets",cities|beach|scenic,11|12|1|2|3,1,4.5,2,98.0
+southafrica-kruger-national-park,southafrica,Kruger National Park,-23.9884,31.5547,Self-drive Big Five safari the size of Wales,safari|wildlife|nature,5|6|7|8|9,0,4.8,4,89.6
+southafrica-stellenbosch,southafrica,Stellenbosch,-33.9321,18.8602,Cape Dutch wine estates 45 minutes from Cape Town,wine|food|scenic,10|11|2|3,0,4.4,4,64.5
+southafrica-garden-route-knysna,southafrica,Garden Route (Knysna),-34.0351,23.0465,"Lagoons, forest canopies and the world's highest bridge bungy",roadtrip|nature|adventure,10|11|12|3|4,0,4.4,2,93.5
+southafrica-johannesburg,southafrica,Johannesburg,-26.2041,28.0473,"Apartheid Museum, Soweto tours and Cradle of Humankind",history|culture|cities,3|4|9|10,0,4.4,3,66.3
+egypt-cairo,egypt,Cairo,30.0444,31.2357,"Giza pyramids, the Grand Egyptian Museum and Khan el-Khalili",history|ruins|bazaar,10|11|12|2|3,1,4.9,3,85.5
+egypt-luxor,egypt,Luxor,25.6872,32.6396,The Valley of the Kings and Karnak's hypostyle hall,ruins|history|nile,11|12|1|2,0,4.9,3,79.0
+egypt-aswan,egypt,Aswan,24.0889,32.8998,"Nubian villages, Philae temple and Abu Simbel day trips",nile|culture|history,11|12|1|2,0,4.6,2,84.2
+egypt-sharm-el-sheikh,egypt,Sharm El Sheikh,27.9158,34.33,Ras Mohammed reefs and year-round Red Sea diving,diving|beach|resort,10|11|3|4|5,0,4.5,2,67.0
+egypt-hurghada,egypt,Hurghada,27.2579,33.8116,"Kitesurfing, house reefs and desert quad safaris",diving|beach|value,10|11|3|4|5,0,4.8,4,99.5
+morocco-marrakech,morocco,Marrakech,31.6295,-7.9811,"Jemaa el-Fnaa, riads and the souks of the medina",souks|riads|culture,3|4|10|11,1,4.5,4,75.2
+morocco-merzouga-sahara,morocco,Merzouga (Sahara),31.0995,-4.0135,Erg Chebbi dunes and desert camps under the Milky Way,desert|camping|scenic,3|4|10|11,0,4.3,2,69.5
+morocco-chefchaouen,morocco,Chefchaouen,35.1688,-5.2636,An entire town painted in shades of blue,photography|scenic|relax,4|5|9|10,0,4.2,3,56.7
+morocco-fes,morocco,Fes,34.0181,-5.0078,The world's largest car-free medieval quarter and tanneries,heritage|crafts|food,3|4|10|11,0,4.4,3,95.0
+morocco-essaouira,morocco,Essaouira,31.5085,-9.7595,"Atlantic ramparts, kitesurf winds and grilled sardines",beach|surf|relax,4|5|9|10,0,4.1,3,88.1
+kenya-masai-mara,kenya,Masai Mara,-1.4061,35.008,"The Great Migration river crossings, July to October",safari|migration|wildlife,7|8|9|10,1,4.8,3,88.1
+kenya-amboseli,kenya,Amboseli,-2.6527,37.2606,Big-tusker elephants framed by Kilimanjaro,safari|wildlife|photography,6|7|8|1|2,0,4.3,2,94.0
+kenya-nairobi,kenya,Nairobi,-1.2921,36.8219,"Giraffe Centre, elephant orphanage and a national park in the city",cities|wildlife|culture,1|2|6|7|8,0,4.3,2,70.5
+kenya-diani-beach,kenya,Diani Beach,-4.2767,39.5936,White sand and kitesurfing on the Indian Ocean,beach|diving|relax,12|1|2|3,0,4.4,3,68.6
+kenya-lake-nakuru,kenya,Lake Nakuru,-0.3667,36.0833,"Flamingo flocks, rhino sanctuary and Rift Valley views",wildlife|birding|nature,6|7|8|1|2,0,4.3,2,99.0
+tanzania-serengeti,tanzania,Serengeti,-2.3333,34.8333,Endless plains and the migration's calving season,safari|migration|wildlife,6|7|8|9|1|2,1,4.6,4,59.7
+tanzania-ngorongoro-crater,tanzania,Ngorongoro Crater,-3.1667,35.5833,"A collapsed caldera holding 25,000 large animals",safari|wildlife|scenic,6|7|8|9,0,4.3,2,55.4
+tanzania-zanzibar,tanzania,Zanzibar,-6.1659,39.2026,Stone Town spice tours and Nungwi's turquoise shallows,beach|culture|diving,6|7|8|1|2,0,4.7,3,56.5
+tanzania-mount-kilimanjaro,tanzania,Mount Kilimanjaro,-3.0674,37.3556,"Africa's roof — 5,895 m, no technical climbing required",trekking|mountains|adventure,7|8|9|1|2,0,4.8,3,99.4
+tanzania-tarangire,tanzania,Tarangire,-4.0,36.0,Baobabs and the highest elephant density in the north,safari|wildlife|scenic,6|7|8|9|10,0,4.3,2,57.1
+vietnam-ha-long-bay,vietnam,Ha Long Bay,20.9101,107.1839,"1,600 limestone islands, best seen from an overnight junk",karst|cruise|scenic,10|11|3|4,1,4.9,2,85.3
+vietnam-hoi-an,vietnam,Hoi An,15.8801,108.338,"Lantern-lit old town, tailors and An Bang beach",culture|food|shopping,2|3|4|7|8,0,4.4,3,64.4
+vietnam-hanoi,vietnam,Hanoi,21.0285,105.8542,"Old Quarter chaos, egg coffee and bun cha",food|culture|cities,10|11|3|4,0,4.7,4,57.8
+vietnam-ho-chi-minh-city,vietnam,Ho Chi Minh City,10.8231,106.6297,"War Remnants Museum, Cu Chi tunnels and Mekong day trips",history|food|nightlife,12|1|2|3,0,4.3,3,56.2
+vietnam-sapa,vietnam,Sapa,22.3364,103.8438,Terraced rice valleys and homestays with hill-tribe families,trekking|scenic|culture,3|4|9|10,0,4.7,4,59.4
+vietnam-phong-nha,vietnam,Phong Nha,17.5911,106.2831,The world's largest cave passages and river caves,caves|adventure|nature,3|4|5|8,0,4.6,3,91.0
+malaysia-kuala-lumpur,malaysia,Kuala Lumpur,3.139,101.6869,"Petronas Towers, Batu Caves and Jalan Alor food street",cities|food|shopping,3|4|6|7,1,4.5,2,57.6
+malaysia-penang-george-town,malaysia,Penang (George Town),5.4141,100.3288,"Street art, clan jetties and Asia's best hawker food",food|heritage|art,12|1|2|3,0,4.5,4,84.4
+malaysia-langkawi,malaysia,Langkawi,6.35,99.8,Duty-free island with a sky bridge and mangrove tours,beach|islands|value,12|1|2|3,0,4.5,3,67.3
+malaysia-borneo-kota-kinabalu,malaysia,Borneo (Kota Kinabalu),5.9804,116.0735,"Orangutans, Mount Kinabalu and Sipadan diving",wildlife|diving|trekking,3|4|5|8|9,0,4.1,3,98.1
+malaysia-cameron-highlands,malaysia,Cameron Highlands,4.4712,101.3775,Tea plantations and cool-climate strawberry farms,nature|tea|relax,2|3|4|6|7,0,4.2,4,91.1
+srilanka-colombo,srilanka,Colombo,6.9271,79.8612,"Galle Face Green, colonial quarters and a fast-changing skyline",cities|food|shopping,12|1|2|3,1,4.5,4,57.9
+srilanka-kandy,srilanka,Kandy,7.2906,80.6337,Temple of the Tooth and the start of the hill-country train,culture|trains|scenic,12|1|2|3,0,4.1,2,78.5
+srilanka-ella,srilanka,Ella,6.8667,81.0466,"Nine Arch Bridge, Little Adam's Peak and tea-estate walks",trains|hiking|tea,12|1|2|3,0,4.5,4,75.5
+srilanka-galle,srilanka,Galle,6.0535,80.221,A Dutch fort town on the southern beach coast,beach|heritage|surf,12|1|2|3,0,4.8,4,94.6
+srilanka-yala-national-park,srilanka,Yala National Park,6.3728,81.5016,The highest leopard density of any park on earth,wildlife|safari|nature,2|3|4|5|6,0,4.5,4,66.8
+srilanka-sigiriya,srilanka,Sigiriya,7.957,80.7603,"A palace on a 200 m rock, with frescoes on the way up",ruins|heritage|hiking,1|2|3|7|8,0,4.5,3,82.3
+nepal-kathmandu,nepal,Kathmandu,27.7172,85.324,"Durbar squares, Boudhanath stupa and Thamel trek shops",culture|spiritual|budget,3|4|10|11,1,4.5,4,64.1
+nepal-pokhara,nepal,Pokhara,28.2096,83.9856,"Phewa Lake under the Annapurnas, and paragliding",lakes|adventure|relax,3|4|10|11,0,4.4,2,66.2
+nepal-everest-base-camp,nepal,Everest Base Camp,28.0026,86.8528,"The classic 12-day trek from Lukla to 5,364 m",trekking|everest|adventure,3|4|5|10|11,0,4.2,4,72.4
+nepal-chitwan,nepal,Chitwan,27.5291,84.3542,One-horned rhinos and tigers in the Terai lowlands,wildlife|safari|nature,10|11|2|3,0,4.5,2,57.4
+nepal-annapurna-circuit,nepal,Annapurna Circuit,28.5967,83.8203,"Thorong La at 5,416 m across an entire climate range",trekking|mountains|scenic,3|4|10|11,0,4.2,4,89.6
+maldives-male-atoll,maldives,Malé Atoll,4.1755,73.5093,Closest resorts to the airport — quick speedboat transfers,beach|luxury|diving,11|12|1|2|3,1,4.4,2,89.2
+maldives-baa-atoll,maldives,Baa Atoll,5.15,73.07,UNESCO biosphere and Hanifaru Bay manta aggregations,diving|luxury|wildlife,5|6|7|8|11,0,4.7,3,82.2
+maldives-ari-atoll,maldives,Ari Atoll,3.8833,72.8333,Whale sharks year-round on the southern edge,diving|beach|wildlife,11|12|1|2|3,0,4.4,2,80.8
+maldives-maafushi,maldives,Maafushi,3.9417,73.4903,Local island guesthouses at a fraction of resort prices,value|beach|diving,11|12|1|2|3,0,4.9,4,82.1
+philippines-el-nido,philippines,El Nido,11.18,119.41,"Karst lagoons, island-hopping tours A through D",lagoons|islands|beach,12|1|2|3|4,1,4.6,3,79.2
+philippines-boracay,philippines,Boracay,11.9674,121.9248,White Beach — four kilometres of powdered sand,beach|nightlife|relax,11|12|1|2|3,0,4.3,3,72.5
+philippines-palawan-coron,philippines,Palawan (Coron),12.0,120.2,Japanese wreck diving and Kayangan Lake,diving|islands|nature,12|1|2|3|4,0,4.5,3,67.6
+philippines-siargao,philippines,Siargao,9.8482,126.0458,Cloud 9 barrels and island-time surf villages,surf|beach|relax,3|4|5|9|10,0,4.4,3,90.4
+philippines-manila,philippines,Manila,14.5995,120.9842,"Intramuros walls, Spanish colonial churches and mall culture",cities|history|food,12|1|2|3,0,4.7,3,84.9
+southkorea-seoul,southkorea,Seoul,37.5665,126.978,"Gyeongbokgung, Hongdae nightlife and 24-hour everything",cities|food|shopping,4|5|9|10,1,4.5,2,55.8
+southkorea-busan,southkorea,Busan,35.1796,129.0756,"Beaches, Gamcheon culture village and the biggest fish market",beach|food|coast,5|6|9|10,0,4.6,3,85.2
+southkorea-jeju-island,southkorea,Jeju Island,33.4996,126.5312,"A volcanic island of craters, waterfalls and haenyeo divers",nature|volcano|hiking,4|5|9|10,0,4.4,2,87.1
+southkorea-gyeongju,southkorea,Gyeongju,35.8562,129.2247,An open-air museum of Silla tombs and temples,history|ruins|autumn,4|10|11,0,4.2,4,90.2
+southkorea-pyeongchang,southkorea,Pyeongchang,37.3705,128.39,Olympic slopes and Odaesan's temple trails,snow|mountains|winter,12|1|2,0,4.5,2,81.3
+china-beijing,china,Beijing,39.9042,116.4074,"Forbidden City, Temple of Heaven and the Mutianyu wall",history|wall|food,4|5|9|10,1,4.6,2,86.4
+china-shanghai,china,Shanghai,31.2304,121.4737,"The Bund, art deco streets and China's fastest skyline",cities|shopping|nightlife,4|5|9|10,0,4.3,2,81.3
+china-zhangjiajie,china,Zhangjiajie,29.117,110.4794,The sandstone pillars that inspired Avatar's Hallelujah Mountains,nature|scenic|hiking,4|5|9|10,0,4.9,2,89.2
+china-xi-an,china,Xi'an,34.3416,108.9398,The Terracotta Army and the start of the Silk Road,history|ruins|food,4|5|9|10,0,4.1,3,94.8
+china-guilin-yangshuo,china,Guilin & Yangshuo,24.7736,110.6197,"Li River karst peaks, best seen by bamboo raft",karst|scenic|cycling,4|5|9|10,0,4.3,2,69.2
+china-chengdu,china,Chengdu,30.5728,104.0668,"Giant panda base, hotpot and a famously slow pace",wildlife|food|relax,3|4|9|10,0,4.2,3,80.8
+iceland-reykjavik,iceland,Reykjavík,64.1466,-21.9426,The world's northernmost capital and Ring Road start point,cities|aurora|culture,6|7|8|2|3,1,4.2,4,56.5
+iceland-golden-circle,iceland,Golden Circle,64.3271,-20.1199,"Þingvellir rift, Geysir and Gullfoss in one loop",waterfalls|geothermal|daytrip,6|7|8|9,0,4.2,3,96.6
+iceland-vik-south-coast,iceland,Vík & South Coast,63.4194,-19.006,"Black-sand beaches, Skógafoss and glacier tongues",waterfalls|scenic|glacier,6|7|8|9,0,4.8,3,85.3
+iceland-jokulsarlon,iceland,Jökulsárlón,64.0784,-16.2306,Icebergs drifting to a beach of black sand and diamonds,glacier|scenic|photography,6|7|8|9|2,0,4.3,4,81.2
+iceland-akureyri,iceland,Akureyri,65.6885,-18.1262,North Iceland's hub for whale watching and winter aurora,aurora|wildlife|nature,6|7|8|2|3,0,4.3,4,77.8
+norway-oslo,norway,Oslo,59.9139,10.7522,"Opera House roof, Viking ships and the Fram museum",cities|museums|design,6|7|8,1,4.9,3,99.0
+norway-bergen,norway,Bergen,60.3913,5.3221,Bryggen wharf and the gateway to Sognefjord,fjords|heritage|scenic,6|7|8,0,4.4,3,58.6
+norway-troms,norway,Tromsø,69.6492,18.9553,"Above the Arctic Circle — aurora, dog sledding, midnight sun",aurora|arctic|adventure,1|2|3|6|7,0,4.8,3,63.9
+norway-lofoten-islands,norway,Lofoten Islands,68.2094,13.6144,"Red fishing cabins under 1,000 m peaks straight from the sea",scenic|hiking|photography,6|7|8|2|3,0,4.3,2,93.2
+norway-geirangerfjord,norway,Geirangerfjord,62.101,7.205,The Seven Sisters falls and Norway's most photographed fjord,fjords|cruise|scenic,6|7|8,0,4.4,3,63.5
+czechia-prague,czechia,Prague,50.0755,14.4378,"Charles Bridge, the astronomical clock and hall after hall of beer",history|beer|value,4|5|6|9|12,1,4.9,3,55.6
+czechia-cesky-krumlov,czechia,Český Krumlov,48.8127,14.3175,A river-looped medieval town under a rambling castle,heritage|scenic|daytrip,5|6|9|12,0,4.5,3,74.2
+czechia-karlovy-vary,czechia,Karlovy Vary,50.2306,12.8712,Colonnaded spa town of thermal springs and film festivals,spa|relax|architecture,5|6|7|9,0,4.2,3,92.5
+czechia-brno,czechia,Brno,49.1951,16.6068,"Functionalist architecture, student energy and cheap wine bars",value|design|nightlife,5|6|9|10,0,4.3,3,76.7
+czechia-bohemian-switzerland,czechia,Bohemian Switzerland,50.88,14.29,Sandstone arches and gorge boat rides near the German border,hiking|nature|scenic,5|6|9|10,0,4.6,2,94.2

@@ -1,0 +1,315 @@
+attraction_id,country_id,city_id,city,name,category,duration_hours,ticket_price_inr,rating,review_count,tip,best_time_of_day,booking_required,latitude,longitude
+india-a01,india,india-new-delhi,New Delhi,Taj Mahal (Agra),Monument,3,1300,4.9,30345,Sunrise entry is worth the 5 a.m. alarm; closed Fridays.,Sunset,1,28.6408,77.2194
+india-a02,india,india-jaipur,Jaipur,Amber Fort,Fort,3,600,4.7,37440,Go early for the Sheesh Mahal before tour groups arrive.,Sunset,0,26.8847,75.7544
+india-a03,india,india-goa,Goa,Dudhsagar Falls,Nature,6,1500,4.6,31687,Jeep safari through Bhagwan Mahavir sanctuary; best July–Feb.,Early morning,1,15.2703,74.1235
+india-a04,india,india-manali,Manali,Solang Valley,Adventure,5,2500,4.5,18321,"Paragliding and zorbing in summer, snow sports in winter.",Evening,1,32.2389,77.1731
+india-a05,india,india-kochi,Kochi,Alleppey Backwaters,Nature,24,9000,4.8,10642,Overnight houseboat with a cook; book a private one-bedroom.,Afternoon,1,9.9315,76.2633
+india-a06,india,india-udaipur,Udaipur,City Palace & Lake Pichola,Palace,4,700,4.8,11815,Time the boat ride for the last light on the Aravallis.,Afternoon,0,24.6161,73.7309
+india-a07,india,india-rishikesh,Rishikesh,Ganga Aarti at Triveni Ghat,Spiritual,1,0,4.7,19090,"Free, nightly, and genuinely moving — arrive 30 minutes early.",Sunset,1,30.1118,78.288
+india-a08,india,india-leh,Leh,Pangong Tso,Nature,10,800,4.9,11888,"Inner Line Permit required; altitude 4,350 m, acclimatise first.",Sunset,0,34.1578,77.5481
+thailand-a01,thailand,thailand-bangkok,Bangkok,Grand Palace & Wat Pho,Temple,4,1350,4.7,1408,Strict dress code — shoulders and knees covered.,Early morning,0,13.7364,100.5201
+thailand-a02,thailand,thailand-bangkok,Bangkok,Chatuchak Weekend Market,Market,4,0,4.5,8216,"15,000 stalls; go before 11 a.m. to beat the heat.",Early morning,0,13.7552,100.5195
+thailand-a03,thailand,thailand-chiang-mai,Chiang Mai,Elephant Nature Park,Wildlife,8,6800,4.9,29027,"No riding, no bathing — a genuine sanctuary, books out weeks ahead.",Morning,1,18.8053,98.994
+thailand-a04,thailand,thailand-chiang-mai,Chiang Mai,Doi Suthep,Temple,3,250,4.7,6220,309 steps to a golden chedi with the whole valley below.,Early morning,1,18.7855,98.9709
+thailand-a05,thailand,thailand-phuket,Phuket,Phi Phi Islands Tour,Island,9,3200,4.6,23093,Maya Bay reopened with visitor caps; take the early speedboat.,Early morning,1,7.8526,98.4272
+thailand-a06,thailand,thailand-krabi,Krabi,Railay Beach,Beach,6,500,4.8,22154,Only reachable by long-tail; world-class limestone sport climbing.,Afternoon,0,8.0978,98.9161
+thailand-a07,thailand,thailand-koh-samui,Koh Samui,Ang Thong Marine Park,Nature,8,4200,4.6,35120,42 islands; kayak the emerald lagoon at Koh Mae Ko.,Morning,1,9.535,100.0248
+thailand-a08,thailand,thailand-ayutthaya,Ayutthaya,Ayutthaya Historical Park,Ruins,5,550,4.6,37665,Rent a bicycle — the ruins are spread over several kilometres.,Early morning,0,14.3191,100.5854
+indonesia-a01,indonesia,indonesia-bali-seminyak,Bali (Seminyak),Tanah Lot Temple,Temple,2,500,4.5,14671,Sea temple best at sunset; the causeway floods at high tide.,Evening,1,-8.6998,115.1432
+indonesia-a02,indonesia,indonesia-ubud,Ubud,Tegallalang Rice Terraces,Nature,3,400,4.6,24802,Arrive by 8 a.m. for empty terraces and soft light.,Afternoon,0,-8.4753,115.244
+indonesia-a03,indonesia,indonesia-ubud,Ubud,Sacred Monkey Forest,Wildlife,2,450,4.4,16589,Keep sunglasses and phones in a zipped bag.,Sunset,1,-8.522,115.2794
+indonesia-a04,indonesia,indonesia-ubud,Ubud,Mount Batur Sunrise Trek,Adventure,7,3500,4.7,4871,"2 a.m. start, 1,717 m summit, breakfast cooked in volcanic steam.",Morning,1,-8.4816,115.2743
+indonesia-a05,indonesia,indonesia-yogyakarta,Yogyakarta,Borobudur,Temple,4,3200,4.8,20496,The largest Buddhist temple on earth; sunrise slots are limited.,Afternoon,1,-7.8032,110.375
+indonesia-a06,indonesia,indonesia-yogyakarta,Yogyakarta,Prambanan,Temple,3,2600,4.7,25504,Hindu spires at their best in late-afternoon light.,Early morning,1,-7.7838,110.3461
+indonesia-a07,indonesia,indonesia-labuan-bajo,Labuan Bajo,Komodo National Park,Wildlife,10,12000,4.8,18236,Padar Island viewpoint plus dragons at Rinca; ranger fee separate.,Early morning,1,-8.5244,119.92
+indonesia-a08,indonesia,indonesia-lombok,Lombok,Mount Rinjani Trek,Adventure,48,18000,4.7,3504,Two- to three-day summit trek; guides mandatory.,Morning,1,-8.6486,116.3155
+japan-a01,japan,japan-tokyo,Tokyo,Senso-ji Temple,Temple,2,0,4.6,16418,Free entry; Nakamise street opens around 9 a.m.,Sunset,0,35.661,139.66
+japan-a02,japan,japan-tokyo,Tokyo,teamLab Planets,Art,2,2200,4.7,4334,"Timed entry only; you walk through water, so wear shorts.",Sunset,1,35.6597,139.6539
+japan-a03,japan,japan-kyoto,Kyoto,Fushimi Inari Taisha,Shrine,3,0,4.9,2678,"10,000 torii gates; climb past the first 20 minutes for solitude.",Evening,1,35.0123,135.7967
+japan-a04,japan,japan-kyoto,Kyoto,Arashiyama Bamboo Grove,Nature,2,0,4.5,21884,Before 7:30 a.m. or it is shoulder-to-shoulder.,Morning,1,35.0046,135.7602
+japan-a05,japan,japan-osaka,Osaka,Dotonbori & Kuromon Market,Food,3,0,4.6,38696,"Takoyaki, kushikatsu and the Glico running man.",Sunset,0,34.6888,135.5276
+japan-a06,japan,japan-hakone,Hakone,Hakone Open-Air Museum,Art,3,1000,4.7,17859,Picasso pavilion plus a free foot onsen fed by hot spring.,Morning,0,35.2328,139.1285
+japan-a07,japan,japan-sapporo,Sapporo,Sapporo Snow Festival,Festival,4,0,4.8,34073,Early February; 200 ice sculptures across Odori Park.,Sunset,0,43.0671,141.3755
+japan-a08,japan,japan-hiroshima,Hiroshima,Itsukushima Shrine,Shrine,4,350,4.8,18942,The floating torii; check tide tables before you go.,Morning,1,34.3828,132.4597
+singapore-a01,singapore,singapore-marina-bay,Marina Bay,Gardens by the Bay,Garden,4,1800,4.8,32077,Cloud Forest and Flower Dome combo; Garden Rhapsody is free at 7:45 p.m.,Afternoon,1,1.2712,103.8578
+singapore-a02,singapore,singapore-marina-bay,Marina Bay,Marina Bay Sands SkyPark,Viewpoint,1,1700,4.5,31886,Observation deck; hotel guests get free infinity-pool access.,Evening,1,1.3081,103.8725
+singapore-a03,singapore,singapore-sentosa,Sentosa,Universal Studios Singapore,Theme Park,8,5100,4.6,574,Buy an Express pass for weekends and school holidays.,Sunset,1,1.2567,103.8433
+singapore-a04,singapore,singapore-sentosa,Sentosa,Singapore Zoo & Night Safari,Wildlife,6,4400,4.8,4324,Open-concept enclosures; the night tram is the highlight.,Morning,1,1.2408,103.8104
+singapore-a05,singapore,singapore-chinatown,Chinatown,Maxwell Food Centre,Food,2,500,4.6,30148,Tian Tian chicken rice — the queue moves faster than it looks.,Morning,0,1.2553,103.8718
+singapore-a06,singapore,singapore-orchard-road,Orchard Road,Jewel Changi Rain Vortex,Architecture,2,0,4.7,20375,"The world's tallest indoor waterfall, free to view.",Early morning,0,1.322,103.8281
+uae-a01,uae,uae-dubai,Dubai,Burj Khalifa At The Top,Viewpoint,2,4200,4.7,25253,Level 124/125; sunset slots sell out days ahead.,Afternoon,1,25.192,55.2376
+uae-a02,uae,uae-dubai,Dubai,Desert Safari with Dinner,Adventure,6,3500,4.7,9804,"Dune bashing, camels, falconry and a live show under the stars.",Early morning,1,25.2052,55.2848
+uae-a03,uae,uae-dubai,Dubai,Dubai Mall & Fountain Show,Shopping,4,0,4.6,41841,"1,200 shops; fountain runs every 30 minutes from 6 p.m.",Evening,1,25.2385,55.301
+uae-a04,uae,uae-abu-dhabi,Abu Dhabi,Sheikh Zayed Grand Mosque,Mosque,2,0,4.9,22693,Free; abayas provided. Stunning at blue hour.,Afternoon,0,24.424,54.3497
+uae-a05,uae,uae-abu-dhabi,Abu Dhabi,Louvre Abu Dhabi,Museum,3,1700,4.7,23531,Jean Nouvel's rain-of-light dome is the real exhibit.,Evening,1,24.4548,54.3706
+uae-a06,uae,uae-ras-al-khaimah,Ras Al Khaimah,Jebel Jais Flight Zipline,Adventure,3,8500,4.8,28974,"The world's longest zipline at 2.83 km, up to 150 km/h.",Sunset,1,25.805,55.9439
+uae-a07,uae,uae-sharjah,Sharjah,Sharjah Museum of Islamic Civilization,Museum,2,250,4.6,1555,"One of the region's best collections, and nearly empty.",Sunset,0,25.3647,55.4249
+france-a01,france,france-paris,Paris,Musée du Louvre,Museum,4,2100,4.8,22199,Book a timed slot; enter via Porte des Lions to skip the pyramid queue.,Morning,1,48.8894,2.3774
+france-a02,france,france-paris,Paris,Eiffel Tower Summit,Landmark,3,3100,4.7,34788,Stairs to level 2 are cheaper and quicker than the lift.,Early morning,1,48.8474,2.3353
+france-a03,france,france-paris,Paris,Palace of Versailles,Palace,6,2200,4.7,31359,Tuesdays and weekends are worst; the gardens are free most days.,Early morning,1,48.8388,2.3352
+france-a04,france,france-nice,Nice,Promenade des Anglais,Coast,2,0,4.6,2848,"Walk it at dawn, then take the bus to Èze village.",Afternoon,1,43.7294,7.2271
+france-a05,france,france-chamonix,Chamonix,Aiguille du Midi,Mountain,4,7200,4.9,11961,"3,842 m cable car to a Mont Blanc panorama; book ahead in summer.",Morning,1,45.9513,6.8987
+france-a06,france,france-bordeaux,Bordeaux,Cité du Vin,Museum,3,2200,4.5,30039,Ticket includes a tasting on the 8th-floor belvedere.,Evening,1,44.815,-0.5634
+france-a07,france,france-provence-avignon,Provence (Avignon),Pont du Gard,Ruins,2,900,4.7,5922,"A 2,000-year-old Roman aqueduct you can swim beneath.",Morning,0,43.9783,4.8212
+france-a08,france,france-lyon,Lyon,Vieux Lyon & Traboules,Heritage,3,0,4.6,21191,Hidden Renaissance passageways; a bouchon lunch after is mandatory.,Afternoon,0,45.7532,4.8571
+italy-a01,italy,italy-rome,Rome,Colosseum & Roman Forum,Ruins,4,1900,4.8,40909,Combined ticket; the underground tour is worth the upgrade.,Early morning,1,41.923,12.4961
+italy-a02,italy,italy-rome,Rome,Vatican Museums & Sistine Chapel,Museum,4,2500,4.8,19178,First entry at 8 a.m. or a Friday night opening.,Afternoon,1,41.9376,12.4823
+italy-a03,italy,italy-venice,Venice,St Mark's Basilica,Church,2,700,4.7,36014,Skip-the-line is €3 and saves an hour.,Morning,0,45.416,12.3045
+italy-a04,italy,italy-venice,Venice,Doge's Palace,Palace,3,2900,4.7,5547,The Secret Itineraries tour crosses the Bridge of Sighs.,Sunset,1,45.4451,12.3291
+italy-a05,italy,italy-florence,Florence,Uffizi Gallery,Museum,3,2600,4.8,2429,Botticelli and Caravaggio; timed entry essential.,Early morning,1,43.7875,11.2661
+italy-a06,italy,italy-florence,Florence,Duomo Dome Climb,Landmark,2,2100,4.8,27265,"463 steps up Brunelleschi's dome; no lift, no bags.",Early morning,1,43.772,11.274
+italy-a07,italy,italy-amalfi-coast,Amalfi Coast,Path of the Gods,Hiking,5,0,4.9,2560,Bomerano to Nocelle — 7 km of the best coastal walking in Europe.,Early morning,1,40.6568,14.6281
+italy-a08,italy,italy-cinque-terre,Cinque Terre,Cinque Terre Trail No. 2,Hiking,6,800,4.7,29702,Trekking card required; check section closures after rain.,Morning,0,44.181,9.6322
+spain-a01,spain,spain-barcelona,Barcelona,Sagrada Família,Church,2,2700,4.8,29642,Add tower access; morning light through the east windows is unmatched.,Morning,1,41.4104,2.175
+spain-a02,spain,spain-barcelona,Barcelona,Park Güell,Park,2,1000,4.6,40870,Monumental zone is ticketed; the rest of the park is free.,Early morning,0,41.361,2.1437
+spain-a03,spain,spain-madrid,Madrid,Museo del Prado,Museum,3,1500,4.8,40262,Free entry the last two hours daily — queue forms 45 minutes early.,Afternoon,0,40.4355,-3.7237
+spain-a04,spain,spain-seville,Seville,Royal Alcázar,Palace,3,1500,4.9,23262,Mudéjar courtyards; the Game of Thrones Dorne location.,Morning,0,37.3699,-5.9714
+spain-a05,spain,spain-granada,Granada,The Alhambra,Palace,4,1900,4.9,5436,Nasrid Palaces have a strict timed entry — book two months out.,Afternoon,1,37.1716,-3.6251
+spain-a06,spain,spain-ibiza,Ibiza,Es Vedrà Sunset,Nature,3,0,4.7,35654,Cala d'Hort viewpoint; go an hour before sunset for parking.,Morning,0,38.8791,1.4109
+spain-a07,spain,spain-san-sebastian,San Sebastián,Pintxos Crawl in Parte Vieja,Food,3,3000,4.9,36342,"One pintxo and one txakoli per bar, then move on.",Sunset,1,43.3019,-1.9725
+uk-a01,uk,uk-london,London,British Museum,Museum,3,0,4.8,34541,"Free. The Rosetta Stone, Parthenon marbles and Sutton Hoo.",Afternoon,0,51.4847,-0.1024
+uk-a02,uk,uk-london,London,Tower of London,Castle,3,3600,4.7,41320,"Crown Jewels first thing, then a Yeoman Warder tour.",Afternoon,1,51.5013,-0.1284
+uk-a03,uk,uk-edinburgh,Edinburgh,Edinburgh Castle,Castle,3,2200,4.6,12631,The One O'Clock Gun still fires daily except Sunday.,Early morning,1,55.9256,-3.1823
+uk-a04,uk,uk-edinburgh,Edinburgh,Arthur's Seat,Hiking,2,0,4.8,8689,"An extinct volcano in the city — 45 minutes up, best at sunrise.",Afternoon,1,55.9222,-3.2131
+uk-a05,uk,uk-scottish-highlands,Scottish Highlands,Isle of Skye Quiraing,Nature,4,0,4.9,31613,A landslip ridge walk; parking fills by 9 a.m. in summer.,Afternoon,0,57.1175,-4.7016
+uk-a06,uk,uk-bath,Bath,Roman Baths,Ruins,2,2800,4.7,28109,Audio guide included; the Pump Room does a proper afternoon tea.,Morning,1,51.3535,-2.3753
+uk-a07,uk,uk-cotswolds,Cotswolds,Bibury & Bourton-on-the-Water,Village,4,0,4.6,24093,Arlington Row is the most photographed street in England.,Afternoon,1,51.8001,-1.8157
+switzerland-a01,switzerland,switzerland-zermatt,Zermatt,Matterhorn Glacier Paradise,Mountain,4,10500,4.8,39353,"Europe's highest cable-car station at 3,883 m.",Evening,1,46.0488,7.7753
+switzerland-a02,switzerland,switzerland-zermatt,Zermatt,Gornergrat Railway,Scenic Rail,3,12000,4.9,23722,Sit on the right going up for the Matterhorn.,Early morning,1,46.0173,7.7157
+switzerland-a03,switzerland,switzerland-interlaken,Interlaken,Jungfraujoch — Top of Europe,Mountain,6,22000,4.8,19528,"3,454 m by cogwheel train; check the webcam before committing.",Evening,1,46.7038,7.8515
+switzerland-a04,switzerland,switzerland-interlaken,Interlaken,Paragliding over Interlaken,Adventure,2,17000,4.9,21095,20-minute tandem flight between Thun and Brienz lakes.,Early morning,1,46.7121,7.8606
+switzerland-a05,switzerland,switzerland-lucerne,Lucerne,Mount Pilatus Golden Round,Scenic,6,11000,4.8,15144,"Boat, world's steepest cogwheel, cable car and bus in one loop.",Early morning,1,47.0708,8.2996
+switzerland-a06,switzerland,switzerland-lucerne,Lucerne,Chapel Bridge & Old Town,Heritage,2,0,4.6,10957,"Europe's oldest covered wooden bridge, from 1333.",Early morning,0,47.0449,8.2863
+switzerland-a07,switzerland,switzerland-grindelwald,Grindelwald,First Cliff Walk,Adventure,3,6800,4.7,29546,"A steel walkway cantilevered off the rock face at 2,168 m.",Evening,1,46.6013,8.0739
+switzerland-a08,switzerland,switzerland-zurich,Zurich,Glacier Express (Zermatt–St Moritz),Scenic Rail,8,24000,4.9,39116,"Eight hours, 291 bridges; reserve panoramic seats months ahead.",Evening,1,47.4092,8.5247
+greece-a01,greece,greece-santorini,Santorini,Oia Sunset & Caldera Walk,Scenic,3,0,4.8,19300,"Walk Fira to Oia (10 km) in the morning, return by bus.",Afternoon,0,36.3652,25.4727
+greece-a02,greece,greece-santorini,Santorini,Akrotiri Excavations,Ruins,2,1200,4.6,26547,"A Bronze Age town preserved by ash, with plumbing.",Early morning,0,36.4111,25.4899
+greece-a03,greece,greece-athens,Athens,The Acropolis & Parthenon,Ruins,3,2000,4.8,40259,Combo ticket covers seven sites; enter from the south slope.,Sunset,1,37.9504,23.7448
+greece-a04,greece,greece-athens,Athens,Acropolis Museum,Museum,2,1000,4.8,35138,Glass floors over live excavations; top floor faces the Parthenon.,Morning,1,37.9943,23.7371
+greece-a05,greece,greece-mykonos,Mykonos,Delos Day Trip,Ruins,5,3800,4.6,22049,The mythological birthplace of Apollo; an entire ancient city.,Evening,1,37.4296,25.3472
+greece-a06,greece,greece-crete,Crete,Samaria Gorge,Hiking,7,500,4.8,36411,16 km downhill through Europe's longest gorge; May to October.,Afternoon,0,35.2145,24.8274
+greece-a07,greece,greece-crete,Crete,Palace of Knossos,Ruins,3,1500,4.5,37757,The Minoan labyrinth; a guide makes the difference here.,Evening,0,35.2283,24.7987
+greece-a08,greece,greece-rhodes,Rhodes,Rhodes Old Town,Heritage,3,0,4.7,18030,"The Street of the Knights, best walked after the day-trippers leave.",Morning,0,36.4651,28.2135
+turkey-a01,turkey,turkey-istanbul,Istanbul,Hagia Sophia,Monument,2,2400,4.8,38352,"Now a working mosque — cover up, and go outside prayer times.",Sunset,1,41.0182,28.967
+turkey-a02,turkey,turkey-istanbul,Istanbul,Topkapı Palace & Harem,Palace,4,2200,4.7,41694,Ottoman treasury and the best Bosphorus terrace in the city.,Sunset,1,41.0415,29.0132
+turkey-a03,turkey,turkey-istanbul,Istanbul,Grand Bazaar,Market,3,0,4.4,7846,"4,000 shops; start at 40% of the asking price.",Morning,0,41.0125,29.0069
+turkey-a04,turkey,turkey-cappadocia,Cappadocia,Hot-Air Balloon Flight,Adventure,3,17000,4.9,16979,"One hour at dawn; flights cancel often for wind, so allow buffer days.",Morning,1,38.6149,34.8089
+turkey-a05,turkey,turkey-cappadocia,Cappadocia,Göreme Open-Air Museum,Ruins,3,1300,4.7,36270,Rock-cut churches with 11th-century frescoes intact.,Evening,1,38.6358,34.8306
+turkey-a06,turkey,turkey-pamukkale,Pamukkale,Pamukkale Travertines,Nature,3,1100,4.7,33703,Barefoot only on the terraces; combine with Cleopatra's Pool.,Early morning,0,37.9174,29.1215
+turkey-a07,turkey,turkey-fethiye,Fethiye,Ölüdeniz Blue Lagoon,Beach,5,700,4.7,6598,"Paraglide from Babadağ at 1,960 m onto the beach.",Early morning,0,36.6098,29.0991
+turkey-a08,turkey,turkey-antalya,Antalya,Antalya Old Town (Kaleiçi),Heritage,3,0,4.5,7108,"Hadrian's Gate, a Roman harbour and Ottoman houses turned hotels.",Early morning,0,36.8668,30.6993
+portugal-a01,portugal,portugal-lisbon,Lisbon,Belém Tower & Jerónimos,Heritage,3,1800,4.7,23522,Combined ticket; get pastéis at the original Pastéis de Belém.,Early morning,1,38.7054,-9.1566
+portugal-a02,portugal,portugal-lisbon,Lisbon,Tram 28 & Alfama,Scenic,2,350,4.5,20623,Board at Martim Moniz early or you will stand the whole way.,Sunset,1,38.7072,-9.1198
+portugal-a03,portugal,portugal-porto,Porto,Livraria Lello,Landmark,1,800,4.4,30127,The €8 ticket is redeemable against a book.,Sunset,1,41.1816,-8.5945
+portugal-a04,portugal,portugal-porto,Porto,Douro Valley Wine Cruise,Wine,8,7500,4.8,18183,Terraced vineyards; harvest season is late September.,Sunset,1,41.1797,-8.6597
+portugal-a05,portugal,portugal-algarve-lagos,Algarve (Lagos),Benagil Sea Cave,Nature,3,3200,4.8,34353,Only by boat or kayak — drone photos have made it very busy.,Afternoon,1,37.0943,-8.667
+portugal-a06,portugal,portugal-algarve-lagos,Algarve (Lagos),Ponta da Piedade,Coast,2,0,4.8,31970,Golden cliff arches; the stairway down is free.,Early morning,1,37.0977,-8.6535
+portugal-a07,portugal,portugal-madeira,Madeira,Levada das 25 Fontes,Hiking,5,500,4.8,712,An 11 km irrigation-channel walk to a waterfall amphitheatre.,Afternoon,0,32.7507,-16.9835
+portugal-a08,portugal,portugal-sintra,Sintra,Pena Palace,Palace,3,1600,4.6,40257,Book the first slot; the hill road jams by 10 a.m.,Early morning,1,38.8076,-9.3771
+germany-a01,germany,germany-berlin,Berlin,Brandenburg Gate & Reichstag Dome,Landmark,2,0,4.7,28962,Dome is free but requires online registration days ahead.,Early morning,0,52.5294,13.4061
+germany-a02,germany,germany-berlin,Berlin,East Side Gallery,Art,2,0,4.5,26236,"1.3 km of the Wall, painted by 118 artists in 1990.",Early morning,0,52.4878,13.431
+germany-a03,germany,germany-berlin,Berlin,Museum Island,Museum,4,1900,4.7,39387,Five museums; the Pergamon's altar hall is under restoration.,Early morning,1,52.5259,13.3771
+germany-a04,germany,germany-neuschwanstein-fussen,Neuschwanstein (Füssen),Neuschwanstein Castle,Castle,3,1700,4.6,19440,"Timed tours only, 35 minutes inside; the Marienbrücke view is the shot.",Morning,1,47.5472,10.7395
+germany-a05,germany,germany-munich,Munich,Marienplatz & Glockenspiel,Heritage,2,0,4.5,2907,"Chimes at 11 a.m. and noon, plus 5 p.m. in summer.",Early morning,0,48.1518,11.5983
+germany-a06,germany,germany-munich,Munich,Dachau Memorial,History,4,0,4.8,39595,Free entry; the audio guide is essential and sobering.,Morning,0,48.1363,11.5619
+germany-a07,germany,germany-hamburg,Hamburg,Miniatur Wunderland,Museum,3,1900,4.9,4412,The largest model railway on earth — genuinely astonishing.,Morning,1,53.5599,10.0278
+germany-a08,germany,germany-black-forest,Black Forest,Triberg Waterfalls,Nature,2,700,4.5,6907,"Germany's highest falls at 163 m, over seven cascades.",Morning,1,48.2652,8.2281
+netherlands-a01,netherlands,netherlands-amsterdam,Amsterdam,Rijksmuseum,Museum,3,2300,4.8,38913,Vermeer's Milkmaid and Rembrandt's Night Watch under restoration in public.,Morning,1,52.346,4.9384
+netherlands-a02,netherlands,netherlands-amsterdam,Amsterdam,Van Gogh Museum,Museum,2,2200,4.8,16556,Timed entry only; 200 paintings in chronological order.,Sunset,1,52.3492,4.9126
+netherlands-a03,netherlands,netherlands-amsterdam,Amsterdam,Anne Frank House,History,2,1500,4.8,3229,Tickets released six weeks ahead and sell out within hours.,Early morning,1,52.4024,4.8801
+netherlands-a04,netherlands,netherlands-amsterdam,Amsterdam,Canal Cruise,Scenic,1,1700,4.5,20724,Take an open boat at dusk when the bridges light up.,Afternoon,1,52.3789,4.9036
+netherlands-a05,netherlands,netherlands-keukenhof-lisse,Keukenhof (Lisse),Keukenhof Gardens,Garden,4,2000,4.7,24068,"Open eight weeks only, roughly 20 March to 12 May.",Afternoon,1,52.2985,4.5152
+netherlands-a06,netherlands,netherlands-rotterdam,Rotterdam,Markthal & Cube Houses,Architecture,2,500,4.5,12563,"A horseshoe food hall with an 11,000 m² ceiling mural.",Afternoon,0,51.892,4.4782
+netherlands-a07,netherlands,netherlands-utrecht,Utrecht,Dom Tower,Landmark,2,1200,4.6,37908,465 steps up the tallest church tower in the Netherlands.,Sunset,0,52.0801,5.1466
+netherlands-a08,netherlands,netherlands-giethoorn,Giethoorn,Whisper-Boat Tour,Scenic,2,1800,4.6,40864,Electric boats only — the village has no through-roads at all.,Morning,1,52.725,6.1011
+usa-a01,usa,usa-new-york-city,New York City,Statue of Liberty & Ellis Island,Landmark,5,2600,4.7,10322,Crown access needs booking months ahead; ferry from Battery Park.,Sunset,1,40.7231,-73.9819
+usa-a02,usa,usa-new-york-city,New York City,The Metropolitan Museum,Museum,4,2600,4.8,27207,Two million works; the rooftop bar is open May to October.,Early morning,1,40.6914,-74.022
+usa-a03,usa,usa-san-francisco,San Francisco,Alcatraz Island,History,4,3800,4.8,39627,The cellhouse audio tour is narrated by former inmates and guards.,Early morning,1,37.766,-122.4173
+usa-a04,usa,usa-san-francisco,San Francisco,Golden Gate Bridge Walk,Landmark,2,0,4.8,2334,Free on foot; fog clears most reliably in late September.,Sunset,1,37.7506,-122.441
+usa-a05,usa,usa-grand-canyon,Grand Canyon,Grand Canyon South Rim,National Park,8,3100,4.9,11544,Rim Trail is paved and level; Bright Angel descends into the canyon.,Afternoon,1,36.0767,-112.1029
+usa-a06,usa,usa-orlando,Orlando,Walt Disney World Magic Kingdom,Theme Park,12,11500,4.7,16998,Genie+ pays for itself on any day over 60% capacity.,Sunset,1,28.5084,-81.3845
+usa-a07,usa,usa-las-vegas,Las Vegas,Fremont Street & The Strip,Nightlife,4,0,4.4,6014,Free light show hourly; the Bellagio fountains run every 15 minutes.,Afternoon,0,36.1535,-115.1256
+usa-a08,usa,usa-hawaii-maui,Hawaii (Maui),Road to Hana,Roadtrip,10,0,4.8,5472,"620 curves, 59 bridges; start before 7 a.m. and fuel up first.",Evening,1,20.7899,-156.3591
+canada-a01,canada,canada-banff,Banff,Lake Louise & Moraine Lake,Nature,6,2400,4.9,32755,Private vehicles banned at Moraine — take the Parks Canada shuttle.,Afternoon,1,51.1741,-115.5806
+canada-a02,canada,canada-banff,Banff,Icefields Parkway,Roadtrip,8,0,4.9,21839,230 km past 100 glaciers; the Columbia Icefield walk is extra.,Early morning,0,51.1767,-115.5495
+canada-a03,canada,canada-banff,Banff,Banff Gondola & Sulphur Mountain,Scenic,3,4600,4.7,11392,"Boardwalk along the summit ridge, plus hot springs at the base.",Sunset,1,51.1709,-115.5462
+canada-a04,canada,canada-vancouver,Vancouver,Stanley Park Seawall,Nature,3,0,4.8,6038,A 9 km waterfront loop; rent a bike at Denman Street.,Evening,1,49.2761,-123.1347
+canada-a05,canada,canada-vancouver,Vancouver,Capilano Suspension Bridge,Adventure,3,4900,4.6,5600,"137 m across, 70 m above the river, plus a treetop walk.",Evening,1,49.2572,-123.0988
+canada-a06,canada,canada-toronto,Toronto,CN Tower EdgeWalk,Adventure,2,15000,4.8,17065,"Hands-free on a 1.5 m ledge, 356 m up.",Afternoon,1,43.627,-79.3937
+canada-a07,canada,canada-toronto,Toronto,Niagara Falls,Nature,8,3200,4.8,32302,Hornblower boat gets you closest; night illumination is free.,Afternoon,1,43.6768,-79.367
+canada-a08,canada,canada-quebec-city,Quebec City,Old Québec Walking Tour,Heritage,3,1800,4.8,6864,North America's only walled city north of Mexico.,Early morning,1,46.8226,-71.1789
+mexico-a01,mexico,mexico-cancun,Cancún,Chichén Itzá,Ruins,8,2200,4.7,23662,Arrive at opening; by 11 a.m. it is 35 °C and full of coaches.,Evening,1,21.1653,-86.8378
+mexico-a02,mexico,mexico-cancun,Cancún,Cenote Ik Kil,Nature,3,900,4.5,6675,An open-air sinkhole 26 m down; goes with Chichén Itzá.,Evening,0,21.187,-86.8338
+mexico-a03,mexico,mexico-tulum,Tulum,Tulum Ruins,Ruins,3,800,4.6,12364,The only Mayan site on the coast; go at 8 a.m. and swim after.,Evening,0,20.2132,-87.4764
+mexico-a04,mexico,mexico-tulum,Tulum,Gran Cenote,Diving,3,1300,4.8,15979,Cavern snorkelling with turtles and stalactites.,Afternoon,1,20.2337,-87.4345
+mexico-a05,mexico,mexico-mexico-city,Mexico City,Teotihuacán,Ruins,6,1000,4.8,22347,Pyramids of the Sun and Moon; balloon flights launch at dawn.,Morning,1,19.4497,-99.1454
+mexico-a06,mexico,mexico-mexico-city,Mexico City,Frida Kahlo Museum,Museum,2,1600,4.6,20197,"La Casa Azul; online tickets only, released weekly.",Early morning,1,19.443,-99.1159
+mexico-a07,mexico,mexico-playa-del-carmen,Playa del Carmen,Cozumel Reef Diving,Diving,6,6500,4.8,27062,Palancar and Columbia walls — drift dives with 30 m visibility.,Sunset,1,20.6219,-87.0464
+mexico-a08,mexico,mexico-oaxaca,Oaxaca,Monte Albán,Ruins,4,900,4.7,38955,A Zapotec city on a levelled mountaintop above the valley.,Afternoon,1,17.0747,-96.7558
+brazil-a01,brazil,brazil-rio-de-janeiro,Rio de Janeiro,Christ the Redeemer,Landmark,3,2400,4.8,5159,Take the Corcovado cog train; first departure has the clearest views.,Morning,1,-22.9072,-43.1787
+brazil-a02,brazil,brazil-rio-de-janeiro,Rio de Janeiro,Sugarloaf Mountain,Scenic,3,2600,4.8,30115,Two cable cars; go 90 minutes before sunset.,Evening,1,-22.9,-43.1598
+brazil-a03,brazil,brazil-rio-de-janeiro,Rio de Janeiro,Ipanema & Copacabana,Beach,4,0,4.7,14028,"Posto 9 for the scene, Arpoador rock for the sunset applause.",Afternoon,0,-22.8813,-43.1782
+brazil-a04,brazil,brazil-iguacu-falls,Iguaçu Falls,Iguaçu Falls — Brazil Side,Nature,5,2000,4.9,17830,Panoramic; do the Argentine side the next day for Devil's Throat.,Early morning,1,-25.7169,-54.4112
+brazil-a05,brazil,brazil-iguacu-falls,Iguaçu Falls,Macuco Safari Boat,Adventure,2,4500,4.8,12581,"You will get completely soaked, which is the point.",Morning,1,-25.6754,-54.4499
+brazil-a06,brazil,brazil-salvador,Salvador,Pelourinho Historic Centre,Heritage,3,0,4.6,27157,Free Tuesday-night street music across the whole quarter.,Morning,1,-12.9506,-38.5118
+brazil-a07,brazil,brazil-amazon-manaus,Amazon (Manaus),Amazon Lodge Excursion,Wildlife,48,22000,4.7,18605,"Night caiman spotting, piranha fishing and canopy towers.",Sunset,1,-3.1068,-60.0512
+brazil-a08,brazil,brazil-florianopolis,Florianópolis,Praia Joaquina,Surf,4,0,4.6,41529,Consistent beach break plus sandboarding on the dunes behind.,Sunset,1,-27.6076,-48.5512
+argentina-a01,argentina,argentina-el-calafate,El Calafate,Perito Moreno Glacier,Nature,6,4200,4.9,10767,Boardwalks plus an optional ice trek; calving happens all day.,Afternoon,1,-50.3688,-72.2427
+argentina-a02,argentina,argentina-el-chalten,El Chaltén,Laguna de los Tres,Hiking,9,0,4.9,19994,20 km return to a lake below Fitz Roy; the last km is brutal.,Morning,0,-49.3351,-72.8903
+argentina-a03,argentina,argentina-buenos-aires,Buenos Aires,Tango Show in San Telmo,Culture,3,5500,4.6,2105,Sunday street milongas at Plaza Dorrego are free and better.,Afternoon,1,-34.575,-58.4087
+argentina-a04,argentina,argentina-buenos-aires,Buenos Aires,Recoleta Cemetery,Heritage,2,900,4.6,37245,"4,700 mausoleums including Eva Perón's.",Morning,0,-34.5688,-58.357
+argentina-a05,argentina,argentina-buenos-aires,Buenos Aires,La Boca & Caminito,Culture,2,0,4.3,32143,Go in daylight and stay on the tourist streets.,Sunset,0,-34.5854,-58.3478
+argentina-a06,argentina,argentina-mendoza,Mendoza,Mendoza Wine Route,Wine,8,6800,4.8,5485,"Luján de Cuyo and Uco Valley; hire a driver, not a bike.",Morning,1,-32.8855,-68.8231
+argentina-a07,argentina,argentina-bariloche,Bariloche,Circuito Chico,Scenic,5,1200,4.7,5336,A 60 km lake loop with the Cerro Campanario chairlift.,Afternoon,0,-41.1124,-71.3282
+peru-a01,peru,peru-machu-picchu,Machu Picchu,Machu Picchu Citadel,Ruins,4,5200,4.9,31708,Circuit tickets are timed and capped; buy 2–3 months ahead.,Afternoon,1,-13.1348,-72.5757
+peru-a02,peru,peru-machu-picchu,Machu Picchu,Huayna Picchu Climb,Hiking,3,6800,4.8,37182,"400 people a day, in two slots; steep and exposed.",Afternoon,1,-13.1601,-72.5324
+peru-a03,peru,peru-cusco,Cusco,Rainbow Mountain (Vinicunca),Hiking,12,3500,4.5,25130,"5,036 m — acclimatise in Cusco for three days first.",Early morning,1,-13.5096,-71.9664
+peru-a04,peru,peru-cusco,Cusco,Sacsayhuamán,Ruins,3,1300,4.7,22782,Megalithic Inca walls with stones over 100 tonnes.,Morning,1,-13.5638,-71.9921
+peru-a05,peru,peru-sacred-valley,Sacred Valley,Ollantaytambo Fortress,Ruins,3,1300,4.8,6518,The only place the Inca beat the Spanish in a pitched battle.,Early morning,0,-13.291,-72.0938
+peru-a06,peru,peru-sacred-valley,Sacred Valley,Maras Salt Pans & Moray,Scenic,4,1200,4.7,11713,"3,000 salt terraces still worked by 600 families.",Early morning,1,-13.3338,-72.0579
+peru-a07,peru,peru-arequipa,Arequipa,Colca Canyon Condor Cross,Nature,10,3800,4.7,19274,Twice as deep as the Grand Canyon; condors soar at 8 a.m.,Sunset,1,-16.3982,-71.5544
+peru-a08,peru,peru-lima,Lima,Barranco & Miraflores Food Walk,Food,4,4500,4.8,26190,"Ceviche, anticuchos and pisco sours in one afternoon.",Morning,1,-12.0124,-77.0178
+australia-a01,australia,australia-sydney,Sydney,Sydney Opera House Tour,Landmark,2,2800,4.7,28440,Backstage tours start at 7 a.m. and include breakfast.,Morning,1,-33.8996,151.2243
+australia-a02,australia,australia-sydney,Sydney,Bondi to Coogee Coastal Walk,Hiking,3,0,4.9,35892,6 km of cliff path past Icebergs pool; free and unmissable.,Morning,1,-33.8954,151.1933
+australia-a03,australia,australia-sydney,Sydney,Sydney Harbour BridgeClimb,Adventure,4,22000,4.8,39020,134 m above the water; twilight climbs are the best value.,Afternoon,1,-33.8803,151.1802
+australia-a04,australia,australia-great-barrier-reef-cairns,Great Barrier Reef (Cairns),Great Barrier Reef Outer Pontoon,Diving,9,15000,4.8,41147,Agincourt Ribbon Reefs; intro dives need no certification.,Early morning,1,-16.9385,145.7593
+australia-a05,australia,australia-great-barrier-reef-cairns,Great Barrier Reef (Cairns),Daintree Rainforest,Nature,8,6500,4.7,1579,"The oldest rainforest on earth, at 180 million years.",Evening,1,-16.929,145.783
+australia-a06,australia,australia-melbourne,Melbourne,Great Ocean Road,Roadtrip,12,0,4.9,39016,243 km to the Twelve Apostles; drive it west to east for the views.,Evening,1,-37.8267,144.9846
+australia-a07,australia,australia-uluru,Uluru,Uluru Base Walk & Field of Light,Culture,6,6800,4.9,30121,Climbing is prohibited; the 10 km base walk is the respectful route.,Evening,1,-25.3125,131.0475
+australia-a08,australia,australia-gold-coast,Gold Coast,Currumbin Wildlife Sanctuary,Wildlife,5,3900,4.6,14065,Hand-feed lorikeets at 8 a.m. and 4 p.m.,Evening,1,-27.9989,153.3676
+newzealand-a01,newzealand,newzealand-queenstown,Queenstown,Kawarau Bridge Bungy,Adventure,2,12500,4.8,36747,"The world's first commercial bungy, at 43 m.",Evening,1,-45.0104,168.6305
+newzealand-a02,newzealand,newzealand-queenstown,Queenstown,Shotover Jet,Adventure,1,8500,4.7,12178,360-degree spins through a canyon at 85 km/h.,Afternoon,1,-45.0545,168.6593
+newzealand-a03,newzealand,newzealand-milford-sound,Milford Sound,Milford Sound Cruise,Cruise,4,8000,4.9,16390,Rain makes it better — hundreds of temporary waterfalls appear.,Afternoon,1,-44.6824,167.9379
+newzealand-a04,newzealand,newzealand-rotorua,Rotorua,Te Puia Geothermal & Māori Culture,Culture,4,6200,4.7,28249,Pōhutu geyser erupts up to 20 times a day.,Evening,1,-38.1171,176.2536
+newzealand-a05,newzealand,newzealand-rotorua,Rotorua,Hobbiton Movie Set,Film,4,6800,4.7,24333,44 hobbit holes; ends with a pint at the Green Dragon.,Morning,1,-38.1182,176.2294
+newzealand-a06,newzealand,newzealand-auckland,Auckland,Waiheke Island Wine Tour,Wine,7,9500,4.8,10139,35-minute ferry to Bordeaux-style reds and clifftop tastings.,Evening,1,-36.8617,174.7566
+newzealand-a07,newzealand,newzealand-wanaka,Wanaka,Roys Peak Track,Hiking,6,0,4.9,7472,"16 km return, 1,200 m gain; the viewpoint queue starts at sunrise.",Early morning,1,-44.726,169.1531
+newzealand-a08,newzealand,newzealand-milford-sound,Milford Sound,Franz Josef Heli-Hike,Adventure,4,32000,4.8,23167,The only way onto the upper glacier since the terminus retreated.,Afternoon,1,-44.6489,167.9377
+southafrica-a01,southafrica,southafrica-cape-town,Cape Town,Table Mountain Cableway,Scenic,3,1900,4.8,2211,Rotating cars; check the webcam — it closes for wind often.,Evening,1,-33.8991,18.4257
+southafrica-a02,southafrica,southafrica-cape-town,Cape Town,Cape Point & Boulders Penguins,Nature,8,2600,4.8,40498,Chapman's Peak Drive is the best road in the country.,Morning,1,-33.9054,18.4002
+southafrica-a03,southafrica,southafrica-cape-town,Cape Town,Robben Island,History,4,2400,4.7,6377,Guided by former political prisoners; ferries cancel in swell.,Afternoon,1,-33.9434,18.403
+southafrica-a04,southafrica,southafrica-kruger-national-park,Kruger National Park,Kruger Sunrise Game Drive,Safari,4,4500,4.9,7041,Gates open at 5:30 a.m. — the Big Five are active at first light.,Sunset,1,-23.9558,31.5468
+southafrica-a05,southafrica,southafrica-stellenbosch,Stellenbosch,Wine Tram,Wine,7,4200,4.8,9561,Hop-on-hop-off between eight estates; the blue line is the classic.,Afternoon,1,-33.9505,18.8631
+southafrica-a06,southafrica,southafrica-garden-route-knysna,Garden Route (Knysna),Bloukrans Bridge Bungy,Adventure,3,9500,4.8,9069,216 m — the highest commercial bridge bungy in the world.,Sunset,1,-34.0591,23.065
+southafrica-a07,southafrica,southafrica-garden-route-knysna,Garden Route (Knysna),Tsitsikamma Suspension Bridge,Nature,3,900,4.7,27854,Storms River mouth where forest meets a violent coast.,Afternoon,0,-34.0202,23.0522
+southafrica-a08,southafrica,southafrica-johannesburg,Johannesburg,Apartheid Museum,History,3,1200,4.9,35357,Your ticket randomly assigns you an entrance — white or non-white.,Sunset,0,-26.1805,28.0638
+egypt-a01,egypt,egypt-cairo,Cairo,Pyramids of Giza & Sphinx,Ruins,5,2200,4.8,17370,Enter the Great Pyramid for extra; go at 8 a.m. before the heat.,Early morning,1,30.0528,31.2602
+egypt-a02,egypt,egypt-cairo,Cairo,Grand Egyptian Museum,Museum,4,3000,4.9,28765,"The complete Tutankhamun collection, 5,000 objects in one gallery.",Sunset,1,30.037,31.2461
+egypt-a03,egypt,egypt-cairo,Cairo,Khan el-Khalili Bazaar,Market,3,0,4.4,12203,Fishawi's café has been open more or less continuously since 1797.,Evening,0,30.0753,31.2503
+egypt-a04,egypt,egypt-luxor,Luxor,Valley of the Kings,Ruins,4,2600,4.8,8335,Three tombs included; Seti I and Nefertari cost extra and are worth it.,Early morning,1,25.7081,32.6449
+egypt-a05,egypt,egypt-luxor,Luxor,Karnak Temple,Ruins,3,1400,4.8,23047,"134 columns in the hypostyle hall, some 21 m tall.",Afternoon,0,25.7024,32.6446
+egypt-a06,egypt,egypt-aswan,Aswan,Abu Simbel,Ruins,10,3200,4.9,8485,Relocated stone by stone in the 1960s; leave Aswan at 4 a.m.,Early morning,1,24.1183,32.9038
+egypt-a07,egypt,egypt-sharm-el-sheikh,Sharm El Sheikh,Ras Mohammed Diving,Diving,8,6500,4.8,22272,Shark Reef and Yolanda wreck in a single drift.,Morning,1,27.8989,34.3149
+egypt-a08,egypt,egypt-hurghada,Hurghada,Giftun Island Snorkelling,Beach,7,2400,4.5,8414,Protected reef with genuinely good visibility year-round.,Morning,1,27.2891,33.8075
+morocco-a01,morocco,morocco-marrakech,Marrakech,Jemaa el-Fnaa at Dusk,Culture,3,0,4.6,37701,Food stalls appear at sunset; pick a busy one with locals.,Sunset,1,31.6419,-7.9982
+morocco-a02,morocco,morocco-marrakech,Marrakech,Bahia Palace & Saadian Tombs,Palace,3,900,4.6,7828,Late-19th-century zellij tilework at its absolute peak.,Sunset,1,31.6335,-7.9641
+morocco-a03,morocco,morocco-marrakech,Marrakech,Jardin Majorelle & YSL Museum,Garden,2,1600,4.5,13973,Book online; the cobalt blue was mixed by Majorelle himself.,Afternoon,1,31.6392,-7.9642
+morocco-a04,morocco,morocco-merzouga-sahara,Merzouga (Sahara),Erg Chebbi Camel Trek,Desert,20,7500,4.9,28501,"Sunset ride into 150 m dunes, overnight in a Berber camp.",Evening,1,31.105,-3.9908
+morocco-a05,morocco,morocco-chefchaouen,Chefchaouen,Blue Medina Walk,Photography,3,0,4.7,13710,Ras El Maa spring and the Spanish Mosque at golden hour.,Early morning,0,35.184,-5.2534
+morocco-a06,morocco,morocco-fes,Fes,Chouara Tannery,Heritage,2,300,4.4,33757,Take the mint sprig they offer you — you will need it.,Sunset,1,33.998,-5.0032
+morocco-a07,morocco,morocco-fes,Fes,Fes el-Bali Medina,Heritage,4,0,4.7,28163,"9,000 alleys and no cars; hire a guide for the first half-day.",Afternoon,1,34.0445,-4.9805
+morocco-a08,morocco,morocco-essaouira,Essaouira,Essaouira Ramparts & Port,Coast,3,0,4.6,38927,Game of Thrones' Astapor; the fish grills at the port are the meal.,Evening,1,31.4828,-9.7466
+kenya-a01,kenya,kenya-masai-mara,Masai Mara,Mara River Crossing,Safari,8,12000,4.9,2201,July to October; crossings are unpredictable — allow several days.,Early morning,1,-1.4322,35.0295
+kenya-a02,kenya,kenya-masai-mara,Masai Mara,Hot-Air Balloon Safari,Adventure,4,38000,4.9,13328,Dawn flight over the plains with a champagne bush breakfast.,Sunset,1,-1.4127,34.9966
+kenya-a03,kenya,kenya-masai-mara,Masai Mara,Maasai Village Visit,Culture,2,2000,4.3,1489,Agree the fee before entering; choose a community-run village.,Early morning,1,-1.372,35.0396
+kenya-a04,kenya,kenya-amboseli,Amboseli,Amboseli Elephant Herds,Safari,6,5500,4.8,26486,Observation Hill at dawn for Kilimanjaro without cloud.,Sunset,1,-2.6407,37.2466
+kenya-a05,kenya,kenya-nairobi,Nairobi,David Sheldrick Elephant Orphanage,Wildlife,2,1500,4.8,32055,One public hour daily at 11 a.m.; fostering gets you a private visit.,Afternoon,1,-1.2749,36.8319
+kenya-a06,kenya,kenya-nairobi,Nairobi,Giraffe Centre,Wildlife,2,1200,4.6,1183,Feed endangered Rothschild's giraffes from a raised platform.,Evening,0,-1.3241,36.831
+kenya-a07,kenya,kenya-diani-beach,Diani Beach,Diani Reef Snorkel & Dhow,Beach,5,3200,4.7,35471,Kisite Marine Park has dolphins most mornings.,Early morning,1,-4.29,39.5806
+kenya-a08,kenya,kenya-lake-nakuru,Lake Nakuru,Lake Nakuru Rhino Drive,Safari,5,4800,4.7,16971,"Both black and white rhino, plus Rothschild's giraffe.",Sunset,1,-0.3455,36.0735
+tanzania-a01,tanzania,tanzania-serengeti,Serengeti,Serengeti Migration Game Drive,Safari,8,13500,4.9,40280,Follow the herds; the calving season in the south is February.,Evening,1,-2.3069,34.8094
+tanzania-a02,tanzania,tanzania-serengeti,Serengeti,Serengeti Balloon Safari,Adventure,4,45000,4.9,4190,"One hour at dawn, landing to a full bush breakfast.",Afternoon,1,-2.3326,34.8248
+tanzania-a03,tanzania,tanzania-ngorongoro-crater,Ngorongoro Crater,Ngorongoro Crater Descent,Safari,8,16000,4.9,37542,600 m down into a caldera with a near-guaranteed Big Five.,Afternoon,1,-3.1624,35.5887
+tanzania-a04,tanzania,tanzania-zanzibar,Zanzibar,Stone Town & Spice Tour,Culture,5,3200,4.6,34633,Freddie Mercury's birthplace and a working clove plantation.,Early morning,1,-6.1956,39.195
+tanzania-a05,tanzania,tanzania-zanzibar,Zanzibar,Nungwi & Mnemba Snorkel,Beach,6,4500,4.8,15335,Mnemba atoll has dolphins and a protected reef wall.,Evening,1,-6.1881,39.2357
+tanzania-a06,tanzania,tanzania-mount-kilimanjaro,Mount Kilimanjaro,Kilimanjaro Machame Route,Trekking,168,165000,4.8,27862,Seven days for the best acclimatisation and summit odds.,Evening,1,-3.0752,37.369
+tanzania-a07,tanzania,tanzania-tarangire,Tarangire,Tarangire Baobab Drive,Safari,6,6500,4.7,33065,Dry season concentrates thousands of elephants on the river.,Afternoon,1,-3.9769,35.9813
+vietnam-a01,vietnam,vietnam-ha-long-bay,Ha Long Bay,Ha Long Bay Overnight Cruise,Cruise,24,9500,4.7,12553,Choose Lan Ha Bay for the same karsts with a third of the boats.,Evening,1,20.8975,107.2185
+vietnam-a02,vietnam,vietnam-ha-long-bay,Ha Long Bay,Sung Sot Cave,Nature,2,500,4.5,15805,The 'Surprise Cave' — three vast chambers with lighting.,Morning,0,20.8897,107.2063
+vietnam-a03,vietnam,vietnam-hoi-an,Hoi An,Hoi An Ancient Town,Heritage,4,400,4.8,26539,Ticket covers five heritage houses; lanterns light at 6 p.m.,Sunset,1,15.8464,108.3651
+vietnam-a04,vietnam,vietnam-hoi-an,Hoi An,Custom Tailoring,Shopping,24,6000,4.6,14218,Allow 48 hours and two fittings for a proper suit.,Evening,1,15.8716,108.3091
+vietnam-a05,vietnam,vietnam-hanoi,Hanoi,Hanoi Street Food Walk,Food,3,1800,4.8,7697,"Bun cha, banh cuon and egg coffee in the Old Quarter.",Evening,1,21.0518,105.8554
+vietnam-a06,vietnam,vietnam-ho-chi-minh-city,Ho Chi Minh City,Cu Chi Tunnels,History,5,1500,4.6,22297,"Go to Ben Duoc rather than Ben Dinh — fewer crowds, more original.",Afternoon,1,10.8427,106.6
+vietnam-a07,vietnam,vietnam-sapa,Sapa,Sapa Rice Terrace Trek,Trekking,8,2200,4.8,31887,Two-day homestay treks through Lao Chai and Ta Van.,Early morning,1,22.3205,103.8504
+vietnam-a08,vietnam,vietnam-phong-nha,Phong Nha,Paradise & Phong Nha Caves,Caves,6,2800,4.8,39160,31 km long; the first kilometre has a boardwalk.,Early morning,1,17.6128,106.3098
+malaysia-a01,malaysia,malaysia-kuala-lumpur,Kuala Lumpur,Petronas Twin Towers Skybridge,Landmark,2,1900,4.7,29288,Level 86 observation deck; buy the first slot of the day.,Afternoon,1,3.1194,101.6757
+malaysia-a02,malaysia,malaysia-kuala-lumpur,Kuala Lumpur,Batu Caves,Temple,2,0,4.5,27659,272 rainbow steps to a limestone cave temple; free.,Afternoon,1,3.1584,101.684
+malaysia-a03,malaysia,malaysia-kuala-lumpur,Kuala Lumpur,Jalan Alor Food Street,Food,2,900,4.5,16094,Opens around 5 p.m.; grilled chicken wings are the order.,Evening,0,3.1512,101.6932
+malaysia-a04,malaysia,malaysia-penang-george-town,Penang (George Town),George Town Street Art Trail,Art,3,0,4.6,860,Ernest Zacharevic's murals plus 52 wrought-iron cartoons.,Morning,1,5.4199,100.3513
+malaysia-a05,malaysia,malaysia-penang-george-town,Penang (George Town),Penang Hill & Kek Lok Si,Scenic,4,800,4.6,3670,Funicular to 833 m and the largest Buddhist temple in Malaysia.,Afternoon,1,5.4106,100.2991
+malaysia-a06,malaysia,malaysia-langkawi,Langkawi,Langkawi Sky Bridge,Scenic,3,1800,4.5,5648,A 125 m curved pedestrian bridge suspended at 660 m.,Sunset,1,6.3657,99.8296
+malaysia-a07,malaysia,malaysia-borneo-kota-kinabalu,Borneo (Kota Kinabalu),Sepilok Orangutan Centre,Wildlife,4,1500,4.8,27665,"Feeding platforms at 10 a.m. and 3 p.m.; rehabilitation, not a zoo.",Sunset,1,5.9832,116.0894
+malaysia-a08,malaysia,malaysia-cameron-highlands,Cameron Highlands,Boh Tea Plantation,Nature,3,0,4.6,33233,Free factory tour; the cliff-edge tea room has the view.,Early morning,1,4.4667,101.4041
+srilanka-a01,srilanka,srilanka-colombo,Colombo,Galle Face Green & Pettah,Culture,3,0,4.3,36626,Kottu roti stalls from 5 p.m. along the seafront.,Evening,1,6.9492,79.8418
+srilanka-a02,srilanka,srilanka-kandy,Kandy,Temple of the Sacred Tooth,Temple,2,500,4.7,11467,Three daily pujas; the evening one is the most atmospheric.,Afternoon,0,7.3004,80.6465
+srilanka-a03,srilanka,srilanka-kandy,Kandy,Kandy to Ella Train,Scenic Rail,7,400,4.9,24007,Book second-class reserved; the left side has the tea-estate views.,Afternoon,1,7.3182,80.6401
+srilanka-a04,srilanka,srilanka-ella,Ella,Nine Arch Bridge,Landmark,2,0,4.7,30988,Trains cross roughly every two hours — check the local timetable.,Early morning,0,6.841,81.0598
+srilanka-a05,srilanka,srilanka-ella,Ella,Little Adam's Peak,Hiking,2,0,4.7,27691,An easy 45-minute climb with a 360-degree hill-country view.,Morning,0,6.8318,81.0273
+srilanka-a06,srilanka,srilanka-galle,Galle,Galle Fort Ramparts,Heritage,3,0,4.7,11007,Walk the walls at sunset; the lighthouse end is best.,Evening,1,6.0571,80.2236
+srilanka-a07,srilanka,srilanka-yala-national-park,Yala National Park,Yala Leopard Safari,Safari,6,5500,4.7,29449,Block 1 has the density; a 5:30 a.m. start is essential.,Sunset,1,6.3686,81.519
+srilanka-a08,srilanka,srilanka-sigiriya,Sigiriya,Sigiriya Rock Fortress,Ruins,4,3000,4.8,3479,"1,200 steps; climb Pidurangala opposite for the classic photo.",Sunset,1,7.9669,80.7765
+nepal-a01,nepal,nepal-kathmandu,Kathmandu,Boudhanath Stupa,Spiritual,2,400,4.8,9033,Join the evening kora with butter lamps and monks.,Afternoon,1,27.694,85.3524
+nepal-a02,nepal,nepal-kathmandu,Kathmandu,Patan Durbar Square,Heritage,3,1000,4.7,31956,"Newari craftsmanship at its finest, largely restored post-2015.",Morning,0,27.711,85.3087
+nepal-a03,nepal,nepal-pokhara,Pokhara,Sarangkot Sunrise,Scenic,3,300,4.7,21049,Annapurna and Machhapuchhre going pink at 6 a.m.,Morning,1,28.2134,84.0181
+nepal-a04,nepal,nepal-pokhara,Pokhara,Paragliding over Phewa Lake,Adventure,2,6500,4.8,4728,30-minute tandem with Himalayan thermals — among the world's best.,Early morning,1,28.1954,83.9604
+nepal-a05,nepal,nepal-everest-base-camp,Everest Base Camp,Everest Base Camp Trek,Trekking,288,95000,4.9,12445,12–14 days round trip; TIMS and Sagarmatha permits required.,Sunset,1,28.0343,86.8621
+nepal-a06,nepal,nepal-kathmandu,Kathmandu,Everest Scenic Flight,Scenic,1,17000,4.6,29845,"One hour, guaranteed window seat, no altitude sickness.",Evening,1,27.6969,85.3336
+nepal-a07,nepal,nepal-chitwan,Chitwan,Chitwan Jungle Safari,Wildlife,8,5500,4.6,5367,Jeep and canoe; one-horned rhino sightings are near-certain.,Early morning,1,27.5445,84.3878
+nepal-a08,nepal,nepal-annapurna-circuit,Annapurna Circuit,Thorong La Pass,Trekking,240,78000,4.9,34851,"5,416 m — the highest trekking pass most people will ever cross.",Evening,1,28.5671,83.829
+maldives-a01,maldives,maldives-baa-atoll,Baa Atoll,Manta Point Snorkel,Wildlife,4,8500,4.9,39279,"Hanifaru Bay, May to November; permit-limited and unforgettable.",Early morning,1,5.1304,73.0577
+maldives-a02,maldives,maldives-ari-atoll,Ari Atoll,Whale Shark Excursion,Wildlife,6,9500,4.8,26916,South Ari is one of few year-round aggregation sites on earth.,Sunset,1,3.891,72.8153
+maldives-a03,maldives,maldives-male-atoll,Malé Atoll,House Reef Dive,Diving,3,7500,4.8,32740,Most resorts have a wall dive within 50 m of the jetty.,Sunset,1,4.1739,73.5244
+maldives-a04,maldives,maldives-male-atoll,Malé Atoll,Sandbank Picnic,Beach,4,12000,4.9,3087,A private strip of sand with nothing on it but your lunch.,Evening,1,4.1602,73.4784
+maldives-a05,maldives,maldives-ari-atoll,Ari Atoll,Sunset Dolphin Cruise,Cruise,2,5500,4.7,29631,Spinner dolphin pods of 100+ are routine here.,Morning,1,3.8949,72.8223
+maldives-a06,maldives,maldives-maafushi,Maafushi,Local Island Day Trip,Culture,6,3500,4.5,4124,Bikini beaches are separated; the rest of the island is conservative.,Sunset,1,3.9207,73.5154
+maldives-a07,maldives,maldives-male-atoll,Malé Atoll,Seaplane Scenic Transfer,Scenic,1,32000,4.8,20732,The atoll from 300 m is the photo everyone comes for.,Early morning,1,4.1694,73.5277
+philippines-a01,philippines,philippines-el-nido,El Nido,El Nido Island Hopping Tour A,Island,8,2800,4.8,18196,"Big and Small Lagoon, Secret Lagoon, Shimizu and Seven Commandos.",Early morning,1,11.2063,119.4337
+philippines-a02,philippines,philippines-el-nido,El Nido,Nacpan Beach,Beach,5,800,4.7,36362,Four kilometres of sand and almost no development.,Morning,0,11.1725,119.4375
+philippines-a03,philippines,philippines-boracay,Boracay,White Beach,Beach,4,0,4.7,37101,Station 1 has the finest sand; paraw sailboats at sunset.,Morning,0,11.964,121.9044
+philippines-a04,philippines,philippines-palawan-coron,Palawan (Coron),Kayangan Lake,Nature,4,1500,4.9,8695,Said to be the cleanest lake in the country; 150 steps up and down.,Afternoon,1,11.9907,120.2068
+philippines-a05,philippines,philippines-palawan-coron,Palawan (Coron),Coron Wreck Diving,Diving,8,7500,4.8,24606,A dozen WWII Japanese wrecks at 10–40 m.,Morning,1,12.0275,120.1889
+philippines-a06,philippines,philippines-siargao,Siargao,Cloud 9 Surf Break,Surf,4,1200,4.7,6016,A hollow reef break; September to November is peak.,Afternoon,0,9.8561,126.0243
+philippines-a07,philippines,philippines-siargao,Siargao,Sugba Lagoon,Nature,6,2400,4.8,2650,Paddleboards and a diving platform in luminous green water.,Evening,1,9.8182,126.0362
+philippines-a08,philippines,philippines-manila,Manila,Intramuros Walking Tour,History,3,1600,4.6,36246,"Fort Santiago and San Agustin, the oldest church in the Philippines.",Morning,1,14.626,120.9803
+southkorea-a01,southkorea,southkorea-seoul,Seoul,Gyeongbokgung Palace,Palace,3,200,4.7,5287,Free entry if you wear hanbok; guard-changing at 10 a.m. and 2 p.m.,Afternoon,0,37.5392,126.9781
+southkorea-a02,southkorea,southkorea-seoul,Seoul,Bukchon Hanok Village,Heritage,2,0,4.5,4380,People live here — quiet hours are enforced from 5 p.m.,Afternoon,1,37.5418,126.999
+southkorea-a03,southkorea,southkorea-seoul,Seoul,N Seoul Tower,Viewpoint,3,1100,4.5,36772,Take the Namsan cable car up and walk the forest path down.,Evening,1,37.5752,126.9788
+southkorea-a04,southkorea,southkorea-seoul,Seoul,DMZ & JSA Tour,History,8,6500,4.7,24200,Passport required; JSA access depends on the security situation.,Evening,1,37.5899,126.952
+southkorea-a05,southkorea,southkorea-busan,Busan,Gamcheon Culture Village,Art,3,0,4.6,41277,A hillside of painted houses often called the Machu Picchu of Busan.,Evening,1,35.1585,129.0812
+southkorea-a06,southkorea,southkorea-busan,Busan,Jagalchi Fish Market,Food,2,1200,4.5,8434,"Pick your fish downstairs, eat it upstairs.",Evening,1,35.1476,129.065
+southkorea-a07,southkorea,southkorea-jeju-island,Jeju Island,Seongsan Ilchulbong,Hiking,2,300,4.7,6331,A tuff cone crater rising from the sea; sunrise is the name.,Early morning,0,33.5312,126.5026
+southkorea-a08,southkorea,southkorea-gyeongju,Gyeongju,Bulguksa Temple,Temple,3,400,4.7,34984,8th-century Silla architecture and a UNESCO site.,Early morning,0,35.8791,129.2154
+china-a01,china,china-beijing,Beijing,Great Wall at Mutianyu,Landmark,6,3200,4.9,5096,"Restored, cable-car access and far quieter than Badaling.",Morning,1,39.9332,116.4305
+china-a02,china,china-beijing,Beijing,Forbidden City,Palace,4,800,4.8,37807,"980 buildings; passport required, and tickets are online-only.",Afternoon,1,39.8823,116.4196
+china-a03,china,china-beijing,Beijing,Temple of Heaven,Temple,3,500,4.6,13731,Come at 7 a.m. to see the park full of tai chi and choirs.,Early morning,0,39.9236,116.3754
+china-a04,china,china-shanghai,Shanghai,The Bund & Yu Garden,Heritage,4,500,4.7,28865,Colonial waterfront facing Pudong's skyline; best after dark.,Evening,1,31.258,121.4753
+china-a05,china,china-shanghai,Shanghai,Shanghai Tower Observation,Viewpoint,2,2200,4.6,3544,"118th floor, 546 m, and the world's fastest lift.",Early morning,1,31.2029,121.4807
+china-a06,china,china-zhangjiajie,Zhangjiajie,Zhangjiajie Glass Bridge & Avatar Peaks,Nature,8,4200,4.8,609,The Bailong lift climbs 326 m up a sheer cliff face.,Afternoon,1,29.1074,110.4811
+china-a07,china,china-xi-an,Xi'an,Terracotta Army,Ruins,4,1600,4.8,1692,"8,000 figures, no two faces alike; Pit 1 is the money shot.",Early morning,1,34.3488,108.9139
+china-a08,china,china-guilin-yangshuo,Guilin & Yangshuo,Li River Bamboo Raft,Scenic,4,1800,4.8,9148,Yangdi to Xingping — the view printed on the ¥20 note.,Afternoon,1,24.7824,110.605
+china-a09,china,china-chengdu,Chengdu,Chengdu Panda Base,Wildlife,4,700,4.8,29839,Arrive at 7:30 a.m. opening; pandas sleep from mid-morning.,Early morning,0,30.58,104.0392
+iceland-a01,iceland,iceland-reykjavik,Reykjavík,Blue Lagoon,Spa,3,8500,4.6,7067,Pre-book — walk-ups are not accepted. Sky Lagoon is a quieter option.,Early morning,1,64.1431,-21.9209
+iceland-a02,iceland,iceland-reykjavik,Reykjavík,Northern Lights Hunt,Aurora,4,6500,4.6,6396,September to March; most operators re-book you free if it's cloudy.,Morning,1,64.1644,-21.9299
+iceland-a03,iceland,iceland-golden-circle,Golden Circle,"Þingvellir, Geysir & Gullfoss",Nature,8,0,4.8,12450,Free to enter; Strokkur erupts every 6–10 minutes.,Evening,1,64.3146,-20.1049
+iceland-a04,iceland,iceland-vik-south-coast,Vík & South Coast,Seljalandsfoss & Skógafoss,Waterfall,4,0,4.8,41634,You can walk behind Seljalandsfoss — bring a waterproof.,Sunset,0,63.4491,-19.0393
+iceland-a05,iceland,iceland-vik-south-coast,Vík & South Coast,Reynisfjara Black Beach,Beach,2,0,4.7,28475,Sneaker waves kill people here; never turn your back on the sea.,Early morning,0,63.3938,-19.0217
+iceland-a06,iceland,iceland-jokulsarlon,Jökulsárlón,Jökulsárlón & Diamond Beach,Glacier,4,0,4.9,14640,Free to view; amphibious boat tours run May to October.,Early morning,0,64.0888,-16.2445
+iceland-a07,iceland,iceland-jokulsarlon,Jökulsárlón,Ice Cave Tour,Adventure,4,16000,4.9,31410,"November to March only, inside Vatnajökull.",Sunset,1,64.0479,-16.2384
+iceland-a08,iceland,iceland-akureyri,Akureyri,Húsavík Whale Watching,Wildlife,4,9500,4.8,4145,Humpbacks and blue whales; June to August has 98% sighting rates.,Sunset,1,65.7119,-18.1019
+norway-a01,norway,norway-oslo,Oslo,Oslo Opera House Roof,Architecture,2,0,4.7,21465,"You can walk up the entire sloping roof, free, any time.",Evening,0,59.8981,10.7461
+norway-a02,norway,norway-oslo,Oslo,Viking Ship Museum,Museum,2,1400,4.6,34543,Closed for rebuild until 2027 — check before you plan around it.,Sunset,1,59.9081,10.7218
+norway-a03,norway,norway-bergen,Bergen,Bryggen Wharf & Fløibanen,Heritage,3,1200,4.7,12084,Hanseatic wooden warehouses plus a funicular to 320 m.,Evening,1,60.3667,5.305
+norway-a04,norway,norway-bergen,Bergen,Nærøyfjord Cruise,Fjord,5,5500,4.9,30864,The narrowest fjord in the world at 250 m across.,Evening,1,60.4144,5.3222
+norway-a05,norway,norway-bergen,Bergen,Flåm Railway,Scenic Rail,2,4800,4.8,27264,"20 km, 866 m of climb, and one of the steepest lines anywhere.",Early morning,1,60.4107,5.3041
+norway-a06,norway,norway-troms,Tromsø,Tromsø Aurora Chase,Aurora,6,11000,4.8,20946,"Guides drive to clear sky, sometimes 200 km into Finland.",Morning,1,69.6645,18.9427
+norway-a07,norway,norway-troms,Tromsø,Husky Sledding,Adventure,4,14000,4.8,7145,Self-drive teams from December to April.,Morning,1,69.6798,18.9815
+norway-a08,norway,norway-lofoten-islands,Lofoten Islands,Reinebringen Hike,Hiking,3,0,4.9,29636,"1,566 sherpa steps to the most photographed view in Norway.",Early morning,0,68.2284,13.6197
+norway-a09,norway,norway-geirangerfjord,Geirangerfjord,Geiranger Seven Sisters,Fjord,3,3800,4.8,10383,Fjord ferry to Hellesylt passes both waterfalls.,Afternoon,1,62.0752,7.2125
+czechia-a01,czechia,czechia-prague,Prague,Prague Castle & St Vitus,Castle,4,1200,4.7,13447,The largest ancient castle complex in the world; circuit B is enough.,Afternoon,0,50.0968,14.4494
+czechia-a02,czechia,czechia-prague,Prague,Charles Bridge at Dawn,Landmark,1,0,4.8,34718,By 8 a.m. it is packed; at 6 a.m. it is yours.,Sunset,0,50.0721,14.4274
+czechia-a03,czechia,czechia-prague,Prague,Old Town Astronomical Clock,Landmark,1,0,4.4,9138,The hourly show is short — the tower view is the better ticket.,Afternoon,0,50.0774,14.4642
+czechia-a04,czechia,czechia-prague,Prague,Beer Spa & Pilsner Tasting,Experience,2,3200,4.5,22350,Czechs drink more beer per head than anyone on earth.,Afternoon,1,50.0829,14.4724
+czechia-a05,czechia,czechia-cesky-krumlov,Český Krumlov,Český Krumlov Castle,Castle,3,1100,4.8,16149,Includes a baroque theatre from 1680 with original machinery.,Evening,0,48.8261,14.3203
+czechia-a06,czechia,czechia-karlovy-vary,Karlovy Vary,Mill Colonnade & Spa Walk,Spa,3,0,4.6,27330,Buy a porcelain sipping cup and try all thirteen springs.,Afternoon,0,50.2068,12.8534
+czechia-a07,czechia,czechia-brno,Brno,Villa Tugendhat,Architecture,2,1400,4.7,10093,Mies van der Rohe's 1930 masterpiece; book weeks ahead.,Early morning,1,49.2164,16.6004
+czechia-a08,czechia,czechia-bohemian-switzerland,Bohemian Switzerland,Pravčická Brána,Nature,5,900,4.8,10168,The largest natural sandstone arch in Europe.,Morning,1,50.8687,14.2886

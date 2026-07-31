@@ -1,0 +1,1478 @@
+city_id,country_id,city,day_offset,day_name,high_c,low_c,condition,icon,precip_chance_pct,wind_kph,uv_index
+india-new-delhi,india,New Delhi,0,Today,29.1,19.0,Showers,cloud-rain,10,20,10
+india-new-delhi,india,New Delhi,1,Tomorrow,29.3,20.7,Heavy rain,cloud-lightning,54,8,5
+india-new-delhi,india,New Delhi,2,Day 3,27.7,21.7,Sunny,sun,74,9,6
+india-new-delhi,india,New Delhi,3,Day 4,16.4,7.4,Partly cloudy,cloud-sun,64,31,10
+india-new-delhi,india,New Delhi,4,Day 5,31.7,24.2,Sunny,sun,82,27,7
+india-new-delhi,india,New Delhi,5,Day 6,28.0,19.3,Sunny,sun,70,11,2
+india-new-delhi,india,New Delhi,6,Day 7,23.8,17.4,Showers,cloud-rain,18,5,9
+india-goa,india,Goa,0,Today,30.8,23.5,Partly cloudy,cloud-sun,58,13,4
+india-goa,india,Goa,1,Tomorrow,17.9,7.5,Partly cloudy,cloud-sun,92,21,9
+india-goa,india,Goa,2,Day 3,22.3,12.2,Sunny,sun,2,28,9
+india-goa,india,Goa,3,Day 4,29.0,20.0,Sunny,sun,7,8,4
+india-goa,india,Goa,4,Day 5,24.9,14.3,Sunny,sun,81,14,6
+india-goa,india,Goa,5,Day 6,31.0,21.0,Sunny,sun,8,24,6
+india-goa,india,Goa,6,Day 7,17.4,10.5,Partly cloudy,cloud-sun,65,18,1
+india-jaipur,india,Jaipur,0,Today,22.4,16.1,Showers,cloud-rain,93,4,4
+india-jaipur,india,Jaipur,1,Tomorrow,32.0,23.7,Partly cloudy,cloud-sun,38,27,3
+india-jaipur,india,Jaipur,2,Day 3,17.5,10.1,Sunny,sun,39,31,3
+india-jaipur,india,Jaipur,3,Day 4,28.1,20.8,Showers,cloud-rain,28,22,4
+india-jaipur,india,Jaipur,4,Day 5,20.5,10.3,Sunny,sun,59,37,10
+india-jaipur,india,Jaipur,5,Day 6,21.6,13.8,Showers,cloud-rain,26,33,8
+india-jaipur,india,Jaipur,6,Day 7,17.5,8.6,Partly cloudy,cloud-sun,46,22,7
+india-manali,india,Manali,0,Today,25.5,17.7,Heavy rain,cloud-lightning,76,15,6
+india-manali,india,Manali,1,Tomorrow,16.3,7.7,Sunny,sun,10,23,7
+india-manali,india,Manali,2,Day 3,32.3,24.6,Sunny,sun,32,19,8
+india-manali,india,Manali,3,Day 4,31.7,22.4,Sunny,sun,45,17,7
+india-manali,india,Manali,4,Day 5,29.7,22.8,Sunny,sun,33,21,4
+india-manali,india,Manali,5,Day 6,18.6,9.6,Partly cloudy,cloud-sun,59,6,4
+india-manali,india,Manali,6,Day 7,22.5,12.5,Heavy rain,cloud-lightning,85,19,1
+india-kochi,india,Kochi,0,Today,23.4,16.1,Showers,cloud-rain,29,4,3
+india-kochi,india,Kochi,1,Tomorrow,27.3,18.8,Showers,cloud-rain,64,27,3
+india-kochi,india,Kochi,2,Day 3,27.9,20.3,Sunny,sun,49,17,9
+india-kochi,india,Kochi,3,Day 4,27.1,18.6,Partly cloudy,cloud-sun,18,23,2
+india-kochi,india,Kochi,4,Day 5,31.1,22.4,Heavy rain,cloud-lightning,92,35,8
+india-kochi,india,Kochi,5,Day 6,29.3,18.9,Sunny,sun,31,19,8
+india-kochi,india,Kochi,6,Day 7,34.0,24.1,Showers,cloud-rain,13,25,7
+india-udaipur,india,Udaipur,0,Today,27.0,20.5,Sunny,sun,93,15,1
+india-udaipur,india,Udaipur,1,Tomorrow,16.9,10.6,Sunny,sun,20,26,2
+india-udaipur,india,Udaipur,2,Day 3,21.1,14.8,Sunny,sun,13,5,4
+india-udaipur,india,Udaipur,3,Day 4,18.8,12.2,Partly cloudy,cloud-sun,16,9,1
+india-udaipur,india,Udaipur,4,Day 5,28.1,20.9,Sunny,sun,31,18,10
+india-udaipur,india,Udaipur,5,Day 6,28.4,20.0,Heavy rain,cloud-lightning,95,26,9
+india-udaipur,india,Udaipur,6,Day 7,28.0,18.8,Partly cloudy,cloud-sun,42,18,9
+india-rishikesh,india,Rishikesh,0,Today,22.5,12.4,Heavy rain,cloud-lightning,35,17,5
+india-rishikesh,india,Rishikesh,1,Tomorrow,32.4,23.8,Sunny,sun,7,35,2
+india-rishikesh,india,Rishikesh,2,Day 3,22.4,14.4,Sunny,sun,6,20,10
+india-rishikesh,india,Rishikesh,3,Day 4,26.1,15.6,Sunny,sun,87,23,4
+india-rishikesh,india,Rishikesh,4,Day 5,22.2,13.6,Sunny,sun,21,16,3
+india-rishikesh,india,Rishikesh,5,Day 6,19.3,13.1,Showers,cloud-rain,55,11,8
+india-rishikesh,india,Rishikesh,6,Day 7,20.8,14.5,Sunny,sun,18,4,8
+india-leh,india,Leh,0,Today,23.7,13.6,Sunny,sun,41,10,4
+india-leh,india,Leh,1,Tomorrow,26.3,16.1,Sunny,sun,47,12,7
+india-leh,india,Leh,2,Day 3,20.0,11.1,Showers,cloud-rain,10,8,3
+india-leh,india,Leh,3,Day 4,22.4,15.1,Sunny,sun,20,15,4
+india-leh,india,Leh,4,Day 5,20.2,11.3,Sunny,sun,45,18,10
+india-leh,india,Leh,5,Day 6,30.5,23.4,Sunny,sun,4,25,3
+india-leh,india,Leh,6,Day 7,29.7,21.4,Sunny,sun,39,22,9
+thailand-bangkok,thailand,Bangkok,0,Today,17.2,11.2,Sunny,sun,68,24,7
+thailand-bangkok,thailand,Bangkok,1,Tomorrow,17.3,8.4,Sunny,sun,45,7,8
+thailand-bangkok,thailand,Bangkok,2,Day 3,34.6,26.2,Sunny,sun,77,37,2
+thailand-bangkok,thailand,Bangkok,3,Day 4,28.2,17.3,Sunny,sun,89,25,3
+thailand-bangkok,thailand,Bangkok,4,Day 5,24.9,16.6,Showers,cloud-rain,93,36,1
+thailand-bangkok,thailand,Bangkok,5,Day 6,32.7,25.6,Showers,cloud-rain,47,23,4
+thailand-bangkok,thailand,Bangkok,6,Day 7,30.3,24.1,Partly cloudy,cloud-sun,56,7,7
+thailand-chiang-mai,thailand,Chiang Mai,0,Today,17.9,10.9,Partly cloudy,cloud-sun,84,36,6
+thailand-chiang-mai,thailand,Chiang Mai,1,Tomorrow,28.3,22.2,Partly cloudy,cloud-sun,52,10,1
+thailand-chiang-mai,thailand,Chiang Mai,2,Day 3,21.2,11.1,Sunny,sun,23,13,5
+thailand-chiang-mai,thailand,Chiang Mai,3,Day 4,27.0,20.1,Partly cloudy,cloud-sun,23,31,1
+thailand-chiang-mai,thailand,Chiang Mai,4,Day 5,28.3,20.5,Sunny,sun,71,34,9
+thailand-chiang-mai,thailand,Chiang Mai,5,Day 6,23.6,14.0,Sunny,sun,55,37,4
+thailand-chiang-mai,thailand,Chiang Mai,6,Day 7,29.7,22.5,Showers,cloud-rain,62,37,1
+thailand-phuket,thailand,Phuket,0,Today,24.8,18.8,Sunny,sun,4,7,6
+thailand-phuket,thailand,Phuket,1,Tomorrow,28.4,18.1,Sunny,sun,25,24,9
+thailand-phuket,thailand,Phuket,2,Day 3,27.0,20.2,Sunny,sun,58,25,9
+thailand-phuket,thailand,Phuket,3,Day 4,34.9,27.7,Sunny,sun,80,10,5
+thailand-phuket,thailand,Phuket,4,Day 5,26.4,18.3,Showers,cloud-rain,55,4,9
+thailand-phuket,thailand,Phuket,5,Day 6,25.5,18.2,Sunny,sun,40,22,8
+thailand-phuket,thailand,Phuket,6,Day 7,32.0,25.2,Partly cloudy,cloud-sun,97,25,4
+thailand-krabi,thailand,Krabi,0,Today,18.7,11.3,Sunny,sun,85,24,4
+thailand-krabi,thailand,Krabi,1,Tomorrow,28.1,19.6,Sunny,sun,53,26,3
+thailand-krabi,thailand,Krabi,2,Day 3,27.3,17.1,Sunny,sun,88,5,1
+thailand-krabi,thailand,Krabi,3,Day 4,23.6,16.3,Partly cloudy,cloud-sun,69,13,8
+thailand-krabi,thailand,Krabi,4,Day 5,27.9,17.8,Partly cloudy,cloud-sun,47,13,3
+thailand-krabi,thailand,Krabi,5,Day 6,29.8,20.3,Showers,cloud-rain,11,13,9
+thailand-krabi,thailand,Krabi,6,Day 7,27.6,18.6,Sunny,sun,88,16,7
+thailand-koh-samui,thailand,Koh Samui,0,Today,29.5,21.6,Sunny,sun,79,25,9
+thailand-koh-samui,thailand,Koh Samui,1,Tomorrow,22.8,14.6,Showers,cloud-rain,0,27,8
+thailand-koh-samui,thailand,Koh Samui,2,Day 3,30.3,20.4,Partly cloudy,cloud-sun,4,19,4
+thailand-koh-samui,thailand,Koh Samui,3,Day 4,17.9,11.7,Sunny,sun,42,19,1
+thailand-koh-samui,thailand,Koh Samui,4,Day 5,30.5,22.6,Partly cloudy,cloud-sun,11,29,7
+thailand-koh-samui,thailand,Koh Samui,5,Day 6,33.7,24.0,Partly cloudy,cloud-sun,22,23,2
+thailand-koh-samui,thailand,Koh Samui,6,Day 7,25.7,17.3,Showers,cloud-rain,20,5,3
+thailand-ayutthaya,thailand,Ayutthaya,0,Today,26.8,17.8,Sunny,sun,78,18,8
+thailand-ayutthaya,thailand,Ayutthaya,1,Tomorrow,24.6,17.4,Heavy rain,cloud-lightning,54,27,3
+thailand-ayutthaya,thailand,Ayutthaya,2,Day 3,25.2,17.9,Sunny,sun,18,22,2
+thailand-ayutthaya,thailand,Ayutthaya,3,Day 4,30.7,21.2,Sunny,sun,70,8,1
+thailand-ayutthaya,thailand,Ayutthaya,4,Day 5,24.5,13.6,Heavy rain,cloud-lightning,59,8,6
+thailand-ayutthaya,thailand,Ayutthaya,5,Day 6,26.5,20.2,Partly cloudy,cloud-sun,32,25,5
+thailand-ayutthaya,thailand,Ayutthaya,6,Day 7,19.0,11.4,Sunny,sun,0,18,7
+indonesia-bali-seminyak,indonesia,Bali (Seminyak),0,Today,28.5,22.5,Sunny,sun,27,16,7
+indonesia-bali-seminyak,indonesia,Bali (Seminyak),1,Tomorrow,29.4,22.5,Heavy rain,cloud-lightning,44,37,9
+indonesia-bali-seminyak,indonesia,Bali (Seminyak),2,Day 3,23.5,14.9,Showers,cloud-rain,92,31,2
+indonesia-bali-seminyak,indonesia,Bali (Seminyak),3,Day 4,21.0,14.0,Sunny,sun,4,8,9
+indonesia-bali-seminyak,indonesia,Bali (Seminyak),4,Day 5,23.5,15.3,Heavy rain,cloud-lightning,93,30,4
+indonesia-bali-seminyak,indonesia,Bali (Seminyak),5,Day 6,25.0,14.5,Sunny,sun,75,20,3
+indonesia-bali-seminyak,indonesia,Bali (Seminyak),6,Day 7,30.3,24.2,Partly cloudy,cloud-sun,88,19,8
+indonesia-ubud,indonesia,Ubud,0,Today,27.0,18.5,Showers,cloud-rain,88,25,7
+indonesia-ubud,indonesia,Ubud,1,Tomorrow,33.3,26.8,Partly cloudy,cloud-sun,68,30,6
+indonesia-ubud,indonesia,Ubud,2,Day 3,21.0,12.9,Partly cloudy,cloud-sun,9,36,10
+indonesia-ubud,indonesia,Ubud,3,Day 4,33.7,24.8,Showers,cloud-rain,45,27,9
+indonesia-ubud,indonesia,Ubud,4,Day 5,27.6,17.6,Sunny,sun,81,35,7
+indonesia-ubud,indonesia,Ubud,5,Day 6,28.0,17.1,Showers,cloud-rain,69,36,8
+indonesia-ubud,indonesia,Ubud,6,Day 7,19.0,11.2,Heavy rain,cloud-lightning,12,20,4
+indonesia-jakarta,indonesia,Jakarta,0,Today,21.3,13.0,Sunny,sun,67,19,7
+indonesia-jakarta,indonesia,Jakarta,1,Tomorrow,30.4,23.5,Sunny,sun,4,8,2
+indonesia-jakarta,indonesia,Jakarta,2,Day 3,19.0,9.1,Partly cloudy,cloud-sun,45,27,7
+indonesia-jakarta,indonesia,Jakarta,3,Day 4,19.4,9.3,Sunny,sun,9,24,4
+indonesia-jakarta,indonesia,Jakarta,4,Day 5,33.0,25.4,Sunny,sun,77,4,3
+indonesia-jakarta,indonesia,Jakarta,5,Day 6,22.2,14.0,Sunny,sun,64,6,7
+indonesia-jakarta,indonesia,Jakarta,6,Day 7,17.5,7.6,Sunny,sun,58,36,6
+indonesia-yogyakarta,indonesia,Yogyakarta,0,Today,25.3,18.8,Sunny,sun,70,17,7
+indonesia-yogyakarta,indonesia,Yogyakarta,1,Tomorrow,30.7,23.4,Partly cloudy,cloud-sun,94,25,3
+indonesia-yogyakarta,indonesia,Yogyakarta,2,Day 3,35.0,24.1,Heavy rain,cloud-lightning,13,31,4
+indonesia-yogyakarta,indonesia,Yogyakarta,3,Day 4,23.2,15.5,Showers,cloud-rain,47,36,1
+indonesia-yogyakarta,indonesia,Yogyakarta,4,Day 5,31.5,21.8,Sunny,sun,3,22,7
+indonesia-yogyakarta,indonesia,Yogyakarta,5,Day 6,24.4,17.6,Partly cloudy,cloud-sun,66,32,5
+indonesia-yogyakarta,indonesia,Yogyakarta,6,Day 7,24.6,17.9,Sunny,sun,43,35,10
+indonesia-labuan-bajo,indonesia,Labuan Bajo,0,Today,33.6,22.9,Partly cloudy,cloud-sun,26,26,6
+indonesia-labuan-bajo,indonesia,Labuan Bajo,1,Tomorrow,25.6,16.9,Sunny,sun,80,31,7
+indonesia-labuan-bajo,indonesia,Labuan Bajo,2,Day 3,19.0,8.3,Showers,cloud-rain,64,27,5
+indonesia-labuan-bajo,indonesia,Labuan Bajo,3,Day 4,29.9,20.2,Sunny,sun,51,4,4
+indonesia-labuan-bajo,indonesia,Labuan Bajo,4,Day 5,32.1,21.2,Sunny,sun,47,35,10
+indonesia-labuan-bajo,indonesia,Labuan Bajo,5,Day 6,23.5,13.6,Sunny,sun,53,17,4
+indonesia-labuan-bajo,indonesia,Labuan Bajo,6,Day 7,29.5,20.0,Partly cloudy,cloud-sun,63,9,10
+indonesia-lombok,indonesia,Lombok,0,Today,17.3,8.0,Sunny,sun,61,37,5
+indonesia-lombok,indonesia,Lombok,1,Tomorrow,33.2,22.3,Showers,cloud-rain,58,29,9
+indonesia-lombok,indonesia,Lombok,2,Day 3,21.6,14.6,Sunny,sun,35,29,4
+indonesia-lombok,indonesia,Lombok,3,Day 4,28.8,18.4,Partly cloudy,cloud-sun,97,37,8
+indonesia-lombok,indonesia,Lombok,4,Day 5,22.8,15.1,Sunny,sun,89,23,4
+indonesia-lombok,indonesia,Lombok,5,Day 6,23.2,15.8,Heavy rain,cloud-lightning,42,20,7
+indonesia-lombok,indonesia,Lombok,6,Day 7,33.9,25.8,Partly cloudy,cloud-sun,31,22,2
+japan-tokyo,japan,Tokyo,0,Today,24.0,14.4,Sunny,sun,23,4,3
+japan-tokyo,japan,Tokyo,1,Tomorrow,16.0,9.8,Sunny,sun,84,4,6
+japan-tokyo,japan,Tokyo,2,Day 3,17.1,9.4,Showers,cloud-rain,81,27,7
+japan-tokyo,japan,Tokyo,3,Day 4,26.0,15.8,Sunny,sun,89,28,9
+japan-tokyo,japan,Tokyo,4,Day 5,30.2,21.6,Sunny,sun,50,16,6
+japan-tokyo,japan,Tokyo,5,Day 6,24.3,15.9,Sunny,sun,42,30,3
+japan-tokyo,japan,Tokyo,6,Day 7,24.6,17.0,Showers,cloud-rain,68,12,3
+japan-kyoto,japan,Kyoto,0,Today,29.5,23.1,Showers,cloud-rain,86,22,5
+japan-kyoto,japan,Kyoto,1,Tomorrow,31.4,22.1,Partly cloudy,cloud-sun,51,5,7
+japan-kyoto,japan,Kyoto,2,Day 3,16.6,6.6,Showers,cloud-rain,6,30,7
+japan-kyoto,japan,Kyoto,3,Day 4,14.8,5.9,Sunny,sun,20,5,9
+japan-kyoto,japan,Kyoto,4,Day 5,27.8,16.8,Partly cloudy,cloud-sun,93,35,8
+japan-kyoto,japan,Kyoto,5,Day 6,17.8,10.4,Partly cloudy,cloud-sun,28,10,10
+japan-kyoto,japan,Kyoto,6,Day 7,31.1,21.6,Showers,cloud-rain,38,28,4
+japan-osaka,japan,Osaka,0,Today,31.2,21.5,Sunny,sun,33,10,8
+japan-osaka,japan,Osaka,1,Tomorrow,20.2,12.8,Showers,cloud-rain,6,11,9
+japan-osaka,japan,Osaka,2,Day 3,29.2,21.6,Heavy rain,cloud-lightning,24,25,7
+japan-osaka,japan,Osaka,3,Day 4,29.6,21.6,Sunny,sun,92,15,8
+japan-osaka,japan,Osaka,4,Day 5,20.1,10.3,Showers,cloud-rain,71,9,8
+japan-osaka,japan,Osaka,5,Day 6,24.4,18.2,Sunny,sun,48,6,4
+japan-osaka,japan,Osaka,6,Day 7,26.2,18.8,Partly cloudy,cloud-sun,93,19,7
+japan-hakone,japan,Hakone,0,Today,30.4,21.4,Showers,cloud-rain,12,8,5
+japan-hakone,japan,Hakone,1,Tomorrow,18.8,11.8,Heavy rain,cloud-lightning,2,35,5
+japan-hakone,japan,Hakone,2,Day 3,20.5,10.4,Sunny,sun,26,37,8
+japan-hakone,japan,Hakone,3,Day 4,17.0,10.1,Showers,cloud-rain,54,4,8
+japan-hakone,japan,Hakone,4,Day 5,29.4,22.2,Heavy rain,cloud-lightning,43,12,6
+japan-hakone,japan,Hakone,5,Day 6,31.6,25.5,Sunny,sun,89,31,5
+japan-hakone,japan,Hakone,6,Day 7,20.7,12.7,Showers,cloud-rain,53,13,6
+japan-sapporo,japan,Sapporo,0,Today,27.9,17.6,Showers,cloud-rain,97,27,9
+japan-sapporo,japan,Sapporo,1,Tomorrow,13.9,4.2,Showers,cloud-rain,75,36,5
+japan-sapporo,japan,Sapporo,2,Day 3,28.0,17.1,Sunny,sun,5,17,6
+japan-sapporo,japan,Sapporo,3,Day 4,30.4,22.0,Sunny,sun,40,29,5
+japan-sapporo,japan,Sapporo,4,Day 5,15.4,5.5,Partly cloudy,cloud-sun,85,11,1
+japan-sapporo,japan,Sapporo,5,Day 6,23.7,15.2,Partly cloudy,cloud-sun,78,32,4
+japan-sapporo,japan,Sapporo,6,Day 7,18.9,12.7,Partly cloudy,cloud-sun,4,16,4
+japan-hiroshima,japan,Hiroshima,0,Today,17.2,6.9,Sunny,sun,4,20,9
+japan-hiroshima,japan,Hiroshima,1,Tomorrow,16.7,7.1,Heavy rain,cloud-lightning,24,32,5
+japan-hiroshima,japan,Hiroshima,2,Day 3,30.7,23.8,Sunny,sun,23,21,2
+japan-hiroshima,japan,Hiroshima,3,Day 4,26.2,15.9,Showers,cloud-rain,95,36,10
+japan-hiroshima,japan,Hiroshima,4,Day 5,32.2,26.0,Partly cloudy,cloud-sun,15,18,1
+japan-hiroshima,japan,Hiroshima,5,Day 6,27.2,20.3,Sunny,sun,32,26,1
+japan-hiroshima,japan,Hiroshima,6,Day 7,19.0,8.5,Partly cloudy,cloud-sun,54,21,10
+singapore-marina-bay,singapore,Marina Bay,0,Today,20.3,11.7,Sunny,sun,78,9,7
+singapore-marina-bay,singapore,Marina Bay,1,Tomorrow,30.0,23.9,Showers,cloud-rain,13,33,10
+singapore-marina-bay,singapore,Marina Bay,2,Day 3,19.2,11.7,Showers,cloud-rain,57,35,6
+singapore-marina-bay,singapore,Marina Bay,3,Day 4,34.1,25.0,Sunny,sun,39,18,3
+singapore-marina-bay,singapore,Marina Bay,4,Day 5,20.4,11.4,Sunny,sun,8,29,1
+singapore-marina-bay,singapore,Marina Bay,5,Day 6,18.3,9.5,Heavy rain,cloud-lightning,40,15,5
+singapore-marina-bay,singapore,Marina Bay,6,Day 7,30.1,22.2,Sunny,sun,53,31,9
+singapore-sentosa,singapore,Sentosa,0,Today,18.8,10.9,Sunny,sun,4,34,3
+singapore-sentosa,singapore,Sentosa,1,Tomorrow,27.4,17.6,Showers,cloud-rain,92,28,4
+singapore-sentosa,singapore,Sentosa,2,Day 3,33.6,26.8,Sunny,sun,99,13,6
+singapore-sentosa,singapore,Sentosa,3,Day 4,35.2,28.0,Sunny,sun,95,4,1
+singapore-sentosa,singapore,Sentosa,4,Day 5,29.5,21.0,Heavy rain,cloud-lightning,87,33,2
+singapore-sentosa,singapore,Sentosa,5,Day 6,22.9,12.2,Heavy rain,cloud-lightning,96,4,2
+singapore-sentosa,singapore,Sentosa,6,Day 7,33.4,25.8,Partly cloudy,cloud-sun,10,15,5
+singapore-chinatown,singapore,Chinatown,0,Today,20.1,11.4,Sunny,sun,56,15,8
+singapore-chinatown,singapore,Chinatown,1,Tomorrow,28.4,19.1,Sunny,sun,49,17,5
+singapore-chinatown,singapore,Chinatown,2,Day 3,28.7,18.5,Sunny,sun,66,6,8
+singapore-chinatown,singapore,Chinatown,3,Day 4,18.2,10.3,Partly cloudy,cloud-sun,49,19,4
+singapore-chinatown,singapore,Chinatown,4,Day 5,29.0,20.5,Sunny,sun,11,10,1
+singapore-chinatown,singapore,Chinatown,5,Day 6,34.3,26.0,Sunny,sun,22,7,3
+singapore-chinatown,singapore,Chinatown,6,Day 7,28.6,22.6,Partly cloudy,cloud-sun,40,17,8
+singapore-orchard-road,singapore,Orchard Road,0,Today,28.2,21.9,Sunny,sun,69,31,5
+singapore-orchard-road,singapore,Orchard Road,1,Tomorrow,27.7,21.3,Showers,cloud-rain,28,32,4
+singapore-orchard-road,singapore,Orchard Road,2,Day 3,27.8,18.5,Partly cloudy,cloud-sun,13,26,6
+singapore-orchard-road,singapore,Orchard Road,3,Day 4,26.6,16.7,Partly cloudy,cloud-sun,64,35,9
+singapore-orchard-road,singapore,Orchard Road,4,Day 5,21.8,12.1,Showers,cloud-rain,60,15,10
+singapore-orchard-road,singapore,Orchard Road,5,Day 6,35.5,26.7,Sunny,sun,65,29,8
+singapore-orchard-road,singapore,Orchard Road,6,Day 7,30.5,20.0,Partly cloudy,cloud-sun,94,16,6
+uae-dubai,uae,Dubai,0,Today,25.5,18.7,Partly cloudy,cloud-sun,93,4,7
+uae-dubai,uae,Dubai,1,Tomorrow,30.4,21.9,Showers,cloud-rain,61,11,2
+uae-dubai,uae,Dubai,2,Day 3,27.2,17.3,Partly cloudy,cloud-sun,36,5,5
+uae-dubai,uae,Dubai,3,Day 4,18.8,9.5,Heavy rain,cloud-lightning,94,29,8
+uae-dubai,uae,Dubai,4,Day 5,20.0,11.8,Showers,cloud-rain,86,30,4
+uae-dubai,uae,Dubai,5,Day 6,25.3,17.0,Showers,cloud-rain,94,33,1
+uae-dubai,uae,Dubai,6,Day 7,22.0,14.8,Sunny,sun,37,9,9
+uae-abu-dhabi,uae,Abu Dhabi,0,Today,29.5,22.9,Partly cloudy,cloud-sun,76,12,3
+uae-abu-dhabi,uae,Abu Dhabi,1,Tomorrow,23.7,17.0,Sunny,sun,18,33,1
+uae-abu-dhabi,uae,Abu Dhabi,2,Day 3,17.9,9.0,Showers,cloud-rain,9,31,7
+uae-abu-dhabi,uae,Abu Dhabi,3,Day 4,26.2,18.6,Partly cloudy,cloud-sun,10,14,6
+uae-abu-dhabi,uae,Abu Dhabi,4,Day 5,20.2,10.0,Sunny,sun,44,20,3
+uae-abu-dhabi,uae,Abu Dhabi,5,Day 6,25.9,16.0,Sunny,sun,50,36,9
+uae-abu-dhabi,uae,Abu Dhabi,6,Day 7,20.9,13.6,Partly cloudy,cloud-sun,55,22,5
+uae-sharjah,uae,Sharjah,0,Today,32.7,23.7,Sunny,sun,10,17,9
+uae-sharjah,uae,Sharjah,1,Tomorrow,15.7,6.5,Sunny,sun,39,10,10
+uae-sharjah,uae,Sharjah,2,Day 3,30.1,20.3,Sunny,sun,72,35,2
+uae-sharjah,uae,Sharjah,3,Day 4,32.5,25.7,Sunny,sun,15,12,5
+uae-sharjah,uae,Sharjah,4,Day 5,30.4,23.6,Sunny,sun,4,6,2
+uae-sharjah,uae,Sharjah,5,Day 6,26.3,19.6,Sunny,sun,63,31,8
+uae-sharjah,uae,Sharjah,6,Day 7,31.1,21.0,Heavy rain,cloud-lightning,48,24,8
+uae-ras-al-khaimah,uae,Ras Al Khaimah,0,Today,15.9,6.5,Partly cloudy,cloud-sun,25,35,1
+uae-ras-al-khaimah,uae,Ras Al Khaimah,1,Tomorrow,18.0,10.7,Heavy rain,cloud-lightning,73,32,8
+uae-ras-al-khaimah,uae,Ras Al Khaimah,2,Day 3,20.2,13.7,Sunny,sun,42,29,9
+uae-ras-al-khaimah,uae,Ras Al Khaimah,3,Day 4,26.2,15.7,Sunny,sun,98,12,1
+uae-ras-al-khaimah,uae,Ras Al Khaimah,4,Day 5,19.9,10.1,Partly cloudy,cloud-sun,35,8,5
+uae-ras-al-khaimah,uae,Ras Al Khaimah,5,Day 6,28.6,19.0,Showers,cloud-rain,29,12,6
+uae-ras-al-khaimah,uae,Ras Al Khaimah,6,Day 7,22.0,12.9,Showers,cloud-rain,49,24,4
+france-paris,france,Paris,0,Today,24.3,16.1,Sunny,sun,98,28,3
+france-paris,france,Paris,1,Tomorrow,20.9,14.8,Partly cloudy,cloud-sun,16,28,3
+france-paris,france,Paris,2,Day 3,21.1,14.6,Partly cloudy,cloud-sun,35,13,1
+france-paris,france,Paris,3,Day 4,30.9,23.0,Sunny,sun,33,13,9
+france-paris,france,Paris,4,Day 5,15.2,5.5,Sunny,sun,10,29,5
+france-paris,france,Paris,5,Day 6,20.2,10.3,Partly cloudy,cloud-sun,2,10,8
+france-paris,france,Paris,6,Day 7,22.4,13.0,Sunny,sun,58,35,8
+france-nice,france,Nice,0,Today,27.0,18.5,Sunny,sun,32,17,2
+france-nice,france,Nice,1,Tomorrow,22.4,15.4,Showers,cloud-rain,75,4,4
+france-nice,france,Nice,2,Day 3,30.5,20.5,Partly cloudy,cloud-sun,99,17,5
+france-nice,france,Nice,3,Day 4,17.7,8.1,Showers,cloud-rain,58,34,5
+france-nice,france,Nice,4,Day 5,26.6,18.1,Heavy rain,cloud-lightning,95,24,1
+france-nice,france,Nice,5,Day 6,25.1,17.2,Showers,cloud-rain,92,7,9
+france-nice,france,Nice,6,Day 7,19.7,9.5,Sunny,sun,15,32,8
+france-lyon,france,Lyon,0,Today,29.5,20.5,Sunny,sun,59,32,9
+france-lyon,france,Lyon,1,Tomorrow,13.9,7.7,Sunny,sun,49,22,1
+france-lyon,france,Lyon,2,Day 3,19.4,12.3,Showers,cloud-rain,11,36,3
+france-lyon,france,Lyon,3,Day 4,27.6,19.6,Partly cloudy,cloud-sun,14,4,7
+france-lyon,france,Lyon,4,Day 5,18.6,10.3,Showers,cloud-rain,95,22,7
+france-lyon,france,Lyon,5,Day 6,18.3,12.1,Sunny,sun,56,7,10
+france-lyon,france,Lyon,6,Day 7,16.7,8.7,Sunny,sun,80,32,8
+france-chamonix,france,Chamonix,0,Today,14.9,4.1,Sunny,sun,48,10,6
+france-chamonix,france,Chamonix,1,Tomorrow,20.3,10.1,Showers,cloud-rain,78,7,8
+france-chamonix,france,Chamonix,2,Day 3,29.4,19.0,Showers,cloud-rain,60,9,1
+france-chamonix,france,Chamonix,3,Day 4,15.5,7.6,Heavy rain,cloud-lightning,0,12,6
+france-chamonix,france,Chamonix,4,Day 5,22.4,12.5,Partly cloudy,cloud-sun,21,16,7
+france-chamonix,france,Chamonix,5,Day 6,24.8,15.0,Partly cloudy,cloud-sun,35,17,1
+france-chamonix,france,Chamonix,6,Day 7,20.2,10.6,Sunny,sun,31,29,2
+france-bordeaux,france,Bordeaux,0,Today,29.1,21.6,Sunny,sun,73,34,8
+france-bordeaux,france,Bordeaux,1,Tomorrow,25.4,17.9,Partly cloudy,cloud-sun,65,31,6
+france-bordeaux,france,Bordeaux,2,Day 3,28.4,18.6,Sunny,sun,0,33,3
+france-bordeaux,france,Bordeaux,3,Day 4,14.6,6.8,Sunny,sun,50,21,10
+france-bordeaux,france,Bordeaux,4,Day 5,17.1,10.9,Partly cloudy,cloud-sun,69,29,6
+france-bordeaux,france,Bordeaux,5,Day 6,24.5,15.0,Sunny,sun,74,17,5
+france-bordeaux,france,Bordeaux,6,Day 7,16.1,9.2,Sunny,sun,58,12,1
+france-provence-avignon,france,Provence (Avignon),0,Today,25.3,18.7,Sunny,sun,76,16,3
+france-provence-avignon,france,Provence (Avignon),1,Tomorrow,26.0,19.5,Partly cloudy,cloud-sun,19,26,7
+france-provence-avignon,france,Provence (Avignon),2,Day 3,21.4,13.6,Sunny,sun,13,35,5
+france-provence-avignon,france,Provence (Avignon),3,Day 4,18.9,10.5,Sunny,sun,77,36,1
+france-provence-avignon,france,Provence (Avignon),4,Day 5,14.9,8.0,Partly cloudy,cloud-sun,41,16,9
+france-provence-avignon,france,Provence (Avignon),5,Day 6,16.1,6.1,Partly cloudy,cloud-sun,78,17,7
+france-provence-avignon,france,Provence (Avignon),6,Day 7,31.4,22.4,Sunny,sun,41,7,3
+italy-rome,italy,Rome,0,Today,25.7,19.2,Heavy rain,cloud-lightning,41,10,4
+italy-rome,italy,Rome,1,Tomorrow,30.3,22.6,Heavy rain,cloud-lightning,49,4,8
+italy-rome,italy,Rome,2,Day 3,26.4,17.8,Partly cloudy,cloud-sun,73,17,4
+italy-rome,italy,Rome,3,Day 4,27.6,21.0,Partly cloudy,cloud-sun,32,22,8
+italy-rome,italy,Rome,4,Day 5,31.0,23.5,Sunny,sun,59,36,3
+italy-rome,italy,Rome,5,Day 6,16.4,6.7,Partly cloudy,cloud-sun,77,20,7
+italy-rome,italy,Rome,6,Day 7,26.1,18.7,Showers,cloud-rain,96,35,8
+italy-venice,italy,Venice,0,Today,16.0,8.8,Partly cloudy,cloud-sun,58,27,5
+italy-venice,italy,Venice,1,Tomorrow,26.7,19.4,Showers,cloud-rain,94,34,10
+italy-venice,italy,Venice,2,Day 3,16.1,5.7,Heavy rain,cloud-lightning,66,22,8
+italy-venice,italy,Venice,3,Day 4,15.2,7.9,Partly cloudy,cloud-sun,59,12,9
+italy-venice,italy,Venice,4,Day 5,27.2,20.7,Heavy rain,cloud-lightning,56,4,7
+italy-venice,italy,Venice,5,Day 6,22.1,11.6,Partly cloudy,cloud-sun,6,4,7
+italy-venice,italy,Venice,6,Day 7,22.7,14.7,Sunny,sun,91,28,1
+italy-florence,italy,Florence,0,Today,30.1,23.1,Heavy rain,cloud-lightning,49,26,7
+italy-florence,italy,Florence,1,Tomorrow,17.8,8.2,Sunny,sun,82,14,4
+italy-florence,italy,Florence,2,Day 3,16.2,7.8,Partly cloudy,cloud-sun,23,32,9
+italy-florence,italy,Florence,3,Day 4,23.4,14.1,Partly cloudy,cloud-sun,34,30,6
+italy-florence,italy,Florence,4,Day 5,24.1,15.0,Partly cloudy,cloud-sun,62,11,9
+italy-florence,italy,Florence,5,Day 6,22.9,12.2,Showers,cloud-rain,1,8,2
+italy-florence,italy,Florence,6,Day 7,16.2,6.8,Sunny,sun,81,20,2
+italy-amalfi-coast,italy,Amalfi Coast,0,Today,31.7,24.3,Partly cloudy,cloud-sun,89,32,2
+italy-amalfi-coast,italy,Amalfi Coast,1,Tomorrow,25.2,17.7,Partly cloudy,cloud-sun,48,25,3
+italy-amalfi-coast,italy,Amalfi Coast,2,Day 3,15.3,7.0,Sunny,sun,25,10,8
+italy-amalfi-coast,italy,Amalfi Coast,3,Day 4,20.3,11.8,Showers,cloud-rain,37,26,9
+italy-amalfi-coast,italy,Amalfi Coast,4,Day 5,28.1,21.6,Partly cloudy,cloud-sun,36,12,10
+italy-amalfi-coast,italy,Amalfi Coast,5,Day 6,27.8,21.4,Partly cloudy,cloud-sun,11,8,9
+italy-amalfi-coast,italy,Amalfi Coast,6,Day 7,24.5,13.9,Showers,cloud-rain,98,8,7
+italy-milan,italy,Milan,0,Today,25.9,15.9,Heavy rain,cloud-lightning,14,17,4
+italy-milan,italy,Milan,1,Tomorrow,31.0,21.2,Sunny,sun,57,10,5
+italy-milan,italy,Milan,2,Day 3,21.6,14.4,Showers,cloud-rain,75,27,8
+italy-milan,italy,Milan,3,Day 4,22.7,16.5,Partly cloudy,cloud-sun,89,7,4
+italy-milan,italy,Milan,4,Day 5,23.3,13.9,Partly cloudy,cloud-sun,10,9,3
+italy-milan,italy,Milan,5,Day 6,25.9,18.6,Partly cloudy,cloud-sun,50,14,3
+italy-milan,italy,Milan,6,Day 7,25.0,18.2,Heavy rain,cloud-lightning,69,25,3
+italy-cinque-terre,italy,Cinque Terre,0,Today,30.4,22.0,Sunny,sun,12,26,6
+italy-cinque-terre,italy,Cinque Terre,1,Tomorrow,17.0,10.5,Sunny,sun,12,8,2
+italy-cinque-terre,italy,Cinque Terre,2,Day 3,14.0,3.3,Sunny,sun,31,20,2
+italy-cinque-terre,italy,Cinque Terre,3,Day 4,21.4,15.0,Partly cloudy,cloud-sun,97,13,10
+italy-cinque-terre,italy,Cinque Terre,4,Day 5,17.8,8.3,Sunny,sun,36,27,9
+italy-cinque-terre,italy,Cinque Terre,5,Day 6,27.1,16.6,Showers,cloud-rain,98,13,7
+italy-cinque-terre,italy,Cinque Terre,6,Day 7,22.9,15.3,Showers,cloud-rain,67,29,9
+spain-barcelona,spain,Barcelona,0,Today,21.2,15.2,Partly cloudy,cloud-sun,81,33,6
+spain-barcelona,spain,Barcelona,1,Tomorrow,23.9,17.8,Sunny,sun,91,18,1
+spain-barcelona,spain,Barcelona,2,Day 3,17.2,9.2,Sunny,sun,11,27,10
+spain-barcelona,spain,Barcelona,3,Day 4,18.1,11.9,Showers,cloud-rain,33,12,10
+spain-barcelona,spain,Barcelona,4,Day 5,27.7,21.0,Partly cloudy,cloud-sun,5,19,3
+spain-barcelona,spain,Barcelona,5,Day 6,19.3,11.4,Partly cloudy,cloud-sun,89,34,8
+spain-barcelona,spain,Barcelona,6,Day 7,25.7,17.2,Sunny,sun,18,8,8
+spain-madrid,spain,Madrid,0,Today,24.1,16.4,Heavy rain,cloud-lightning,96,5,5
+spain-madrid,spain,Madrid,1,Tomorrow,22.7,13.5,Showers,cloud-rain,78,27,10
+spain-madrid,spain,Madrid,2,Day 3,15.0,6.5,Showers,cloud-rain,55,13,4
+spain-madrid,spain,Madrid,3,Day 4,14.2,4.3,Sunny,sun,61,30,4
+spain-madrid,spain,Madrid,4,Day 5,19.9,12.5,Sunny,sun,38,19,1
+spain-madrid,spain,Madrid,5,Day 6,23.6,15.5,Showers,cloud-rain,82,35,8
+spain-madrid,spain,Madrid,6,Day 7,22.9,15.2,Partly cloudy,cloud-sun,8,33,7
+spain-seville,spain,Seville,0,Today,20.5,14.2,Sunny,sun,9,23,3
+spain-seville,spain,Seville,1,Tomorrow,21.7,13.9,Partly cloudy,cloud-sun,2,9,8
+spain-seville,spain,Seville,2,Day 3,31.4,23.0,Partly cloudy,cloud-sun,93,33,7
+spain-seville,spain,Seville,3,Day 4,22.2,12.5,Partly cloudy,cloud-sun,33,34,8
+spain-seville,spain,Seville,4,Day 5,28.3,17.7,Sunny,sun,35,9,2
+spain-seville,spain,Seville,5,Day 6,29.7,19.2,Partly cloudy,cloud-sun,1,24,8
+spain-seville,spain,Seville,6,Day 7,18.6,9.3,Heavy rain,cloud-lightning,79,25,1
+spain-granada,spain,Granada,0,Today,25.2,17.9,Partly cloudy,cloud-sun,27,7,3
+spain-granada,spain,Granada,1,Tomorrow,14.8,7.4,Showers,cloud-rain,92,20,4
+spain-granada,spain,Granada,2,Day 3,23.2,16.8,Showers,cloud-rain,98,28,1
+spain-granada,spain,Granada,3,Day 4,16.3,10.0,Sunny,sun,17,28,6
+spain-granada,spain,Granada,4,Day 5,19.2,10.3,Sunny,sun,25,14,10
+spain-granada,spain,Granada,5,Day 6,17.8,10.1,Sunny,sun,59,6,10
+spain-granada,spain,Granada,6,Day 7,27.5,17.9,Partly cloudy,cloud-sun,16,5,3
+spain-ibiza,spain,Ibiza,0,Today,18.2,8.9,Partly cloudy,cloud-sun,39,21,8
+spain-ibiza,spain,Ibiza,1,Tomorrow,21.7,13.6,Partly cloudy,cloud-sun,35,12,5
+spain-ibiza,spain,Ibiza,2,Day 3,17.4,7.0,Partly cloudy,cloud-sun,95,29,10
+spain-ibiza,spain,Ibiza,3,Day 4,16.1,7.0,Partly cloudy,cloud-sun,2,32,2
+spain-ibiza,spain,Ibiza,4,Day 5,28.1,18.0,Showers,cloud-rain,19,18,6
+spain-ibiza,spain,Ibiza,5,Day 6,15.9,7.4,Heavy rain,cloud-lightning,28,12,10
+spain-ibiza,spain,Ibiza,6,Day 7,21.6,15.0,Sunny,sun,82,34,7
+spain-san-sebastian,spain,San Sebastián,0,Today,28.3,19.0,Sunny,sun,9,25,1
+spain-san-sebastian,spain,San Sebastián,1,Tomorrow,18.3,11.6,Showers,cloud-rain,79,9,6
+spain-san-sebastian,spain,San Sebastián,2,Day 3,22.0,15.2,Heavy rain,cloud-lightning,12,33,2
+spain-san-sebastian,spain,San Sebastián,3,Day 4,23.1,14.0,Partly cloudy,cloud-sun,44,27,6
+spain-san-sebastian,spain,San Sebastián,4,Day 5,28.3,18.2,Sunny,sun,71,35,6
+spain-san-sebastian,spain,San Sebastián,5,Day 6,29.3,23.2,Sunny,sun,42,21,1
+spain-san-sebastian,spain,San Sebastián,6,Day 7,13.8,5.1,Sunny,sun,31,19,7
+uk-london,uk,London,0,Today,24.4,17.2,Sunny,sun,46,37,8
+uk-london,uk,London,1,Tomorrow,19.9,11.6,Partly cloudy,cloud-sun,8,12,1
+uk-london,uk,London,2,Day 3,26.0,19.6,Partly cloudy,cloud-sun,45,22,2
+uk-london,uk,London,3,Day 4,25.5,14.5,Partly cloudy,cloud-sun,75,28,5
+uk-london,uk,London,4,Day 5,24.1,13.4,Showers,cloud-rain,82,33,3
+uk-london,uk,London,5,Day 6,24.3,13.6,Sunny,sun,17,21,6
+uk-london,uk,London,6,Day 7,22.5,12.0,Sunny,sun,6,34,1
+uk-edinburgh,uk,Edinburgh,0,Today,13.9,6.5,Sunny,sun,91,12,3
+uk-edinburgh,uk,Edinburgh,1,Tomorrow,29.2,19.8,Sunny,sun,90,24,10
+uk-edinburgh,uk,Edinburgh,2,Day 3,23.1,12.8,Showers,cloud-rain,77,29,7
+uk-edinburgh,uk,Edinburgh,3,Day 4,29.5,18.7,Sunny,sun,46,18,7
+uk-edinburgh,uk,Edinburgh,4,Day 5,15.0,7.9,Showers,cloud-rain,62,7,5
+uk-edinburgh,uk,Edinburgh,5,Day 6,20.1,9.3,Sunny,sun,57,16,8
+uk-edinburgh,uk,Edinburgh,6,Day 7,17.1,6.2,Showers,cloud-rain,57,28,4
+uk-scottish-highlands,uk,Scottish Highlands,0,Today,25.6,16.5,Sunny,sun,48,27,10
+uk-scottish-highlands,uk,Scottish Highlands,1,Tomorrow,27.3,18.0,Sunny,sun,15,11,5
+uk-scottish-highlands,uk,Scottish Highlands,2,Day 3,20.9,13.2,Partly cloudy,cloud-sun,31,16,4
+uk-scottish-highlands,uk,Scottish Highlands,3,Day 4,20.7,14.0,Partly cloudy,cloud-sun,96,35,9
+uk-scottish-highlands,uk,Scottish Highlands,4,Day 5,25.1,18.3,Sunny,sun,70,18,6
+uk-scottish-highlands,uk,Scottish Highlands,5,Day 6,27.4,19.0,Sunny,sun,87,7,10
+uk-scottish-highlands,uk,Scottish Highlands,6,Day 7,26.2,17.0,Sunny,sun,96,35,9
+uk-bath,uk,Bath,0,Today,18.8,11.0,Heavy rain,cloud-lightning,28,10,7
+uk-bath,uk,Bath,1,Tomorrow,13.6,7.4,Partly cloudy,cloud-sun,72,28,4
+uk-bath,uk,Bath,2,Day 3,22.6,12.7,Heavy rain,cloud-lightning,89,23,7
+uk-bath,uk,Bath,3,Day 4,17.1,6.7,Sunny,sun,37,27,6
+uk-bath,uk,Bath,4,Day 5,29.0,19.8,Partly cloudy,cloud-sun,91,25,5
+uk-bath,uk,Bath,5,Day 6,28.2,17.9,Partly cloudy,cloud-sun,40,13,2
+uk-bath,uk,Bath,6,Day 7,27.8,18.2,Sunny,sun,55,11,4
+uk-cotswolds,uk,Cotswolds,0,Today,29.7,20.7,Partly cloudy,cloud-sun,11,19,3
+uk-cotswolds,uk,Cotswolds,1,Tomorrow,15.5,6.9,Heavy rain,cloud-lightning,34,10,6
+uk-cotswolds,uk,Cotswolds,2,Day 3,28.3,19.1,Sunny,sun,29,11,1
+uk-cotswolds,uk,Cotswolds,3,Day 4,30.2,19.2,Sunny,sun,13,17,1
+uk-cotswolds,uk,Cotswolds,4,Day 5,13.8,6.5,Partly cloudy,cloud-sun,36,29,2
+uk-cotswolds,uk,Cotswolds,5,Day 6,14.1,5.3,Sunny,sun,44,11,8
+uk-cotswolds,uk,Cotswolds,6,Day 7,19.2,12.6,Heavy rain,cloud-lightning,28,26,9
+switzerland-zermatt,switzerland,Zermatt,0,Today,29.4,20.1,Partly cloudy,cloud-sun,94,20,7
+switzerland-zermatt,switzerland,Zermatt,1,Tomorrow,14.1,3.4,Sunny,sun,86,36,5
+switzerland-zermatt,switzerland,Zermatt,2,Day 3,19.3,9.1,Sunny,sun,11,22,4
+switzerland-zermatt,switzerland,Zermatt,3,Day 4,29.3,21.1,Sunny,sun,56,27,4
+switzerland-zermatt,switzerland,Zermatt,4,Day 5,21.1,11.8,Partly cloudy,cloud-sun,4,24,10
+switzerland-zermatt,switzerland,Zermatt,5,Day 6,22.4,12.2,Sunny,sun,84,27,6
+switzerland-zermatt,switzerland,Zermatt,6,Day 7,16.5,7.2,Showers,cloud-rain,74,8,2
+switzerland-interlaken,switzerland,Interlaken,0,Today,18.3,10.6,Sunny,sun,83,4,4
+switzerland-interlaken,switzerland,Interlaken,1,Tomorrow,17.9,7.9,Partly cloudy,cloud-sun,1,19,2
+switzerland-interlaken,switzerland,Interlaken,2,Day 3,24.0,14.5,Sunny,sun,20,4,1
+switzerland-interlaken,switzerland,Interlaken,3,Day 4,28.4,19.9,Sunny,sun,52,28,8
+switzerland-interlaken,switzerland,Interlaken,4,Day 5,25.0,18.9,Showers,cloud-rain,96,18,7
+switzerland-interlaken,switzerland,Interlaken,5,Day 6,29.8,21.5,Heavy rain,cloud-lightning,94,31,10
+switzerland-interlaken,switzerland,Interlaken,6,Day 7,20.0,12.8,Sunny,sun,1,29,6
+switzerland-lucerne,switzerland,Lucerne,0,Today,23.6,16.5,Heavy rain,cloud-lightning,27,10,1
+switzerland-lucerne,switzerland,Lucerne,1,Tomorrow,19.1,9.4,Sunny,sun,26,36,8
+switzerland-lucerne,switzerland,Lucerne,2,Day 3,23.7,17.4,Sunny,sun,60,37,8
+switzerland-lucerne,switzerland,Lucerne,3,Day 4,24.9,15.1,Showers,cloud-rain,57,12,2
+switzerland-lucerne,switzerland,Lucerne,4,Day 5,13.7,5.5,Sunny,sun,91,25,9
+switzerland-lucerne,switzerland,Lucerne,5,Day 6,27.2,19.7,Sunny,sun,92,36,6
+switzerland-lucerne,switzerland,Lucerne,6,Day 7,15.3,7.1,Sunny,sun,34,7,2
+switzerland-zurich,switzerland,Zurich,0,Today,21.9,14.6,Sunny,sun,34,23,10
+switzerland-zurich,switzerland,Zurich,1,Tomorrow,14.3,6.3,Sunny,sun,74,28,10
+switzerland-zurich,switzerland,Zurich,2,Day 3,29.7,21.1,Partly cloudy,cloud-sun,33,18,8
+switzerland-zurich,switzerland,Zurich,3,Day 4,21.3,10.6,Showers,cloud-rain,4,23,3
+switzerland-zurich,switzerland,Zurich,4,Day 5,18.0,8.6,Partly cloudy,cloud-sun,99,10,2
+switzerland-zurich,switzerland,Zurich,5,Day 6,19.7,10.6,Sunny,sun,93,8,5
+switzerland-zurich,switzerland,Zurich,6,Day 7,28.3,18.0,Partly cloudy,cloud-sun,15,5,7
+switzerland-grindelwald,switzerland,Grindelwald,0,Today,16.3,7.0,Showers,cloud-rain,48,13,9
+switzerland-grindelwald,switzerland,Grindelwald,1,Tomorrow,20.7,12.0,Partly cloudy,cloud-sun,86,33,8
+switzerland-grindelwald,switzerland,Grindelwald,2,Day 3,19.3,10.4,Partly cloudy,cloud-sun,15,17,8
+switzerland-grindelwald,switzerland,Grindelwald,3,Day 4,13.6,3.4,Heavy rain,cloud-lightning,91,35,6
+switzerland-grindelwald,switzerland,Grindelwald,4,Day 5,28.3,20.8,Partly cloudy,cloud-sun,46,23,4
+switzerland-grindelwald,switzerland,Grindelwald,5,Day 6,14.3,4.4,Sunny,sun,42,22,1
+switzerland-grindelwald,switzerland,Grindelwald,6,Day 7,30.9,24.0,Sunny,sun,36,26,9
+switzerland-geneva,switzerland,Geneva,0,Today,14.0,7.8,Partly cloudy,cloud-sun,4,10,2
+switzerland-geneva,switzerland,Geneva,1,Tomorrow,29.5,23.2,Heavy rain,cloud-lightning,13,24,10
+switzerland-geneva,switzerland,Geneva,2,Day 3,21.6,12.9,Showers,cloud-rain,39,33,2
+switzerland-geneva,switzerland,Geneva,3,Day 4,19.2,8.9,Sunny,sun,50,23,4
+switzerland-geneva,switzerland,Geneva,4,Day 5,30.2,23.6,Showers,cloud-rain,52,6,8
+switzerland-geneva,switzerland,Geneva,5,Day 6,29.5,20.5,Heavy rain,cloud-lightning,91,19,3
+switzerland-geneva,switzerland,Geneva,6,Day 7,30.1,23.3,Sunny,sun,4,29,7
+greece-santorini,greece,Santorini,0,Today,16.3,7.0,Partly cloudy,cloud-sun,64,6,10
+greece-santorini,greece,Santorini,1,Tomorrow,28.1,18.8,Sunny,sun,24,14,10
+greece-santorini,greece,Santorini,2,Day 3,27.3,17.2,Sunny,sun,56,15,4
+greece-santorini,greece,Santorini,3,Day 4,27.4,19.4,Sunny,sun,38,33,9
+greece-santorini,greece,Santorini,4,Day 5,17.2,10.3,Partly cloudy,cloud-sun,64,25,10
+greece-santorini,greece,Santorini,5,Day 6,16.4,7.3,Partly cloudy,cloud-sun,26,29,9
+greece-santorini,greece,Santorini,6,Day 7,18.5,11.1,Heavy rain,cloud-lightning,13,30,9
+greece-athens,greece,Athens,0,Today,30.3,19.9,Sunny,sun,3,21,8
+greece-athens,greece,Athens,1,Tomorrow,28.6,20.7,Showers,cloud-rain,90,11,2
+greece-athens,greece,Athens,2,Day 3,17.3,6.5,Sunny,sun,68,13,8
+greece-athens,greece,Athens,3,Day 4,17.1,7.3,Showers,cloud-rain,44,16,6
+greece-athens,greece,Athens,4,Day 5,29.7,23.1,Sunny,sun,72,31,2
+greece-athens,greece,Athens,5,Day 6,29.8,20.0,Sunny,sun,22,9,5
+greece-athens,greece,Athens,6,Day 7,26.5,19.7,Heavy rain,cloud-lightning,85,31,3
+greece-mykonos,greece,Mykonos,0,Today,24.6,13.7,Partly cloudy,cloud-sun,52,12,1
+greece-mykonos,greece,Mykonos,1,Tomorrow,15.5,4.8,Showers,cloud-rain,36,9,6
+greece-mykonos,greece,Mykonos,2,Day 3,28.4,17.8,Partly cloudy,cloud-sun,50,6,6
+greece-mykonos,greece,Mykonos,3,Day 4,24.7,15.0,Showers,cloud-rain,94,4,7
+greece-mykonos,greece,Mykonos,4,Day 5,31.2,20.4,Partly cloudy,cloud-sun,8,6,8
+greece-mykonos,greece,Mykonos,5,Day 6,31.3,25.3,Partly cloudy,cloud-sun,11,17,4
+greece-mykonos,greece,Mykonos,6,Day 7,16.9,10.8,Sunny,sun,26,34,4
+greece-crete,greece,Crete,0,Today,22.3,16.2,Sunny,sun,36,22,1
+greece-crete,greece,Crete,1,Tomorrow,18.7,11.1,Sunny,sun,16,12,2
+greece-crete,greece,Crete,2,Day 3,15.3,7.0,Sunny,sun,23,10,1
+greece-crete,greece,Crete,3,Day 4,24.8,14.3,Partly cloudy,cloud-sun,41,35,8
+greece-crete,greece,Crete,4,Day 5,28.7,19.0,Showers,cloud-rain,70,18,8
+greece-crete,greece,Crete,5,Day 6,19.0,12.5,Sunny,sun,48,33,7
+greece-crete,greece,Crete,6,Day 7,20.1,13.7,Partly cloudy,cloud-sun,82,6,7
+greece-rhodes,greece,Rhodes,0,Today,23.2,13.7,Sunny,sun,26,7,2
+greece-rhodes,greece,Rhodes,1,Tomorrow,21.9,13.7,Sunny,sun,3,7,8
+greece-rhodes,greece,Rhodes,2,Day 3,19.3,11.2,Sunny,sun,22,13,8
+greece-rhodes,greece,Rhodes,3,Day 4,25.1,18.7,Sunny,sun,87,9,5
+greece-rhodes,greece,Rhodes,4,Day 5,29.4,19.6,Sunny,sun,42,5,2
+greece-rhodes,greece,Rhodes,5,Day 6,22.7,14.7,Heavy rain,cloud-lightning,15,6,2
+greece-rhodes,greece,Rhodes,6,Day 7,28.3,18.5,Sunny,sun,70,37,4
+turkey-istanbul,turkey,Istanbul,0,Today,22.1,15.0,Sunny,sun,39,6,1
+turkey-istanbul,turkey,Istanbul,1,Tomorrow,17.1,8.1,Sunny,sun,21,23,4
+turkey-istanbul,turkey,Istanbul,2,Day 3,23.7,14.6,Sunny,sun,86,21,1
+turkey-istanbul,turkey,Istanbul,3,Day 4,19.9,9.5,Sunny,sun,50,13,6
+turkey-istanbul,turkey,Istanbul,4,Day 5,24.1,14.6,Sunny,sun,70,24,9
+turkey-istanbul,turkey,Istanbul,5,Day 6,18.2,9.4,Partly cloudy,cloud-sun,17,37,2
+turkey-istanbul,turkey,Istanbul,6,Day 7,30.0,22.7,Partly cloudy,cloud-sun,71,31,3
+turkey-cappadocia,turkey,Cappadocia,0,Today,25.9,16.8,Sunny,sun,98,29,4
+turkey-cappadocia,turkey,Cappadocia,1,Tomorrow,19.1,11.7,Sunny,sun,3,9,7
+turkey-cappadocia,turkey,Cappadocia,2,Day 3,28.7,20.2,Partly cloudy,cloud-sun,44,33,8
+turkey-cappadocia,turkey,Cappadocia,3,Day 4,18.5,12.4,Partly cloudy,cloud-sun,42,27,10
+turkey-cappadocia,turkey,Cappadocia,4,Day 5,16.3,8.8,Sunny,sun,91,14,6
+turkey-cappadocia,turkey,Cappadocia,5,Day 6,16.3,5.9,Sunny,sun,81,27,7
+turkey-cappadocia,turkey,Cappadocia,6,Day 7,27.1,16.7,Partly cloudy,cloud-sun,58,36,7
+turkey-antalya,turkey,Antalya,0,Today,32.1,22.5,Partly cloudy,cloud-sun,96,22,10
+turkey-antalya,turkey,Antalya,1,Tomorrow,15.5,6.5,Sunny,sun,85,37,8
+turkey-antalya,turkey,Antalya,2,Day 3,25.7,18.6,Heavy rain,cloud-lightning,73,13,9
+turkey-antalya,turkey,Antalya,3,Day 4,17.2,10.1,Heavy rain,cloud-lightning,17,12,6
+turkey-antalya,turkey,Antalya,4,Day 5,20.2,9.3,Partly cloudy,cloud-sun,83,15,10
+turkey-antalya,turkey,Antalya,5,Day 6,24.4,14.9,Sunny,sun,69,13,9
+turkey-antalya,turkey,Antalya,6,Day 7,26.2,16.4,Partly cloudy,cloud-sun,1,28,7
+turkey-pamukkale,turkey,Pamukkale,0,Today,15.0,7.1,Partly cloudy,cloud-sun,0,17,10
+turkey-pamukkale,turkey,Pamukkale,1,Tomorrow,26.1,17.8,Sunny,sun,46,6,2
+turkey-pamukkale,turkey,Pamukkale,2,Day 3,23.0,13.8,Partly cloudy,cloud-sun,13,34,2
+turkey-pamukkale,turkey,Pamukkale,3,Day 4,27.2,20.3,Partly cloudy,cloud-sun,38,7,3
+turkey-pamukkale,turkey,Pamukkale,4,Day 5,29.3,18.6,Partly cloudy,cloud-sun,97,19,7
+turkey-pamukkale,turkey,Pamukkale,5,Day 6,19.8,11.0,Sunny,sun,21,21,9
+turkey-pamukkale,turkey,Pamukkale,6,Day 7,19.1,8.9,Partly cloudy,cloud-sun,37,20,4
+turkey-fethiye,turkey,Fethiye,0,Today,17.5,7.5,Partly cloudy,cloud-sun,14,26,2
+turkey-fethiye,turkey,Fethiye,1,Tomorrow,21.4,14.6,Sunny,sun,55,24,10
+turkey-fethiye,turkey,Fethiye,2,Day 3,31.7,24.7,Sunny,sun,61,14,1
+turkey-fethiye,turkey,Fethiye,3,Day 4,28.8,22.4,Sunny,sun,74,12,10
+turkey-fethiye,turkey,Fethiye,4,Day 5,18.3,11.1,Partly cloudy,cloud-sun,22,33,3
+turkey-fethiye,turkey,Fethiye,5,Day 6,30.6,19.7,Sunny,sun,89,8,8
+turkey-fethiye,turkey,Fethiye,6,Day 7,30.2,22.2,Sunny,sun,38,30,5
+portugal-lisbon,portugal,Lisbon,0,Today,28.3,17.9,Showers,cloud-rain,85,7,4
+portugal-lisbon,portugal,Lisbon,1,Tomorrow,18.1,12.1,Sunny,sun,30,32,6
+portugal-lisbon,portugal,Lisbon,2,Day 3,16.1,5.7,Sunny,sun,79,21,6
+portugal-lisbon,portugal,Lisbon,3,Day 4,15.4,8.4,Showers,cloud-rain,24,5,4
+portugal-lisbon,portugal,Lisbon,4,Day 5,23.8,15.7,Partly cloudy,cloud-sun,87,25,9
+portugal-lisbon,portugal,Lisbon,5,Day 6,14.5,4.3,Partly cloudy,cloud-sun,51,33,1
+portugal-lisbon,portugal,Lisbon,6,Day 7,25.3,16.9,Heavy rain,cloud-lightning,60,5,8
+portugal-porto,portugal,Porto,0,Today,30.3,23.5,Sunny,sun,19,10,6
+portugal-porto,portugal,Porto,1,Tomorrow,30.3,24.1,Partly cloudy,cloud-sun,6,33,3
+portugal-porto,portugal,Porto,2,Day 3,30.7,23.2,Sunny,sun,43,5,8
+portugal-porto,portugal,Porto,3,Day 4,14.5,4.1,Partly cloudy,cloud-sun,38,30,5
+portugal-porto,portugal,Porto,4,Day 5,17.1,6.8,Partly cloudy,cloud-sun,9,22,8
+portugal-porto,portugal,Porto,5,Day 6,26.9,19.2,Heavy rain,cloud-lightning,92,6,3
+portugal-porto,portugal,Porto,6,Day 7,25.6,17.8,Sunny,sun,57,10,1
+portugal-algarve-lagos,portugal,Algarve (Lagos),0,Today,28.4,19.7,Showers,cloud-rain,88,19,2
+portugal-algarve-lagos,portugal,Algarve (Lagos),1,Tomorrow,30.2,20.5,Partly cloudy,cloud-sun,43,5,2
+portugal-algarve-lagos,portugal,Algarve (Lagos),2,Day 3,26.9,17.0,Sunny,sun,84,21,2
+portugal-algarve-lagos,portugal,Algarve (Lagos),3,Day 4,24.9,18.0,Showers,cloud-rain,81,14,1
+portugal-algarve-lagos,portugal,Algarve (Lagos),4,Day 5,15.2,5.1,Sunny,sun,97,26,1
+portugal-algarve-lagos,portugal,Algarve (Lagos),5,Day 6,30.3,22.1,Partly cloudy,cloud-sun,30,28,2
+portugal-algarve-lagos,portugal,Algarve (Lagos),6,Day 7,20.9,10.2,Showers,cloud-rain,23,31,5
+portugal-madeira,portugal,Madeira,0,Today,17.9,9.0,Partly cloudy,cloud-sun,64,20,3
+portugal-madeira,portugal,Madeira,1,Tomorrow,32.0,24.7,Partly cloudy,cloud-sun,4,25,6
+portugal-madeira,portugal,Madeira,2,Day 3,30.8,20.6,Sunny,sun,26,17,9
+portugal-madeira,portugal,Madeira,3,Day 4,28.3,21.2,Sunny,sun,57,29,7
+portugal-madeira,portugal,Madeira,4,Day 5,32.1,22.4,Sunny,sun,23,37,1
+portugal-madeira,portugal,Madeira,5,Day 6,28.6,18.1,Heavy rain,cloud-lightning,76,23,6
+portugal-madeira,portugal,Madeira,6,Day 7,20.2,9.8,Sunny,sun,24,10,5
+portugal-sintra,portugal,Sintra,0,Today,23.0,12.1,Partly cloudy,cloud-sun,21,14,5
+portugal-sintra,portugal,Sintra,1,Tomorrow,16.4,6.5,Partly cloudy,cloud-sun,38,7,5
+portugal-sintra,portugal,Sintra,2,Day 3,24.9,16.1,Sunny,sun,59,28,4
+portugal-sintra,portugal,Sintra,3,Day 4,20.4,12.8,Partly cloudy,cloud-sun,10,11,1
+portugal-sintra,portugal,Sintra,4,Day 5,22.4,11.8,Partly cloudy,cloud-sun,73,18,6
+portugal-sintra,portugal,Sintra,5,Day 6,23.8,13.8,Heavy rain,cloud-lightning,3,33,7
+portugal-sintra,portugal,Sintra,6,Day 7,14.9,4.9,Sunny,sun,50,17,7
+germany-berlin,germany,Berlin,0,Today,13.2,4.2,Sunny,sun,67,29,2
+germany-berlin,germany,Berlin,1,Tomorrow,18.3,10.5,Sunny,sun,96,36,4
+germany-berlin,germany,Berlin,2,Day 3,17.0,10.5,Sunny,sun,63,5,1
+germany-berlin,germany,Berlin,3,Day 4,29.5,20.4,Partly cloudy,cloud-sun,72,32,8
+germany-berlin,germany,Berlin,4,Day 5,17.0,10.2,Partly cloudy,cloud-sun,79,9,4
+germany-berlin,germany,Berlin,5,Day 6,26.1,16.1,Sunny,sun,72,33,1
+germany-berlin,germany,Berlin,6,Day 7,25.7,19.7,Sunny,sun,87,27,6
+germany-munich,germany,Munich,0,Today,20.4,10.5,Showers,cloud-rain,86,18,7
+germany-munich,germany,Munich,1,Tomorrow,20.7,12.2,Showers,cloud-rain,66,17,5
+germany-munich,germany,Munich,2,Day 3,23.5,17.2,Sunny,sun,38,34,7
+germany-munich,germany,Munich,3,Day 4,18.8,11.2,Sunny,sun,64,14,10
+germany-munich,germany,Munich,4,Day 5,27.2,19.1,Showers,cloud-rain,10,17,9
+germany-munich,germany,Munich,5,Day 6,30.4,21.2,Showers,cloud-rain,2,16,6
+germany-munich,germany,Munich,6,Day 7,14.7,4.7,Partly cloudy,cloud-sun,23,8,7
+germany-neuschwanstein-fussen,germany,Neuschwanstein (Füssen),0,Today,29.6,20.7,Sunny,sun,22,31,2
+germany-neuschwanstein-fussen,germany,Neuschwanstein (Füssen),1,Tomorrow,27.0,20.4,Sunny,sun,25,28,7
+germany-neuschwanstein-fussen,germany,Neuschwanstein (Füssen),2,Day 3,14.3,8.3,Partly cloudy,cloud-sun,70,27,5
+germany-neuschwanstein-fussen,germany,Neuschwanstein (Füssen),3,Day 4,21.8,10.9,Sunny,sun,78,19,2
+germany-neuschwanstein-fussen,germany,Neuschwanstein (Füssen),4,Day 5,17.0,8.8,Heavy rain,cloud-lightning,18,32,1
+germany-neuschwanstein-fussen,germany,Neuschwanstein (Füssen),5,Day 6,16.5,9.9,Heavy rain,cloud-lightning,3,9,7
+germany-neuschwanstein-fussen,germany,Neuschwanstein (Füssen),6,Day 7,21.7,12.7,Sunny,sun,30,32,5
+germany-hamburg,germany,Hamburg,0,Today,24.7,16.8,Sunny,sun,21,8,6
+germany-hamburg,germany,Hamburg,1,Tomorrow,26.9,17.1,Partly cloudy,cloud-sun,12,32,4
+germany-hamburg,germany,Hamburg,2,Day 3,28.0,21.8,Sunny,sun,88,7,10
+germany-hamburg,germany,Hamburg,3,Day 4,29.2,21.2,Partly cloudy,cloud-sun,19,9,7
+germany-hamburg,germany,Hamburg,4,Day 5,26.0,19.5,Heavy rain,cloud-lightning,71,13,4
+germany-hamburg,germany,Hamburg,5,Day 6,29.5,21.9,Heavy rain,cloud-lightning,73,36,3
+germany-hamburg,germany,Hamburg,6,Day 7,25.0,16.6,Showers,cloud-rain,0,22,10
+germany-black-forest,germany,Black Forest,0,Today,16.2,6.8,Partly cloudy,cloud-sun,34,10,4
+germany-black-forest,germany,Black Forest,1,Tomorrow,29.9,19.8,Partly cloudy,cloud-sun,23,29,9
+germany-black-forest,germany,Black Forest,2,Day 3,15.4,8.7,Sunny,sun,40,35,2
+germany-black-forest,germany,Black Forest,3,Day 4,17.5,9.3,Sunny,sun,87,11,10
+germany-black-forest,germany,Black Forest,4,Day 5,20.5,14.2,Showers,cloud-rain,10,13,4
+germany-black-forest,germany,Black Forest,5,Day 6,19.0,12.6,Sunny,sun,74,28,10
+germany-black-forest,germany,Black Forest,6,Day 7,24.3,14.5,Heavy rain,cloud-lightning,19,25,2
+netherlands-amsterdam,netherlands,Amsterdam,0,Today,20.8,11.3,Partly cloudy,cloud-sun,69,11,9
+netherlands-amsterdam,netherlands,Amsterdam,1,Tomorrow,20.3,10.1,Showers,cloud-rain,0,9,2
+netherlands-amsterdam,netherlands,Amsterdam,2,Day 3,19.1,8.9,Partly cloudy,cloud-sun,70,18,3
+netherlands-amsterdam,netherlands,Amsterdam,3,Day 4,27.5,18.4,Partly cloudy,cloud-sun,61,7,4
+netherlands-amsterdam,netherlands,Amsterdam,4,Day 5,22.8,15.3,Showers,cloud-rain,57,16,1
+netherlands-amsterdam,netherlands,Amsterdam,5,Day 6,18.5,11.0,Heavy rain,cloud-lightning,63,8,4
+netherlands-amsterdam,netherlands,Amsterdam,6,Day 7,19.5,10.9,Partly cloudy,cloud-sun,54,31,1
+netherlands-keukenhof-lisse,netherlands,Keukenhof (Lisse),0,Today,25.6,18.0,Partly cloudy,cloud-sun,44,7,2
+netherlands-keukenhof-lisse,netherlands,Keukenhof (Lisse),1,Tomorrow,30.2,19.9,Sunny,sun,8,29,6
+netherlands-keukenhof-lisse,netherlands,Keukenhof (Lisse),2,Day 3,16.1,9.8,Partly cloudy,cloud-sun,53,26,3
+netherlands-keukenhof-lisse,netherlands,Keukenhof (Lisse),3,Day 4,29.7,20.5,Partly cloudy,cloud-sun,52,18,2
+netherlands-keukenhof-lisse,netherlands,Keukenhof (Lisse),4,Day 5,26.0,19.5,Showers,cloud-rain,48,21,8
+netherlands-keukenhof-lisse,netherlands,Keukenhof (Lisse),5,Day 6,27.5,16.5,Showers,cloud-rain,20,37,4
+netherlands-keukenhof-lisse,netherlands,Keukenhof (Lisse),6,Day 7,16.3,10.0,Partly cloudy,cloud-sun,79,22,10
+netherlands-rotterdam,netherlands,Rotterdam,0,Today,18.6,9.0,Showers,cloud-rain,59,32,3
+netherlands-rotterdam,netherlands,Rotterdam,1,Tomorrow,26.1,19.7,Sunny,sun,83,17,10
+netherlands-rotterdam,netherlands,Rotterdam,2,Day 3,16.5,6.2,Showers,cloud-rain,60,25,1
+netherlands-rotterdam,netherlands,Rotterdam,3,Day 4,28.9,22.1,Partly cloudy,cloud-sun,17,8,8
+netherlands-rotterdam,netherlands,Rotterdam,4,Day 5,25.4,17.3,Sunny,sun,22,33,7
+netherlands-rotterdam,netherlands,Rotterdam,5,Day 6,17.2,8.9,Showers,cloud-rain,25,36,2
+netherlands-rotterdam,netherlands,Rotterdam,6,Day 7,16.9,8.1,Sunny,sun,69,36,5
+netherlands-utrecht,netherlands,Utrecht,0,Today,15.3,7.4,Showers,cloud-rain,72,18,4
+netherlands-utrecht,netherlands,Utrecht,1,Tomorrow,25.8,16.1,Partly cloudy,cloud-sun,58,27,7
+netherlands-utrecht,netherlands,Utrecht,2,Day 3,19.6,11.8,Partly cloudy,cloud-sun,88,11,6
+netherlands-utrecht,netherlands,Utrecht,3,Day 4,23.4,12.4,Showers,cloud-rain,28,16,3
+netherlands-utrecht,netherlands,Utrecht,4,Day 5,21.3,11.3,Heavy rain,cloud-lightning,84,9,5
+netherlands-utrecht,netherlands,Utrecht,5,Day 6,16.5,9.6,Partly cloudy,cloud-sun,50,28,3
+netherlands-utrecht,netherlands,Utrecht,6,Day 7,30.4,21.1,Sunny,sun,46,23,2
+netherlands-giethoorn,netherlands,Giethoorn,0,Today,23.2,16.2,Heavy rain,cloud-lightning,44,4,3
+netherlands-giethoorn,netherlands,Giethoorn,1,Tomorrow,26.4,19.4,Sunny,sun,62,19,10
+netherlands-giethoorn,netherlands,Giethoorn,2,Day 3,24.1,16.0,Heavy rain,cloud-lightning,0,22,10
+netherlands-giethoorn,netherlands,Giethoorn,3,Day 4,29.2,20.8,Sunny,sun,5,16,1
+netherlands-giethoorn,netherlands,Giethoorn,4,Day 5,25.7,16.4,Sunny,sun,93,24,6
+netherlands-giethoorn,netherlands,Giethoorn,5,Day 6,28.4,20.8,Sunny,sun,20,21,3
+netherlands-giethoorn,netherlands,Giethoorn,6,Day 7,24.2,14.3,Partly cloudy,cloud-sun,93,10,4
+usa-new-york-city,usa,New York City,0,Today,30.6,23.1,Heavy rain,cloud-lightning,65,30,5
+usa-new-york-city,usa,New York City,1,Tomorrow,20.8,14.1,Sunny,sun,44,27,8
+usa-new-york-city,usa,New York City,2,Day 3,18.9,12.4,Sunny,sun,31,19,6
+usa-new-york-city,usa,New York City,3,Day 4,30.5,22.8,Partly cloudy,cloud-sun,18,28,10
+usa-new-york-city,usa,New York City,4,Day 5,19.0,11.1,Showers,cloud-rain,99,9,4
+usa-new-york-city,usa,New York City,5,Day 6,31.5,22.3,Sunny,sun,98,26,7
+usa-new-york-city,usa,New York City,6,Day 7,20.0,10.6,Sunny,sun,41,20,9
+usa-san-francisco,usa,San Francisco,0,Today,15.1,6.6,Sunny,sun,7,33,2
+usa-san-francisco,usa,San Francisco,1,Tomorrow,23.2,14.7,Partly cloudy,cloud-sun,39,15,10
+usa-san-francisco,usa,San Francisco,2,Day 3,30.2,21.2,Sunny,sun,25,11,4
+usa-san-francisco,usa,San Francisco,3,Day 4,18.4,7.7,Showers,cloud-rain,1,7,2
+usa-san-francisco,usa,San Francisco,4,Day 5,20.0,11.1,Heavy rain,cloud-lightning,67,10,1
+usa-san-francisco,usa,San Francisco,5,Day 6,17.4,10.4,Sunny,sun,17,12,1
+usa-san-francisco,usa,San Francisco,6,Day 7,20.0,9.0,Sunny,sun,56,26,1
+usa-las-vegas,usa,Las Vegas,0,Today,29.9,19.2,Sunny,sun,83,14,2
+usa-las-vegas,usa,Las Vegas,1,Tomorrow,29.6,21.7,Sunny,sun,59,10,2
+usa-las-vegas,usa,Las Vegas,2,Day 3,20.6,9.9,Sunny,sun,34,22,2
+usa-las-vegas,usa,Las Vegas,3,Day 4,25.5,16.4,Sunny,sun,90,34,1
+usa-las-vegas,usa,Las Vegas,4,Day 5,19.1,11.3,Showers,cloud-rain,47,8,4
+usa-las-vegas,usa,Las Vegas,5,Day 6,28.2,20.4,Showers,cloud-rain,29,7,2
+usa-las-vegas,usa,Las Vegas,6,Day 7,18.7,11.3,Heavy rain,cloud-lightning,56,5,3
+usa-orlando,usa,Orlando,0,Today,16.0,7.9,Heavy rain,cloud-lightning,79,21,10
+usa-orlando,usa,Orlando,1,Tomorrow,15.5,8.3,Heavy rain,cloud-lightning,0,28,3
+usa-orlando,usa,Orlando,2,Day 3,31.1,23.3,Showers,cloud-rain,84,27,4
+usa-orlando,usa,Orlando,3,Day 4,17.8,9.9,Partly cloudy,cloud-sun,53,28,3
+usa-orlando,usa,Orlando,4,Day 5,23.3,13.4,Partly cloudy,cloud-sun,48,27,3
+usa-orlando,usa,Orlando,5,Day 6,31.9,22.5,Partly cloudy,cloud-sun,58,15,10
+usa-orlando,usa,Orlando,6,Day 7,15.6,6.0,Sunny,sun,94,12,3
+usa-grand-canyon,usa,Grand Canyon,0,Today,19.6,13.5,Sunny,sun,62,26,10
+usa-grand-canyon,usa,Grand Canyon,1,Tomorrow,31.9,25.5,Partly cloudy,cloud-sun,51,28,9
+usa-grand-canyon,usa,Grand Canyon,2,Day 3,22.0,12.1,Sunny,sun,8,5,1
+usa-grand-canyon,usa,Grand Canyon,3,Day 4,26.1,16.6,Sunny,sun,96,28,10
+usa-grand-canyon,usa,Grand Canyon,4,Day 5,23.0,15.3,Sunny,sun,70,34,5
+usa-grand-canyon,usa,Grand Canyon,5,Day 6,18.9,12.8,Showers,cloud-rain,98,29,2
+usa-grand-canyon,usa,Grand Canyon,6,Day 7,23.0,16.4,Sunny,sun,69,17,6
+usa-hawaii-maui,usa,Hawaii (Maui),0,Today,21.1,12.2,Sunny,sun,27,36,6
+usa-hawaii-maui,usa,Hawaii (Maui),1,Tomorrow,23.1,13.2,Showers,cloud-rain,28,24,10
+usa-hawaii-maui,usa,Hawaii (Maui),2,Day 3,31.9,23.9,Sunny,sun,36,26,5
+usa-hawaii-maui,usa,Hawaii (Maui),3,Day 4,33.6,23.2,Showers,cloud-rain,10,32,4
+usa-hawaii-maui,usa,Hawaii (Maui),4,Day 5,21.0,11.2,Partly cloudy,cloud-sun,18,34,6
+usa-hawaii-maui,usa,Hawaii (Maui),5,Day 6,21.2,12.3,Sunny,sun,97,33,1
+usa-hawaii-maui,usa,Hawaii (Maui),6,Day 7,31.0,22.4,Sunny,sun,25,6,9
+canada-banff,canada,Banff,0,Today,23.0,15.5,Sunny,sun,65,26,8
+canada-banff,canada,Banff,1,Tomorrow,27.9,20.8,Sunny,sun,17,9,4
+canada-banff,canada,Banff,2,Day 3,25.7,15.4,Heavy rain,cloud-lightning,7,21,1
+canada-banff,canada,Banff,3,Day 4,13.1,5.6,Sunny,sun,80,30,5
+canada-banff,canada,Banff,4,Day 5,22.9,12.8,Heavy rain,cloud-lightning,28,15,7
+canada-banff,canada,Banff,5,Day 6,16.2,5.6,Showers,cloud-rain,22,34,10
+canada-banff,canada,Banff,6,Day 7,15.0,4.5,Partly cloudy,cloud-sun,67,20,6
+canada-vancouver,canada,Vancouver,0,Today,24.8,15.7,Sunny,sun,0,15,5
+canada-vancouver,canada,Vancouver,1,Tomorrow,16.8,8.2,Showers,cloud-rain,54,15,1
+canada-vancouver,canada,Vancouver,2,Day 3,20.7,10.7,Sunny,sun,49,34,10
+canada-vancouver,canada,Vancouver,3,Day 4,27.6,17.9,Partly cloudy,cloud-sun,82,13,4
+canada-vancouver,canada,Vancouver,4,Day 5,24.7,18.4,Partly cloudy,cloud-sun,6,23,6
+canada-vancouver,canada,Vancouver,5,Day 6,19.0,8.1,Sunny,sun,36,29,5
+canada-vancouver,canada,Vancouver,6,Day 7,14.3,6.1,Sunny,sun,22,24,7
+canada-toronto,canada,Toronto,0,Today,18.4,10.9,Sunny,sun,79,27,5
+canada-toronto,canada,Toronto,1,Tomorrow,18.9,12.0,Sunny,sun,4,8,8
+canada-toronto,canada,Toronto,2,Day 3,23.8,17.6,Sunny,sun,80,8,1
+canada-toronto,canada,Toronto,3,Day 4,17.1,8.1,Heavy rain,cloud-lightning,80,35,6
+canada-toronto,canada,Toronto,4,Day 5,29.9,23.9,Showers,cloud-rain,96,20,8
+canada-toronto,canada,Toronto,5,Day 6,20.5,11.4,Heavy rain,cloud-lightning,29,12,3
+canada-toronto,canada,Toronto,6,Day 7,23.4,14.3,Showers,cloud-rain,30,14,10
+canada-quebec-city,canada,Quebec City,0,Today,29.0,22.0,Heavy rain,cloud-lightning,86,31,2
+canada-quebec-city,canada,Quebec City,1,Tomorrow,27.6,19.6,Partly cloudy,cloud-sun,74,15,4
+canada-quebec-city,canada,Quebec City,2,Day 3,14.2,6.0,Showers,cloud-rain,78,36,4
+canada-quebec-city,canada,Quebec City,3,Day 4,25.9,18.9,Showers,cloud-rain,64,7,6
+canada-quebec-city,canada,Quebec City,4,Day 5,22.1,13.9,Sunny,sun,79,6,6
+canada-quebec-city,canada,Quebec City,5,Day 6,23.0,15.0,Sunny,sun,33,6,8
+canada-quebec-city,canada,Quebec City,6,Day 7,24.0,16.6,Showers,cloud-rain,95,22,8
+canada-whistler,canada,Whistler,0,Today,24.7,16.0,Showers,cloud-rain,26,28,3
+canada-whistler,canada,Whistler,1,Tomorrow,24.9,18.6,Sunny,sun,33,13,10
+canada-whistler,canada,Whistler,2,Day 3,13.6,6.5,Partly cloudy,cloud-sun,22,9,4
+canada-whistler,canada,Whistler,3,Day 4,22.9,15.4,Partly cloudy,cloud-sun,24,21,8
+canada-whistler,canada,Whistler,4,Day 5,28.2,21.7,Partly cloudy,cloud-sun,52,11,6
+canada-whistler,canada,Whistler,5,Day 6,30.7,19.8,Showers,cloud-rain,20,18,2
+canada-whistler,canada,Whistler,6,Day 7,18.6,11.3,Showers,cloud-rain,32,12,3
+mexico-cancun,mexico,Cancún,0,Today,22.2,11.4,Partly cloudy,cloud-sun,72,24,7
+mexico-cancun,mexico,Cancún,1,Tomorrow,32.5,22.3,Showers,cloud-rain,25,20,4
+mexico-cancun,mexico,Cancún,2,Day 3,23.1,13.8,Showers,cloud-rain,17,28,8
+mexico-cancun,mexico,Cancún,3,Day 4,32.5,23.0,Showers,cloud-rain,88,7,5
+mexico-cancun,mexico,Cancún,4,Day 5,17.4,8.8,Showers,cloud-rain,56,34,4
+mexico-cancun,mexico,Cancún,5,Day 6,27.2,20.9,Partly cloudy,cloud-sun,52,15,3
+mexico-cancun,mexico,Cancún,6,Day 7,24.1,17.0,Sunny,sun,34,15,4
+mexico-tulum,mexico,Tulum,0,Today,18.1,7.8,Sunny,sun,30,30,1
+mexico-tulum,mexico,Tulum,1,Tomorrow,29.6,21.0,Sunny,sun,94,25,4
+mexico-tulum,mexico,Tulum,2,Day 3,32.0,24.9,Sunny,sun,62,8,10
+mexico-tulum,mexico,Tulum,3,Day 4,17.2,9.2,Sunny,sun,0,23,5
+mexico-tulum,mexico,Tulum,4,Day 5,18.9,8.9,Sunny,sun,14,36,2
+mexico-tulum,mexico,Tulum,5,Day 6,30.9,22.8,Heavy rain,cloud-lightning,59,22,4
+mexico-tulum,mexico,Tulum,6,Day 7,29.5,19.8,Partly cloudy,cloud-sun,98,9,4
+mexico-mexico-city,mexico,Mexico City,0,Today,27.7,20.1,Sunny,sun,86,33,4
+mexico-mexico-city,mexico,Mexico City,1,Tomorrow,33.2,24.2,Showers,cloud-rain,41,15,8
+mexico-mexico-city,mexico,Mexico City,2,Day 3,33.5,26.9,Sunny,sun,43,31,2
+mexico-mexico-city,mexico,Mexico City,3,Day 4,24.8,16.0,Partly cloudy,cloud-sun,75,30,1
+mexico-mexico-city,mexico,Mexico City,4,Day 5,29.2,20.8,Partly cloudy,cloud-sun,14,26,2
+mexico-mexico-city,mexico,Mexico City,5,Day 6,18.4,9.1,Partly cloudy,cloud-sun,33,7,2
+mexico-mexico-city,mexico,Mexico City,6,Day 7,20.9,13.7,Sunny,sun,98,18,8
+mexico-playa-del-carmen,mexico,Playa del Carmen,0,Today,19.3,10.1,Sunny,sun,93,10,5
+mexico-playa-del-carmen,mexico,Playa del Carmen,1,Tomorrow,22.2,13.6,Showers,cloud-rain,22,15,10
+mexico-playa-del-carmen,mexico,Playa del Carmen,2,Day 3,23.0,13.0,Heavy rain,cloud-lightning,12,6,1
+mexico-playa-del-carmen,mexico,Playa del Carmen,3,Day 4,18.9,8.9,Partly cloudy,cloud-sun,59,7,4
+mexico-playa-del-carmen,mexico,Playa del Carmen,4,Day 5,26.4,16.4,Sunny,sun,52,21,10
+mexico-playa-del-carmen,mexico,Playa del Carmen,5,Day 6,26.9,18.1,Partly cloudy,cloud-sun,93,32,7
+mexico-playa-del-carmen,mexico,Playa del Carmen,6,Day 7,16.0,6.7,Partly cloudy,cloud-sun,41,32,1
+mexico-oaxaca,mexico,Oaxaca,0,Today,23.9,14.8,Sunny,sun,96,13,2
+mexico-oaxaca,mexico,Oaxaca,1,Tomorrow,27.4,19.3,Sunny,sun,69,36,6
+mexico-oaxaca,mexico,Oaxaca,2,Day 3,31.8,20.9,Partly cloudy,cloud-sun,39,30,7
+mexico-oaxaca,mexico,Oaxaca,3,Day 4,24.2,18.2,Partly cloudy,cloud-sun,83,6,10
+mexico-oaxaca,mexico,Oaxaca,4,Day 5,26.1,15.1,Sunny,sun,51,16,7
+mexico-oaxaca,mexico,Oaxaca,5,Day 6,26.5,17.6,Sunny,sun,46,17,1
+mexico-oaxaca,mexico,Oaxaca,6,Day 7,19.8,10.0,Sunny,sun,88,24,9
+brazil-rio-de-janeiro,brazil,Rio de Janeiro,0,Today,24.8,16.7,Sunny,sun,51,5,9
+brazil-rio-de-janeiro,brazil,Rio de Janeiro,1,Tomorrow,19.2,12.5,Sunny,sun,30,20,2
+brazil-rio-de-janeiro,brazil,Rio de Janeiro,2,Day 3,33.2,25.5,Sunny,sun,49,24,5
+brazil-rio-de-janeiro,brazil,Rio de Janeiro,3,Day 4,24.5,16.8,Sunny,sun,37,23,5
+brazil-rio-de-janeiro,brazil,Rio de Janeiro,4,Day 5,33.5,25.9,Partly cloudy,cloud-sun,27,21,4
+brazil-rio-de-janeiro,brazil,Rio de Janeiro,5,Day 6,25.5,15.9,Sunny,sun,51,5,8
+brazil-rio-de-janeiro,brazil,Rio de Janeiro,6,Day 7,31.7,22.4,Partly cloudy,cloud-sun,88,11,1
+brazil-iguacu-falls,brazil,Iguaçu Falls,0,Today,20.8,11.1,Showers,cloud-rain,95,35,9
+brazil-iguacu-falls,brazil,Iguaçu Falls,1,Tomorrow,20.7,11.5,Showers,cloud-rain,55,6,3
+brazil-iguacu-falls,brazil,Iguaçu Falls,2,Day 3,23.4,12.7,Sunny,sun,53,18,4
+brazil-iguacu-falls,brazil,Iguaçu Falls,3,Day 4,16.7,9.9,Sunny,sun,56,13,7
+brazil-iguacu-falls,brazil,Iguaçu Falls,4,Day 5,25.7,17.8,Partly cloudy,cloud-sun,17,18,1
+brazil-iguacu-falls,brazil,Iguaçu Falls,5,Day 6,25.3,16.1,Partly cloudy,cloud-sun,64,26,10
+brazil-iguacu-falls,brazil,Iguaçu Falls,6,Day 7,30.3,21.4,Heavy rain,cloud-lightning,45,36,4
+brazil-salvador,brazil,Salvador,0,Today,26.1,17.4,Showers,cloud-rain,65,32,5
+brazil-salvador,brazil,Salvador,1,Tomorrow,17.5,7.7,Sunny,sun,19,10,9
+brazil-salvador,brazil,Salvador,2,Day 3,16.8,7.1,Partly cloudy,cloud-sun,5,20,9
+brazil-salvador,brazil,Salvador,3,Day 4,30.3,21.5,Sunny,sun,54,32,9
+brazil-salvador,brazil,Salvador,4,Day 5,34.0,24.5,Sunny,sun,16,11,9
+brazil-salvador,brazil,Salvador,5,Day 6,28.2,19.9,Partly cloudy,cloud-sun,22,14,3
+brazil-salvador,brazil,Salvador,6,Day 7,19.6,10.0,Sunny,sun,43,11,6
+brazil-amazon-manaus,brazil,Amazon (Manaus),0,Today,21.6,11.6,Heavy rain,cloud-lightning,83,18,7
+brazil-amazon-manaus,brazil,Amazon (Manaus),1,Tomorrow,26.2,19.2,Sunny,sun,67,13,10
+brazil-amazon-manaus,brazil,Amazon (Manaus),2,Day 3,35.2,24.6,Sunny,sun,76,30,9
+brazil-amazon-manaus,brazil,Amazon (Manaus),3,Day 4,22.0,15.9,Sunny,sun,33,12,4
+brazil-amazon-manaus,brazil,Amazon (Manaus),4,Day 5,27.7,19.8,Partly cloudy,cloud-sun,13,35,10
+brazil-amazon-manaus,brazil,Amazon (Manaus),5,Day 6,20.8,14.2,Sunny,sun,56,35,2
+brazil-amazon-manaus,brazil,Amazon (Manaus),6,Day 7,30.1,19.2,Sunny,sun,78,26,5
+brazil-florianopolis,brazil,Florianópolis,0,Today,24.0,16.6,Partly cloudy,cloud-sun,87,25,6
+brazil-florianopolis,brazil,Florianópolis,1,Tomorrow,23.3,14.5,Heavy rain,cloud-lightning,47,37,3
+brazil-florianopolis,brazil,Florianópolis,2,Day 3,25.8,18.6,Sunny,sun,43,5,9
+brazil-florianopolis,brazil,Florianópolis,3,Day 4,32.9,25.8,Showers,cloud-rain,53,16,3
+brazil-florianopolis,brazil,Florianópolis,4,Day 5,29.3,21.6,Showers,cloud-rain,97,24,10
+brazil-florianopolis,brazil,Florianópolis,5,Day 6,15.4,5.1,Partly cloudy,cloud-sun,59,29,3
+brazil-florianopolis,brazil,Florianópolis,6,Day 7,30.1,21.0,Partly cloudy,cloud-sun,63,7,7
+argentina-buenos-aires,argentina,Buenos Aires,0,Today,28.7,20.8,Partly cloudy,cloud-sun,91,36,5
+argentina-buenos-aires,argentina,Buenos Aires,1,Tomorrow,30.1,23.5,Partly cloudy,cloud-sun,47,36,6
+argentina-buenos-aires,argentina,Buenos Aires,2,Day 3,21.3,14.9,Partly cloudy,cloud-sun,7,9,10
+argentina-buenos-aires,argentina,Buenos Aires,3,Day 4,17.8,10.9,Partly cloudy,cloud-sun,23,13,7
+argentina-buenos-aires,argentina,Buenos Aires,4,Day 5,20.6,13.5,Sunny,sun,95,9,2
+argentina-buenos-aires,argentina,Buenos Aires,5,Day 6,14.8,5.7,Sunny,sun,45,36,5
+argentina-buenos-aires,argentina,Buenos Aires,6,Day 7,14.6,7.1,Sunny,sun,59,27,6
+argentina-el-calafate,argentina,El Calafate,0,Today,29.3,19.0,Heavy rain,cloud-lightning,2,22,1
+argentina-el-calafate,argentina,El Calafate,1,Tomorrow,27.1,16.4,Heavy rain,cloud-lightning,62,28,7
+argentina-el-calafate,argentina,El Calafate,2,Day 3,13.6,5.1,Sunny,sun,36,7,6
+argentina-el-calafate,argentina,El Calafate,3,Day 4,23.4,17.3,Sunny,sun,85,31,5
+argentina-el-calafate,argentina,El Calafate,4,Day 5,21.7,13.6,Sunny,sun,30,9,9
+argentina-el-calafate,argentina,El Calafate,5,Day 6,16.1,8.9,Sunny,sun,39,32,4
+argentina-el-calafate,argentina,El Calafate,6,Day 7,21.3,11.3,Sunny,sun,83,14,7
+argentina-el-chalten,argentina,El Chaltén,0,Today,30.4,21.3,Heavy rain,cloud-lightning,93,17,5
+argentina-el-chalten,argentina,El Chaltén,1,Tomorrow,15.2,6.7,Showers,cloud-rain,3,23,5
+argentina-el-chalten,argentina,El Chaltén,2,Day 3,16.4,9.8,Showers,cloud-rain,77,21,3
+argentina-el-chalten,argentina,El Chaltén,3,Day 4,27.0,16.8,Sunny,sun,23,18,9
+argentina-el-chalten,argentina,El Chaltén,4,Day 5,14.9,6.3,Sunny,sun,59,5,6
+argentina-el-chalten,argentina,El Chaltén,5,Day 6,25.4,16.1,Showers,cloud-rain,25,8,3
+argentina-el-chalten,argentina,El Chaltén,6,Day 7,24.6,18.1,Showers,cloud-rain,92,8,1
+argentina-mendoza,argentina,Mendoza,0,Today,29.0,18.8,Sunny,sun,7,31,8
+argentina-mendoza,argentina,Mendoza,1,Tomorrow,16.0,9.5,Partly cloudy,cloud-sun,27,24,1
+argentina-mendoza,argentina,Mendoza,2,Day 3,29.5,21.3,Sunny,sun,51,20,1
+argentina-mendoza,argentina,Mendoza,3,Day 4,23.0,16.1,Heavy rain,cloud-lightning,40,9,2
+argentina-mendoza,argentina,Mendoza,4,Day 5,28.6,21.0,Sunny,sun,18,16,8
+argentina-mendoza,argentina,Mendoza,5,Day 6,18.7,9.6,Sunny,sun,70,26,7
+argentina-mendoza,argentina,Mendoza,6,Day 7,28.4,20.3,Sunny,sun,72,28,9
+argentina-bariloche,argentina,Bariloche,0,Today,24.4,16.1,Sunny,sun,58,29,4
+argentina-bariloche,argentina,Bariloche,1,Tomorrow,14.5,5.0,Showers,cloud-rain,77,35,9
+argentina-bariloche,argentina,Bariloche,2,Day 3,20.1,12.1,Sunny,sun,60,11,1
+argentina-bariloche,argentina,Bariloche,3,Day 4,31.7,24.7,Sunny,sun,98,34,9
+argentina-bariloche,argentina,Bariloche,4,Day 5,14.1,6.9,Sunny,sun,58,19,1
+argentina-bariloche,argentina,Bariloche,5,Day 6,24.1,17.4,Partly cloudy,cloud-sun,93,34,10
+argentina-bariloche,argentina,Bariloche,6,Day 7,22.7,13.4,Sunny,sun,6,22,6
+peru-cusco,peru,Cusco,0,Today,26.2,17.3,Heavy rain,cloud-lightning,30,9,6
+peru-cusco,peru,Cusco,1,Tomorrow,25.7,18.2,Sunny,sun,37,13,7
+peru-cusco,peru,Cusco,2,Day 3,29.5,19.1,Partly cloudy,cloud-sun,39,9,1
+peru-cusco,peru,Cusco,3,Day 4,28.1,21.0,Sunny,sun,57,13,8
+peru-cusco,peru,Cusco,4,Day 5,27.6,18.2,Sunny,sun,64,34,4
+peru-cusco,peru,Cusco,5,Day 6,24.9,15.5,Sunny,sun,52,16,10
+peru-cusco,peru,Cusco,6,Day 7,31.4,24.2,Showers,cloud-rain,8,16,6
+peru-machu-picchu,peru,Machu Picchu,0,Today,34.7,25.8,Partly cloudy,cloud-sun,67,19,7
+peru-machu-picchu,peru,Machu Picchu,1,Tomorrow,31.9,25.0,Partly cloudy,cloud-sun,57,29,10
+peru-machu-picchu,peru,Machu Picchu,2,Day 3,20.4,11.3,Partly cloudy,cloud-sun,57,16,5
+peru-machu-picchu,peru,Machu Picchu,3,Day 4,18.9,11.9,Sunny,sun,17,31,1
+peru-machu-picchu,peru,Machu Picchu,4,Day 5,19.8,12.2,Sunny,sun,90,13,8
+peru-machu-picchu,peru,Machu Picchu,5,Day 6,31.5,20.8,Partly cloudy,cloud-sun,92,11,5
+peru-machu-picchu,peru,Machu Picchu,6,Day 7,21.0,11.7,Showers,cloud-rain,80,21,7
+peru-lima,peru,Lima,0,Today,24.9,17.1,Partly cloudy,cloud-sun,87,36,5
+peru-lima,peru,Lima,1,Tomorrow,32.0,24.6,Partly cloudy,cloud-sun,81,26,5
+peru-lima,peru,Lima,2,Day 3,17.8,9.0,Showers,cloud-rain,51,4,6
+peru-lima,peru,Lima,3,Day 4,33.0,25.9,Sunny,sun,83,6,8
+peru-lima,peru,Lima,4,Day 5,30.8,19.8,Sunny,sun,58,27,10
+peru-lima,peru,Lima,5,Day 6,18.7,10.0,Sunny,sun,94,29,8
+peru-lima,peru,Lima,6,Day 7,17.6,7.5,Partly cloudy,cloud-sun,60,15,3
+peru-sacred-valley,peru,Sacred Valley,0,Today,22.1,14.0,Sunny,sun,44,18,5
+peru-sacred-valley,peru,Sacred Valley,1,Tomorrow,22.7,15.4,Showers,cloud-rain,17,35,8
+peru-sacred-valley,peru,Sacred Valley,2,Day 3,22.8,15.8,Sunny,sun,44,21,9
+peru-sacred-valley,peru,Sacred Valley,3,Day 4,17.0,8.9,Showers,cloud-rain,49,30,7
+peru-sacred-valley,peru,Sacred Valley,4,Day 5,18.3,11.4,Sunny,sun,17,37,3
+peru-sacred-valley,peru,Sacred Valley,5,Day 6,19.5,12.8,Sunny,sun,88,22,9
+peru-sacred-valley,peru,Sacred Valley,6,Day 7,30.8,20.3,Sunny,sun,83,10,2
+peru-arequipa,peru,Arequipa,0,Today,24.6,18.3,Sunny,sun,41,19,3
+peru-arequipa,peru,Arequipa,1,Tomorrow,25.7,16.5,Sunny,sun,60,8,5
+peru-arequipa,peru,Arequipa,2,Day 3,26.9,18.7,Sunny,sun,7,10,4
+peru-arequipa,peru,Arequipa,3,Day 4,28.7,19.3,Sunny,sun,86,24,10
+peru-arequipa,peru,Arequipa,4,Day 5,30.1,23.1,Sunny,sun,81,31,4
+peru-arequipa,peru,Arequipa,5,Day 6,31.9,25.1,Showers,cloud-rain,1,31,2
+peru-arequipa,peru,Arequipa,6,Day 7,29.2,18.5,Showers,cloud-rain,29,37,10
+australia-sydney,australia,Sydney,0,Today,31.2,24.8,Sunny,sun,40,27,8
+australia-sydney,australia,Sydney,1,Tomorrow,22.0,14.6,Partly cloudy,cloud-sun,32,5,5
+australia-sydney,australia,Sydney,2,Day 3,14.6,6.7,Partly cloudy,cloud-sun,12,35,10
+australia-sydney,australia,Sydney,3,Day 4,20.0,10.9,Partly cloudy,cloud-sun,28,6,3
+australia-sydney,australia,Sydney,4,Day 5,32.3,24.5,Sunny,sun,68,8,5
+australia-sydney,australia,Sydney,5,Day 6,19.0,8.8,Sunny,sun,27,18,6
+australia-sydney,australia,Sydney,6,Day 7,16.4,9.2,Sunny,sun,90,11,1
+australia-great-barrier-reef-cairns,australia,Great Barrier Reef (Cairns),0,Today,20.7,13.8,Sunny,sun,62,23,3
+australia-great-barrier-reef-cairns,australia,Great Barrier Reef (Cairns),1,Tomorrow,19.5,12.4,Sunny,sun,57,34,8
+australia-great-barrier-reef-cairns,australia,Great Barrier Reef (Cairns),2,Day 3,20.0,13.1,Partly cloudy,cloud-sun,5,23,2
+australia-great-barrier-reef-cairns,australia,Great Barrier Reef (Cairns),3,Day 4,34.2,26.0,Partly cloudy,cloud-sun,1,6,4
+australia-great-barrier-reef-cairns,australia,Great Barrier Reef (Cairns),4,Day 5,29.8,22.7,Showers,cloud-rain,10,16,8
+australia-great-barrier-reef-cairns,australia,Great Barrier Reef (Cairns),5,Day 6,27.0,17.5,Partly cloudy,cloud-sun,31,27,7
+australia-great-barrier-reef-cairns,australia,Great Barrier Reef (Cairns),6,Day 7,19.4,10.8,Partly cloudy,cloud-sun,7,34,1
+australia-melbourne,australia,Melbourne,0,Today,26.8,18.3,Sunny,sun,57,21,8
+australia-melbourne,australia,Melbourne,1,Tomorrow,19.3,11.4,Sunny,sun,90,17,6
+australia-melbourne,australia,Melbourne,2,Day 3,17.9,11.8,Partly cloudy,cloud-sun,13,19,5
+australia-melbourne,australia,Melbourne,3,Day 4,32.0,21.5,Partly cloudy,cloud-sun,37,30,1
+australia-melbourne,australia,Melbourne,4,Day 5,16.1,7.5,Partly cloudy,cloud-sun,58,15,10
+australia-melbourne,australia,Melbourne,5,Day 6,17.2,6.9,Partly cloudy,cloud-sun,41,25,5
+australia-melbourne,australia,Melbourne,6,Day 7,20.6,14.2,Partly cloudy,cloud-sun,67,28,3
+australia-uluru,australia,Uluru,0,Today,20.6,13.2,Sunny,sun,25,24,10
+australia-uluru,australia,Uluru,1,Tomorrow,25.5,19.3,Sunny,sun,18,4,9
+australia-uluru,australia,Uluru,2,Day 3,16.9,8.9,Showers,cloud-rain,81,18,10
+australia-uluru,australia,Uluru,3,Day 4,18.0,7.5,Partly cloudy,cloud-sun,90,21,10
+australia-uluru,australia,Uluru,4,Day 5,23.5,15.2,Showers,cloud-rain,92,10,3
+australia-uluru,australia,Uluru,5,Day 6,26.9,17.8,Heavy rain,cloud-lightning,8,14,9
+australia-uluru,australia,Uluru,6,Day 7,27.2,19.9,Partly cloudy,cloud-sun,82,21,4
+australia-gold-coast,australia,Gold Coast,0,Today,25.1,16.8,Sunny,sun,10,19,10
+australia-gold-coast,australia,Gold Coast,1,Tomorrow,19.8,12.7,Sunny,sun,58,26,6
+australia-gold-coast,australia,Gold Coast,2,Day 3,20.8,10.0,Showers,cloud-rain,25,20,9
+australia-gold-coast,australia,Gold Coast,3,Day 4,25.0,17.8,Sunny,sun,68,25,5
+australia-gold-coast,australia,Gold Coast,4,Day 5,32.1,21.3,Partly cloudy,cloud-sun,70,31,10
+australia-gold-coast,australia,Gold Coast,5,Day 6,33.1,23.1,Partly cloudy,cloud-sun,80,30,6
+australia-gold-coast,australia,Gold Coast,6,Day 7,20.9,13.4,Sunny,sun,32,22,10
+newzealand-queenstown,newzealand,Queenstown,0,Today,21.5,14.9,Partly cloudy,cloud-sun,44,7,3
+newzealand-queenstown,newzealand,Queenstown,1,Tomorrow,22.7,15.9,Sunny,sun,88,31,6
+newzealand-queenstown,newzealand,Queenstown,2,Day 3,28.1,19.4,Showers,cloud-rain,0,32,7
+newzealand-queenstown,newzealand,Queenstown,3,Day 4,25.9,15.6,Sunny,sun,74,29,10
+newzealand-queenstown,newzealand,Queenstown,4,Day 5,29.5,22.9,Sunny,sun,91,13,9
+newzealand-queenstown,newzealand,Queenstown,5,Day 6,25.2,16.0,Heavy rain,cloud-lightning,74,10,4
+newzealand-queenstown,newzealand,Queenstown,6,Day 7,25.3,16.6,Showers,cloud-rain,55,7,5
+newzealand-milford-sound,newzealand,Milford Sound,0,Today,15.7,7.6,Sunny,sun,40,32,5
+newzealand-milford-sound,newzealand,Milford Sound,1,Tomorrow,15.1,6.8,Sunny,sun,50,5,4
+newzealand-milford-sound,newzealand,Milford Sound,2,Day 3,18.2,9.1,Partly cloudy,cloud-sun,96,16,10
+newzealand-milford-sound,newzealand,Milford Sound,3,Day 4,24.3,14.1,Sunny,sun,83,18,9
+newzealand-milford-sound,newzealand,Milford Sound,4,Day 5,24.3,14.9,Partly cloudy,cloud-sun,26,9,1
+newzealand-milford-sound,newzealand,Milford Sound,5,Day 6,20.0,13.8,Heavy rain,cloud-lightning,78,21,8
+newzealand-milford-sound,newzealand,Milford Sound,6,Day 7,18.0,9.1,Partly cloudy,cloud-sun,76,31,7
+newzealand-rotorua,newzealand,Rotorua,0,Today,15.4,7.1,Sunny,sun,51,22,2
+newzealand-rotorua,newzealand,Rotorua,1,Tomorrow,17.2,9.9,Sunny,sun,36,20,5
+newzealand-rotorua,newzealand,Rotorua,2,Day 3,17.2,11.2,Showers,cloud-rain,76,36,8
+newzealand-rotorua,newzealand,Rotorua,3,Day 4,30.9,20.3,Partly cloudy,cloud-sun,97,22,2
+newzealand-rotorua,newzealand,Rotorua,4,Day 5,30.5,21.9,Heavy rain,cloud-lightning,99,37,7
+newzealand-rotorua,newzealand,Rotorua,5,Day 6,23.4,17.2,Sunny,sun,52,28,10
+newzealand-rotorua,newzealand,Rotorua,6,Day 7,30.0,19.9,Partly cloudy,cloud-sun,65,9,10
+newzealand-auckland,newzealand,Auckland,0,Today,28.0,21.8,Showers,cloud-rain,92,19,7
+newzealand-auckland,newzealand,Auckland,1,Tomorrow,18.7,8.2,Heavy rain,cloud-lightning,55,22,7
+newzealand-auckland,newzealand,Auckland,2,Day 3,15.0,7.0,Heavy rain,cloud-lightning,59,9,1
+newzealand-auckland,newzealand,Auckland,3,Day 4,31.5,23.1,Heavy rain,cloud-lightning,33,14,9
+newzealand-auckland,newzealand,Auckland,4,Day 5,14.9,4.2,Partly cloudy,cloud-sun,27,5,6
+newzealand-auckland,newzealand,Auckland,5,Day 6,15.6,5.7,Sunny,sun,61,5,4
+newzealand-auckland,newzealand,Auckland,6,Day 7,31.0,21.3,Partly cloudy,cloud-sun,46,11,1
+newzealand-wanaka,newzealand,Wanaka,0,Today,17.6,8.2,Showers,cloud-rain,47,28,3
+newzealand-wanaka,newzealand,Wanaka,1,Tomorrow,18.9,8.3,Showers,cloud-rain,39,15,1
+newzealand-wanaka,newzealand,Wanaka,2,Day 3,25.0,17.7,Heavy rain,cloud-lightning,48,9,5
+newzealand-wanaka,newzealand,Wanaka,3,Day 4,19.6,9.9,Partly cloudy,cloud-sun,17,26,1
+newzealand-wanaka,newzealand,Wanaka,4,Day 5,17.4,6.5,Sunny,sun,58,16,5
+newzealand-wanaka,newzealand,Wanaka,5,Day 6,21.2,13.0,Sunny,sun,89,35,8
+newzealand-wanaka,newzealand,Wanaka,6,Day 7,22.7,11.9,Sunny,sun,39,15,5
+southafrica-cape-town,southafrica,Cape Town,0,Today,28.8,22.1,Sunny,sun,46,26,4
+southafrica-cape-town,southafrica,Cape Town,1,Tomorrow,20.3,12.2,Heavy rain,cloud-lightning,61,11,9
+southafrica-cape-town,southafrica,Cape Town,2,Day 3,27.5,16.9,Sunny,sun,45,28,8
+southafrica-cape-town,southafrica,Cape Town,3,Day 4,30.6,23.0,Sunny,sun,31,28,2
+southafrica-cape-town,southafrica,Cape Town,4,Day 5,29.6,22.6,Sunny,sun,13,35,6
+southafrica-cape-town,southafrica,Cape Town,5,Day 6,18.9,11.0,Sunny,sun,45,12,5
+southafrica-cape-town,southafrica,Cape Town,6,Day 7,18.8,10.7,Showers,cloud-rain,6,31,2
+southafrica-kruger-national-park,southafrica,Kruger National Park,0,Today,19.3,11.5,Sunny,sun,45,16,6
+southafrica-kruger-national-park,southafrica,Kruger National Park,1,Tomorrow,25.5,19.3,Showers,cloud-rain,7,31,1
+southafrica-kruger-national-park,southafrica,Kruger National Park,2,Day 3,24.3,17.1,Showers,cloud-rain,29,4,4
+southafrica-kruger-national-park,southafrica,Kruger National Park,3,Day 4,16.5,6.2,Heavy rain,cloud-lightning,60,10,10
+southafrica-kruger-national-park,southafrica,Kruger National Park,4,Day 5,18.1,7.6,Sunny,sun,95,15,9
+southafrica-kruger-national-park,southafrica,Kruger National Park,5,Day 6,29.3,20.7,Sunny,sun,20,5,2
+southafrica-kruger-national-park,southafrica,Kruger National Park,6,Day 7,30.3,20.8,Partly cloudy,cloud-sun,3,16,8
+southafrica-stellenbosch,southafrica,Stellenbosch,0,Today,23.0,14.1,Partly cloudy,cloud-sun,43,30,4
+southafrica-stellenbosch,southafrica,Stellenbosch,1,Tomorrow,18.1,10.1,Sunny,sun,68,37,2
+southafrica-stellenbosch,southafrica,Stellenbosch,2,Day 3,24.3,17.9,Heavy rain,cloud-lightning,12,11,4
+southafrica-stellenbosch,southafrica,Stellenbosch,3,Day 4,27.4,17.1,Heavy rain,cloud-lightning,69,22,1
+southafrica-stellenbosch,southafrica,Stellenbosch,4,Day 5,21.7,11.8,Partly cloudy,cloud-sun,55,21,1
+southafrica-stellenbosch,southafrica,Stellenbosch,5,Day 6,25.7,16.5,Partly cloudy,cloud-sun,5,32,7
+southafrica-stellenbosch,southafrica,Stellenbosch,6,Day 7,21.6,11.9,Heavy rain,cloud-lightning,49,23,1
+southafrica-garden-route-knysna,southafrica,Garden Route (Knysna),0,Today,26.7,20.4,Showers,cloud-rain,19,36,1
+southafrica-garden-route-knysna,southafrica,Garden Route (Knysna),1,Tomorrow,14.9,6.2,Heavy rain,cloud-lightning,99,18,7
+southafrica-garden-route-knysna,southafrica,Garden Route (Knysna),2,Day 3,17.2,9.7,Partly cloudy,cloud-sun,43,29,7
+southafrica-garden-route-knysna,southafrica,Garden Route (Knysna),3,Day 4,21.9,15.8,Partly cloudy,cloud-sun,77,7,8
+southafrica-garden-route-knysna,southafrica,Garden Route (Knysna),4,Day 5,30.9,20.9,Showers,cloud-rain,18,37,10
+southafrica-garden-route-knysna,southafrica,Garden Route (Knysna),5,Day 6,28.5,17.7,Sunny,sun,86,19,4
+southafrica-garden-route-knysna,southafrica,Garden Route (Knysna),6,Day 7,19.3,12.2,Heavy rain,cloud-lightning,20,21,9
+southafrica-johannesburg,southafrica,Johannesburg,0,Today,19.8,10.7,Heavy rain,cloud-lightning,74,5,3
+southafrica-johannesburg,southafrica,Johannesburg,1,Tomorrow,24.5,16.7,Showers,cloud-rain,59,29,7
+southafrica-johannesburg,southafrica,Johannesburg,2,Day 3,17.4,8.4,Heavy rain,cloud-lightning,16,35,6
+southafrica-johannesburg,southafrica,Johannesburg,3,Day 4,28.7,21.0,Sunny,sun,28,30,10
+southafrica-johannesburg,southafrica,Johannesburg,4,Day 5,20.2,12.1,Showers,cloud-rain,71,32,3
+southafrica-johannesburg,southafrica,Johannesburg,5,Day 6,31.6,22.7,Sunny,sun,90,36,9
+southafrica-johannesburg,southafrica,Johannesburg,6,Day 7,23.2,15.9,Partly cloudy,cloud-sun,32,19,7
+egypt-cairo,egypt,Cairo,0,Today,22.5,16.5,Sunny,sun,66,4,4
+egypt-cairo,egypt,Cairo,1,Tomorrow,15.5,7.1,Partly cloudy,cloud-sun,95,4,3
+egypt-cairo,egypt,Cairo,2,Day 3,24.0,16.9,Sunny,sun,54,11,10
+egypt-cairo,egypt,Cairo,3,Day 4,30.9,21.9,Partly cloudy,cloud-sun,93,12,5
+egypt-cairo,egypt,Cairo,4,Day 5,18.7,12.0,Partly cloudy,cloud-sun,50,31,3
+egypt-cairo,egypt,Cairo,5,Day 6,29.1,20.9,Heavy rain,cloud-lightning,46,13,10
+egypt-cairo,egypt,Cairo,6,Day 7,21.5,13.1,Sunny,sun,51,31,4
+egypt-luxor,egypt,Luxor,0,Today,21.9,15.6,Sunny,sun,35,34,4
+egypt-luxor,egypt,Luxor,1,Tomorrow,29.6,19.8,Heavy rain,cloud-lightning,77,10,2
+egypt-luxor,egypt,Luxor,2,Day 3,15.8,7.6,Partly cloudy,cloud-sun,81,18,2
+egypt-luxor,egypt,Luxor,3,Day 4,22.9,12.7,Sunny,sun,17,37,3
+egypt-luxor,egypt,Luxor,4,Day 5,24.2,16.9,Sunny,sun,64,13,4
+egypt-luxor,egypt,Luxor,5,Day 6,25.2,15.3,Sunny,sun,82,22,2
+egypt-luxor,egypt,Luxor,6,Day 7,32.2,25.3,Partly cloudy,cloud-sun,91,37,6
+egypt-aswan,egypt,Aswan,0,Today,17.9,7.3,Sunny,sun,89,29,4
+egypt-aswan,egypt,Aswan,1,Tomorrow,22.7,14.8,Partly cloudy,cloud-sun,76,32,3
+egypt-aswan,egypt,Aswan,2,Day 3,24.3,16.4,Partly cloudy,cloud-sun,30,6,3
+egypt-aswan,egypt,Aswan,3,Day 4,19.8,10.2,Sunny,sun,65,25,7
+egypt-aswan,egypt,Aswan,4,Day 5,25.1,14.7,Partly cloudy,cloud-sun,9,36,6
+egypt-aswan,egypt,Aswan,5,Day 6,26.9,16.1,Sunny,sun,47,21,4
+egypt-aswan,egypt,Aswan,6,Day 7,22.7,13.3,Heavy rain,cloud-lightning,9,7,1
+egypt-sharm-el-sheikh,egypt,Sharm El Sheikh,0,Today,31.7,23.1,Partly cloudy,cloud-sun,72,29,10
+egypt-sharm-el-sheikh,egypt,Sharm El Sheikh,1,Tomorrow,23.1,12.1,Sunny,sun,66,16,8
+egypt-sharm-el-sheikh,egypt,Sharm El Sheikh,2,Day 3,28.1,20.5,Sunny,sun,0,14,9
+egypt-sharm-el-sheikh,egypt,Sharm El Sheikh,3,Day 4,16.8,9.2,Partly cloudy,cloud-sun,72,32,7
+egypt-sharm-el-sheikh,egypt,Sharm El Sheikh,4,Day 5,27.1,16.2,Showers,cloud-rain,11,7,3
+egypt-sharm-el-sheikh,egypt,Sharm El Sheikh,5,Day 6,16.6,7.5,Partly cloudy,cloud-sun,16,13,8
+egypt-sharm-el-sheikh,egypt,Sharm El Sheikh,6,Day 7,23.8,16.9,Partly cloudy,cloud-sun,59,5,10
+egypt-hurghada,egypt,Hurghada,0,Today,28.1,20.5,Heavy rain,cloud-lightning,93,18,4
+egypt-hurghada,egypt,Hurghada,1,Tomorrow,17.1,6.3,Sunny,sun,58,34,6
+egypt-hurghada,egypt,Hurghada,2,Day 3,20.4,11.1,Partly cloudy,cloud-sun,23,31,6
+egypt-hurghada,egypt,Hurghada,3,Day 4,24.9,17.2,Heavy rain,cloud-lightning,13,33,6
+egypt-hurghada,egypt,Hurghada,4,Day 5,19.3,12.3,Sunny,sun,17,37,10
+egypt-hurghada,egypt,Hurghada,5,Day 6,22.8,15.1,Sunny,sun,46,8,8
+egypt-hurghada,egypt,Hurghada,6,Day 7,25.9,19.1,Partly cloudy,cloud-sun,28,29,10
+morocco-marrakech,morocco,Marrakech,0,Today,16.8,9.5,Heavy rain,cloud-lightning,69,35,6
+morocco-marrakech,morocco,Marrakech,1,Tomorrow,17.9,11.7,Sunny,sun,22,31,4
+morocco-marrakech,morocco,Marrakech,2,Day 3,29.9,20.5,Partly cloudy,cloud-sun,44,10,8
+morocco-marrakech,morocco,Marrakech,3,Day 4,25.1,15.8,Sunny,sun,3,21,2
+morocco-marrakech,morocco,Marrakech,4,Day 5,30.0,19.2,Partly cloudy,cloud-sun,16,23,5
+morocco-marrakech,morocco,Marrakech,5,Day 6,22.6,14.1,Sunny,sun,98,27,10
+morocco-marrakech,morocco,Marrakech,6,Day 7,29.9,20.6,Sunny,sun,8,20,7
+morocco-merzouga-sahara,morocco,Merzouga (Sahara),0,Today,19.3,12.3,Sunny,sun,86,14,9
+morocco-merzouga-sahara,morocco,Merzouga (Sahara),1,Tomorrow,27.4,17.4,Sunny,sun,17,29,8
+morocco-merzouga-sahara,morocco,Merzouga (Sahara),2,Day 3,23.5,13.8,Partly cloudy,cloud-sun,64,16,7
+morocco-merzouga-sahara,morocco,Merzouga (Sahara),3,Day 4,18.2,11.3,Partly cloudy,cloud-sun,31,4,8
+morocco-merzouga-sahara,morocco,Merzouga (Sahara),4,Day 5,31.8,21.4,Sunny,sun,37,22,1
+morocco-merzouga-sahara,morocco,Merzouga (Sahara),5,Day 6,14.9,7.3,Showers,cloud-rain,67,18,4
+morocco-merzouga-sahara,morocco,Merzouga (Sahara),6,Day 7,18.3,10.8,Sunny,sun,38,11,6
+morocco-chefchaouen,morocco,Chefchaouen,0,Today,22.9,13.0,Sunny,sun,91,32,3
+morocco-chefchaouen,morocco,Chefchaouen,1,Tomorrow,16.5,7.6,Showers,cloud-rain,12,31,4
+morocco-chefchaouen,morocco,Chefchaouen,2,Day 3,24.6,14.0,Sunny,sun,63,31,2
+morocco-chefchaouen,morocco,Chefchaouen,3,Day 4,28.5,19.3,Heavy rain,cloud-lightning,81,24,5
+morocco-chefchaouen,morocco,Chefchaouen,4,Day 5,19.4,11.3,Showers,cloud-rain,76,29,9
+morocco-chefchaouen,morocco,Chefchaouen,5,Day 6,14.8,5.6,Showers,cloud-rain,65,36,6
+morocco-chefchaouen,morocco,Chefchaouen,6,Day 7,24.5,17.3,Sunny,sun,54,15,3
+morocco-fes,morocco,Fes,0,Today,30.7,23.9,Sunny,sun,52,11,5
+morocco-fes,morocco,Fes,1,Tomorrow,19.0,11.3,Showers,cloud-rain,7,25,4
+morocco-fes,morocco,Fes,2,Day 3,24.4,14.5,Sunny,sun,18,10,9
+morocco-fes,morocco,Fes,3,Day 4,19.1,9.5,Sunny,sun,69,11,2
+morocco-fes,morocco,Fes,4,Day 5,26.6,20.3,Sunny,sun,52,25,1
+morocco-fes,morocco,Fes,5,Day 6,18.6,7.7,Showers,cloud-rain,23,32,7
+morocco-fes,morocco,Fes,6,Day 7,29.5,19.6,Partly cloudy,cloud-sun,51,20,10
+morocco-essaouira,morocco,Essaouira,0,Today,29.9,19.6,Showers,cloud-rain,98,18,9
+morocco-essaouira,morocco,Essaouira,1,Tomorrow,26.3,19.6,Sunny,sun,99,22,4
+morocco-essaouira,morocco,Essaouira,2,Day 3,26.8,17.7,Partly cloudy,cloud-sun,51,17,9
+morocco-essaouira,morocco,Essaouira,3,Day 4,15.5,8.8,Partly cloudy,cloud-sun,48,19,2
+morocco-essaouira,morocco,Essaouira,4,Day 5,22.1,15.5,Partly cloudy,cloud-sun,85,5,3
+morocco-essaouira,morocco,Essaouira,5,Day 6,23.4,13.8,Sunny,sun,29,29,4
+morocco-essaouira,morocco,Essaouira,6,Day 7,16.2,9.0,Partly cloudy,cloud-sun,2,7,8
+kenya-masai-mara,kenya,Masai Mara,0,Today,18.8,9.0,Showers,cloud-rain,2,31,2
+kenya-masai-mara,kenya,Masai Mara,1,Tomorrow,18.1,8.1,Heavy rain,cloud-lightning,47,5,3
+kenya-masai-mara,kenya,Masai Mara,2,Day 3,17.9,8.2,Sunny,sun,19,8,7
+kenya-masai-mara,kenya,Masai Mara,3,Day 4,18.3,10.9,Sunny,sun,62,24,7
+kenya-masai-mara,kenya,Masai Mara,4,Day 5,18.2,7.6,Sunny,sun,53,30,6
+kenya-masai-mara,kenya,Masai Mara,5,Day 6,24.4,14.4,Partly cloudy,cloud-sun,65,19,9
+kenya-masai-mara,kenya,Masai Mara,6,Day 7,32.6,24.6,Heavy rain,cloud-lightning,34,13,8
+kenya-amboseli,kenya,Amboseli,0,Today,33.4,25.1,Sunny,sun,6,28,4
+kenya-amboseli,kenya,Amboseli,1,Tomorrow,35.7,28.8,Showers,cloud-rain,35,9,3
+kenya-amboseli,kenya,Amboseli,2,Day 3,35.7,25.5,Showers,cloud-rain,55,17,9
+kenya-amboseli,kenya,Amboseli,3,Day 4,25.7,17.0,Partly cloudy,cloud-sun,13,11,5
+kenya-amboseli,kenya,Amboseli,4,Day 5,25.3,19.0,Sunny,sun,26,21,3
+kenya-amboseli,kenya,Amboseli,5,Day 6,19.2,10.0,Partly cloudy,cloud-sun,93,21,6
+kenya-amboseli,kenya,Amboseli,6,Day 7,33.5,26.3,Sunny,sun,18,7,5
+kenya-nairobi,kenya,Nairobi,0,Today,25.1,19.1,Sunny,sun,35,34,7
+kenya-nairobi,kenya,Nairobi,1,Tomorrow,24.9,15.3,Sunny,sun,83,32,2
+kenya-nairobi,kenya,Nairobi,2,Day 3,28.0,19.6,Partly cloudy,cloud-sun,8,26,7
+kenya-nairobi,kenya,Nairobi,3,Day 4,25.0,17.1,Sunny,sun,18,16,10
+kenya-nairobi,kenya,Nairobi,4,Day 5,35.6,25.0,Showers,cloud-rain,12,11,8
+kenya-nairobi,kenya,Nairobi,5,Day 6,25.3,16.9,Sunny,sun,55,17,4
+kenya-nairobi,kenya,Nairobi,6,Day 7,32.2,22.1,Heavy rain,cloud-lightning,14,16,9
+kenya-diani-beach,kenya,Diani Beach,0,Today,24.0,13.2,Sunny,sun,94,24,2
+kenya-diani-beach,kenya,Diani Beach,1,Tomorrow,21.0,10.5,Showers,cloud-rain,45,35,10
+kenya-diani-beach,kenya,Diani Beach,2,Day 3,30.0,19.2,Showers,cloud-rain,28,8,7
+kenya-diani-beach,kenya,Diani Beach,3,Day 4,21.9,11.8,Partly cloudy,cloud-sun,88,27,7
+kenya-diani-beach,kenya,Diani Beach,4,Day 5,25.3,18.5,Sunny,sun,79,18,7
+kenya-diani-beach,kenya,Diani Beach,5,Day 6,20.7,14.6,Heavy rain,cloud-lightning,1,24,5
+kenya-diani-beach,kenya,Diani Beach,6,Day 7,32.8,23.5,Showers,cloud-rain,61,24,5
+kenya-lake-nakuru,kenya,Lake Nakuru,0,Today,34.3,24.1,Partly cloudy,cloud-sun,74,19,4
+kenya-lake-nakuru,kenya,Lake Nakuru,1,Tomorrow,29.4,20.8,Partly cloudy,cloud-sun,81,9,5
+kenya-lake-nakuru,kenya,Lake Nakuru,2,Day 3,30.0,23.8,Showers,cloud-rain,36,35,3
+kenya-lake-nakuru,kenya,Lake Nakuru,3,Day 4,26.8,17.4,Partly cloudy,cloud-sun,20,34,5
+kenya-lake-nakuru,kenya,Lake Nakuru,4,Day 5,32.7,25.6,Showers,cloud-rain,70,7,10
+kenya-lake-nakuru,kenya,Lake Nakuru,5,Day 6,33.8,22.9,Partly cloudy,cloud-sun,94,21,4
+kenya-lake-nakuru,kenya,Lake Nakuru,6,Day 7,29.0,21.5,Partly cloudy,cloud-sun,69,27,7
+tanzania-serengeti,tanzania,Serengeti,0,Today,34.1,23.9,Partly cloudy,cloud-sun,12,22,2
+tanzania-serengeti,tanzania,Serengeti,1,Tomorrow,22.3,13.0,Showers,cloud-rain,62,9,9
+tanzania-serengeti,tanzania,Serengeti,2,Day 3,25.2,18.3,Heavy rain,cloud-lightning,68,36,9
+tanzania-serengeti,tanzania,Serengeti,3,Day 4,29.3,21.8,Showers,cloud-rain,28,35,10
+tanzania-serengeti,tanzania,Serengeti,4,Day 5,29.5,23.3,Sunny,sun,53,37,1
+tanzania-serengeti,tanzania,Serengeti,5,Day 6,25.8,15.1,Sunny,sun,0,27,5
+tanzania-serengeti,tanzania,Serengeti,6,Day 7,32.9,24.2,Heavy rain,cloud-lightning,11,9,10
+tanzania-ngorongoro-crater,tanzania,Ngorongoro Crater,0,Today,34.7,27.3,Heavy rain,cloud-lightning,99,37,4
+tanzania-ngorongoro-crater,tanzania,Ngorongoro Crater,1,Tomorrow,20.8,14.6,Sunny,sun,16,8,10
+tanzania-ngorongoro-crater,tanzania,Ngorongoro Crater,2,Day 3,19.5,12.3,Sunny,sun,94,12,9
+tanzania-ngorongoro-crater,tanzania,Ngorongoro Crater,3,Day 4,28.7,20.0,Sunny,sun,76,9,5
+tanzania-ngorongoro-crater,tanzania,Ngorongoro Crater,4,Day 5,27.3,16.9,Partly cloudy,cloud-sun,19,29,9
+tanzania-ngorongoro-crater,tanzania,Ngorongoro Crater,5,Day 6,27.6,21.2,Partly cloudy,cloud-sun,2,8,4
+tanzania-ngorongoro-crater,tanzania,Ngorongoro Crater,6,Day 7,20.7,11.9,Sunny,sun,58,25,3
+tanzania-zanzibar,tanzania,Zanzibar,0,Today,22.4,16.1,Partly cloudy,cloud-sun,24,37,4
+tanzania-zanzibar,tanzania,Zanzibar,1,Tomorrow,30.2,21.3,Showers,cloud-rain,30,15,9
+tanzania-zanzibar,tanzania,Zanzibar,2,Day 3,33.8,26.3,Sunny,sun,66,26,7
+tanzania-zanzibar,tanzania,Zanzibar,3,Day 4,20.3,12.3,Sunny,sun,77,21,9
+tanzania-zanzibar,tanzania,Zanzibar,4,Day 5,18.4,10.0,Heavy rain,cloud-lightning,90,24,6
+tanzania-zanzibar,tanzania,Zanzibar,5,Day 6,32.0,23.4,Heavy rain,cloud-lightning,63,30,6
+tanzania-zanzibar,tanzania,Zanzibar,6,Day 7,28.1,20.6,Sunny,sun,37,33,4
+tanzania-mount-kilimanjaro,tanzania,Mount Kilimanjaro,0,Today,20.6,13.0,Showers,cloud-rain,34,20,6
+tanzania-mount-kilimanjaro,tanzania,Mount Kilimanjaro,1,Tomorrow,23.7,16.4,Sunny,sun,21,7,3
+tanzania-mount-kilimanjaro,tanzania,Mount Kilimanjaro,2,Day 3,32.5,22.3,Partly cloudy,cloud-sun,98,10,3
+tanzania-mount-kilimanjaro,tanzania,Mount Kilimanjaro,3,Day 4,35.7,28.2,Sunny,sun,96,26,10
+tanzania-mount-kilimanjaro,tanzania,Mount Kilimanjaro,4,Day 5,32.6,24.9,Sunny,sun,69,34,3
+tanzania-mount-kilimanjaro,tanzania,Mount Kilimanjaro,5,Day 6,34.5,27.4,Sunny,sun,74,5,1
+tanzania-mount-kilimanjaro,tanzania,Mount Kilimanjaro,6,Day 7,29.0,18.7,Partly cloudy,cloud-sun,36,6,8
+tanzania-tarangire,tanzania,Tarangire,0,Today,32.5,22.9,Showers,cloud-rain,8,32,9
+tanzania-tarangire,tanzania,Tarangire,1,Tomorrow,20.5,9.8,Showers,cloud-rain,76,12,5
+tanzania-tarangire,tanzania,Tarangire,2,Day 3,17.7,10.9,Heavy rain,cloud-lightning,17,27,8
+tanzania-tarangire,tanzania,Tarangire,3,Day 4,23.9,15.1,Heavy rain,cloud-lightning,81,15,2
+tanzania-tarangire,tanzania,Tarangire,4,Day 5,21.4,15.3,Sunny,sun,6,30,1
+tanzania-tarangire,tanzania,Tarangire,5,Day 6,29.1,18.5,Partly cloudy,cloud-sun,31,29,9
+tanzania-tarangire,tanzania,Tarangire,6,Day 7,18.4,8.7,Partly cloudy,cloud-sun,81,26,9
+vietnam-ha-long-bay,vietnam,Ha Long Bay,0,Today,21.8,11.8,Partly cloudy,cloud-sun,5,32,5
+vietnam-ha-long-bay,vietnam,Ha Long Bay,1,Tomorrow,16.4,7.9,Partly cloudy,cloud-sun,38,8,10
+vietnam-ha-long-bay,vietnam,Ha Long Bay,2,Day 3,24.4,16.4,Showers,cloud-rain,11,6,7
+vietnam-ha-long-bay,vietnam,Ha Long Bay,3,Day 4,26.6,16.1,Partly cloudy,cloud-sun,68,33,6
+vietnam-ha-long-bay,vietnam,Ha Long Bay,4,Day 5,33.0,24.7,Partly cloudy,cloud-sun,67,18,5
+vietnam-ha-long-bay,vietnam,Ha Long Bay,5,Day 6,17.7,9.5,Sunny,sun,4,25,10
+vietnam-ha-long-bay,vietnam,Ha Long Bay,6,Day 7,23.0,14.7,Partly cloudy,cloud-sun,55,5,4
+vietnam-hoi-an,vietnam,Hoi An,0,Today,23.0,16.3,Partly cloudy,cloud-sun,5,35,9
+vietnam-hoi-an,vietnam,Hoi An,1,Tomorrow,18.4,10.0,Partly cloudy,cloud-sun,48,24,6
+vietnam-hoi-an,vietnam,Hoi An,2,Day 3,33.0,22.0,Heavy rain,cloud-lightning,45,26,4
+vietnam-hoi-an,vietnam,Hoi An,3,Day 4,19.5,10.0,Heavy rain,cloud-lightning,21,27,4
+vietnam-hoi-an,vietnam,Hoi An,4,Day 5,31.4,23.7,Partly cloudy,cloud-sun,71,17,8
+vietnam-hoi-an,vietnam,Hoi An,5,Day 6,21.5,12.9,Sunny,sun,53,37,3
+vietnam-hoi-an,vietnam,Hoi An,6,Day 7,30.2,20.5,Partly cloudy,cloud-sun,58,30,1
+vietnam-hanoi,vietnam,Hanoi,0,Today,19.9,11.6,Sunny,sun,19,14,5
+vietnam-hanoi,vietnam,Hanoi,1,Tomorrow,23.0,14.9,Sunny,sun,63,10,9
+vietnam-hanoi,vietnam,Hanoi,2,Day 3,16.4,6.0,Sunny,sun,10,12,7
+vietnam-hanoi,vietnam,Hanoi,3,Day 4,29.4,22.2,Partly cloudy,cloud-sun,44,33,10
+vietnam-hanoi,vietnam,Hanoi,4,Day 5,19.0,8.8,Partly cloudy,cloud-sun,61,6,5
+vietnam-hanoi,vietnam,Hanoi,5,Day 6,18.4,8.6,Partly cloudy,cloud-sun,6,15,5
+vietnam-hanoi,vietnam,Hanoi,6,Day 7,28.4,20.6,Partly cloudy,cloud-sun,14,8,8
+vietnam-ho-chi-minh-city,vietnam,Ho Chi Minh City,0,Today,20.4,12.3,Sunny,sun,53,5,5
+vietnam-ho-chi-minh-city,vietnam,Ho Chi Minh City,1,Tomorrow,33.0,26.5,Sunny,sun,62,13,10
+vietnam-ho-chi-minh-city,vietnam,Ho Chi Minh City,2,Day 3,26.1,16.0,Heavy rain,cloud-lightning,24,11,4
+vietnam-ho-chi-minh-city,vietnam,Ho Chi Minh City,3,Day 4,33.8,26.7,Heavy rain,cloud-lightning,47,5,10
+vietnam-ho-chi-minh-city,vietnam,Ho Chi Minh City,4,Day 5,24.0,13.7,Partly cloudy,cloud-sun,81,25,9
+vietnam-ho-chi-minh-city,vietnam,Ho Chi Minh City,5,Day 6,27.2,16.4,Heavy rain,cloud-lightning,91,30,1
+vietnam-ho-chi-minh-city,vietnam,Ho Chi Minh City,6,Day 7,22.2,11.5,Sunny,sun,52,34,6
+vietnam-sapa,vietnam,Sapa,0,Today,16.0,6.6,Heavy rain,cloud-lightning,44,24,9
+vietnam-sapa,vietnam,Sapa,1,Tomorrow,27.8,18.2,Sunny,sun,85,11,5
+vietnam-sapa,vietnam,Sapa,2,Day 3,25.9,18.8,Showers,cloud-rain,9,12,9
+vietnam-sapa,vietnam,Sapa,3,Day 4,21.1,13.2,Heavy rain,cloud-lightning,74,13,8
+vietnam-sapa,vietnam,Sapa,4,Day 5,17.7,11.0,Partly cloudy,cloud-sun,76,8,3
+vietnam-sapa,vietnam,Sapa,5,Day 6,22.6,14.6,Partly cloudy,cloud-sun,19,29,2
+vietnam-sapa,vietnam,Sapa,6,Day 7,30.0,21.7,Partly cloudy,cloud-sun,6,20,8
+vietnam-phong-nha,vietnam,Phong Nha,0,Today,20.9,12.9,Sunny,sun,72,25,10
+vietnam-phong-nha,vietnam,Phong Nha,1,Tomorrow,20.8,12.9,Showers,cloud-rain,34,11,9
+vietnam-phong-nha,vietnam,Phong Nha,2,Day 3,31.1,22.6,Sunny,sun,28,27,8
+vietnam-phong-nha,vietnam,Phong Nha,3,Day 4,18.0,8.5,Sunny,sun,14,26,10
+vietnam-phong-nha,vietnam,Phong Nha,4,Day 5,25.1,16.5,Partly cloudy,cloud-sun,20,8,4
+vietnam-phong-nha,vietnam,Phong Nha,5,Day 6,19.5,13.3,Heavy rain,cloud-lightning,92,16,3
+vietnam-phong-nha,vietnam,Phong Nha,6,Day 7,29.3,21.3,Partly cloudy,cloud-sun,6,17,3
+malaysia-kuala-lumpur,malaysia,Kuala Lumpur,0,Today,23.1,15.5,Sunny,sun,11,17,9
+malaysia-kuala-lumpur,malaysia,Kuala Lumpur,1,Tomorrow,17.8,7.3,Sunny,sun,94,16,2
+malaysia-kuala-lumpur,malaysia,Kuala Lumpur,2,Day 3,27.5,16.7,Showers,cloud-rain,22,19,7
+malaysia-kuala-lumpur,malaysia,Kuala Lumpur,3,Day 4,24.9,18.0,Sunny,sun,52,37,1
+malaysia-kuala-lumpur,malaysia,Kuala Lumpur,4,Day 5,19.8,9.1,Sunny,sun,0,9,4
+malaysia-kuala-lumpur,malaysia,Kuala Lumpur,5,Day 6,25.0,14.2,Partly cloudy,cloud-sun,53,8,4
+malaysia-kuala-lumpur,malaysia,Kuala Lumpur,6,Day 7,21.5,11.4,Partly cloudy,cloud-sun,23,10,2
+malaysia-penang-george-town,malaysia,Penang (George Town),0,Today,34.1,23.5,Sunny,sun,41,10,10
+malaysia-penang-george-town,malaysia,Penang (George Town),1,Tomorrow,22.7,13.0,Showers,cloud-rain,77,22,9
+malaysia-penang-george-town,malaysia,Penang (George Town),2,Day 3,26.1,18.4,Sunny,sun,78,28,1
+malaysia-penang-george-town,malaysia,Penang (George Town),3,Day 4,26.9,18.6,Partly cloudy,cloud-sun,96,6,9
+malaysia-penang-george-town,malaysia,Penang (George Town),4,Day 5,33.3,25.3,Partly cloudy,cloud-sun,60,15,2
+malaysia-penang-george-town,malaysia,Penang (George Town),5,Day 6,28.0,18.4,Partly cloudy,cloud-sun,47,22,6
+malaysia-penang-george-town,malaysia,Penang (George Town),6,Day 7,21.5,12.6,Sunny,sun,85,29,7
+malaysia-langkawi,malaysia,Langkawi,0,Today,23.8,12.8,Sunny,sun,23,34,4
+malaysia-langkawi,malaysia,Langkawi,1,Tomorrow,30.3,23.4,Partly cloudy,cloud-sun,45,21,2
+malaysia-langkawi,malaysia,Langkawi,2,Day 3,20.8,13.3,Sunny,sun,33,28,3
+malaysia-langkawi,malaysia,Langkawi,3,Day 4,24.9,14.7,Showers,cloud-rain,87,15,5
+malaysia-langkawi,malaysia,Langkawi,4,Day 5,33.1,23.8,Sunny,sun,34,24,6
+malaysia-langkawi,malaysia,Langkawi,5,Day 6,29.6,20.2,Showers,cloud-rain,24,15,8
+malaysia-langkawi,malaysia,Langkawi,6,Day 7,19.8,13.4,Heavy rain,cloud-lightning,21,36,7
+malaysia-borneo-kota-kinabalu,malaysia,Borneo (Kota Kinabalu),0,Today,22.9,16.0,Sunny,sun,54,8,9
+malaysia-borneo-kota-kinabalu,malaysia,Borneo (Kota Kinabalu),1,Tomorrow,28.0,20.7,Partly cloudy,cloud-sun,63,17,7
+malaysia-borneo-kota-kinabalu,malaysia,Borneo (Kota Kinabalu),2,Day 3,22.5,14.9,Showers,cloud-rain,49,15,1
+malaysia-borneo-kota-kinabalu,malaysia,Borneo (Kota Kinabalu),3,Day 4,28.1,20.2,Partly cloudy,cloud-sun,34,32,7
+malaysia-borneo-kota-kinabalu,malaysia,Borneo (Kota Kinabalu),4,Day 5,27.6,21.1,Partly cloudy,cloud-sun,18,33,10
+malaysia-borneo-kota-kinabalu,malaysia,Borneo (Kota Kinabalu),5,Day 6,24.3,18.0,Sunny,sun,58,9,7
+malaysia-borneo-kota-kinabalu,malaysia,Borneo (Kota Kinabalu),6,Day 7,24.9,17.2,Sunny,sun,55,14,2
+malaysia-cameron-highlands,malaysia,Cameron Highlands,0,Today,31.3,20.4,Partly cloudy,cloud-sun,55,31,2
+malaysia-cameron-highlands,malaysia,Cameron Highlands,1,Tomorrow,29.4,21.9,Sunny,sun,53,7,8
+malaysia-cameron-highlands,malaysia,Cameron Highlands,2,Day 3,29.7,20.4,Sunny,sun,96,31,8
+malaysia-cameron-highlands,malaysia,Cameron Highlands,3,Day 4,32.6,22.1,Sunny,sun,83,29,9
+malaysia-cameron-highlands,malaysia,Cameron Highlands,4,Day 5,34.1,23.3,Partly cloudy,cloud-sun,10,35,6
+malaysia-cameron-highlands,malaysia,Cameron Highlands,5,Day 6,27.0,16.9,Sunny,sun,7,11,10
+malaysia-cameron-highlands,malaysia,Cameron Highlands,6,Day 7,27.5,19.0,Showers,cloud-rain,66,17,7
+srilanka-colombo,srilanka,Colombo,0,Today,27.5,16.7,Partly cloudy,cloud-sun,28,18,1
+srilanka-colombo,srilanka,Colombo,1,Tomorrow,26.3,17.8,Sunny,sun,38,36,2
+srilanka-colombo,srilanka,Colombo,2,Day 3,25.8,15.7,Showers,cloud-rain,97,28,10
+srilanka-colombo,srilanka,Colombo,3,Day 4,18.6,12.5,Showers,cloud-rain,51,17,9
+srilanka-colombo,srilanka,Colombo,4,Day 5,31.3,22.4,Partly cloudy,cloud-sun,86,16,2
+srilanka-colombo,srilanka,Colombo,5,Day 6,34.7,28.5,Partly cloudy,cloud-sun,10,13,3
+srilanka-colombo,srilanka,Colombo,6,Day 7,34.6,27.8,Sunny,sun,24,26,3
+srilanka-kandy,srilanka,Kandy,0,Today,33.8,23.1,Sunny,sun,85,6,2
+srilanka-kandy,srilanka,Kandy,1,Tomorrow,18.1,7.7,Partly cloudy,cloud-sun,99,16,4
+srilanka-kandy,srilanka,Kandy,2,Day 3,34.7,25.1,Heavy rain,cloud-lightning,88,13,5
+srilanka-kandy,srilanka,Kandy,3,Day 4,33.0,24.8,Partly cloudy,cloud-sun,92,27,6
+srilanka-kandy,srilanka,Kandy,4,Day 5,34.5,26.2,Sunny,sun,22,29,4
+srilanka-kandy,srilanka,Kandy,5,Day 6,34.5,25.1,Partly cloudy,cloud-sun,34,33,9
+srilanka-kandy,srilanka,Kandy,6,Day 7,20.9,12.0,Partly cloudy,cloud-sun,1,20,3
+srilanka-ella,srilanka,Ella,0,Today,28.4,18.2,Sunny,sun,35,16,7
+srilanka-ella,srilanka,Ella,1,Tomorrow,19.3,11.3,Partly cloudy,cloud-sun,81,24,7
+srilanka-ella,srilanka,Ella,2,Day 3,28.3,17.4,Sunny,sun,44,17,8
+srilanka-ella,srilanka,Ella,3,Day 4,24.4,16.4,Partly cloudy,cloud-sun,12,22,8
+srilanka-ella,srilanka,Ella,4,Day 5,28.2,18.0,Partly cloudy,cloud-sun,93,4,1
+srilanka-ella,srilanka,Ella,5,Day 6,25.8,15.6,Sunny,sun,10,17,4
+srilanka-ella,srilanka,Ella,6,Day 7,27.5,19.4,Sunny,sun,42,37,7
+srilanka-galle,srilanka,Galle,0,Today,33.6,26.1,Showers,cloud-rain,1,15,7
+srilanka-galle,srilanka,Galle,1,Tomorrow,25.9,18.6,Partly cloudy,cloud-sun,12,19,4
+srilanka-galle,srilanka,Galle,2,Day 3,30.6,22.0,Sunny,sun,92,14,6
+srilanka-galle,srilanka,Galle,3,Day 4,30.1,20.2,Sunny,sun,36,37,5
+srilanka-galle,srilanka,Galle,4,Day 5,21.9,12.7,Sunny,sun,74,15,4
+srilanka-galle,srilanka,Galle,5,Day 6,22.8,14.0,Sunny,sun,67,22,10
+srilanka-galle,srilanka,Galle,6,Day 7,25.4,18.9,Sunny,sun,76,21,6
+srilanka-yala-national-park,srilanka,Yala National Park,0,Today,29.1,19.6,Showers,cloud-rain,90,5,8
+srilanka-yala-national-park,srilanka,Yala National Park,1,Tomorrow,26.6,17.6,Sunny,sun,62,5,5
+srilanka-yala-national-park,srilanka,Yala National Park,2,Day 3,20.1,9.4,Sunny,sun,69,8,2
+srilanka-yala-national-park,srilanka,Yala National Park,3,Day 4,18.5,10.4,Sunny,sun,72,27,8
+srilanka-yala-national-park,srilanka,Yala National Park,4,Day 5,23.0,13.4,Partly cloudy,cloud-sun,32,23,10
+srilanka-yala-national-park,srilanka,Yala National Park,5,Day 6,31.0,23.3,Partly cloudy,cloud-sun,45,24,8
+srilanka-yala-national-park,srilanka,Yala National Park,6,Day 7,34.3,25.2,Showers,cloud-rain,97,15,7
+srilanka-sigiriya,srilanka,Sigiriya,0,Today,28.7,20.7,Showers,cloud-rain,19,33,10
+srilanka-sigiriya,srilanka,Sigiriya,1,Tomorrow,25.0,16.5,Sunny,sun,53,12,10
+srilanka-sigiriya,srilanka,Sigiriya,2,Day 3,21.0,14.2,Showers,cloud-rain,88,37,9
+srilanka-sigiriya,srilanka,Sigiriya,3,Day 4,23.3,13.1,Partly cloudy,cloud-sun,80,21,1
+srilanka-sigiriya,srilanka,Sigiriya,4,Day 5,33.0,24.1,Sunny,sun,43,15,6
+srilanka-sigiriya,srilanka,Sigiriya,5,Day 6,20.9,11.1,Partly cloudy,cloud-sun,63,23,5
+srilanka-sigiriya,srilanka,Sigiriya,6,Day 7,35.1,25.0,Sunny,sun,7,33,4
+nepal-kathmandu,nepal,Kathmandu,0,Today,18.3,7.9,Sunny,sun,64,23,9
+nepal-kathmandu,nepal,Kathmandu,1,Tomorrow,16.1,7.0,Partly cloudy,cloud-sun,82,27,10
+nepal-kathmandu,nepal,Kathmandu,2,Day 3,17.8,11.3,Showers,cloud-rain,7,11,1
+nepal-kathmandu,nepal,Kathmandu,3,Day 4,32.6,22.1,Sunny,sun,8,32,1
+nepal-kathmandu,nepal,Kathmandu,4,Day 5,19.8,12.2,Showers,cloud-rain,91,34,5
+nepal-kathmandu,nepal,Kathmandu,5,Day 6,30.7,23.0,Sunny,sun,4,20,7
+nepal-kathmandu,nepal,Kathmandu,6,Day 7,31.2,23.8,Showers,cloud-rain,2,27,3
+nepal-pokhara,nepal,Pokhara,0,Today,21.4,11.5,Sunny,sun,61,31,10
+nepal-pokhara,nepal,Pokhara,1,Tomorrow,29.8,20.2,Partly cloudy,cloud-sun,77,30,2
+nepal-pokhara,nepal,Pokhara,2,Day 3,23.6,16.0,Showers,cloud-rain,19,5,2
+nepal-pokhara,nepal,Pokhara,3,Day 4,17.5,6.6,Partly cloudy,cloud-sun,86,37,3
+nepal-pokhara,nepal,Pokhara,4,Day 5,21.5,15.5,Sunny,sun,55,32,7
+nepal-pokhara,nepal,Pokhara,5,Day 6,31.2,20.4,Showers,cloud-rain,35,26,2
+nepal-pokhara,nepal,Pokhara,6,Day 7,27.5,16.6,Showers,cloud-rain,21,18,7
+nepal-everest-base-camp,nepal,Everest Base Camp,0,Today,26.1,19.4,Sunny,sun,51,7,8
+nepal-everest-base-camp,nepal,Everest Base Camp,1,Tomorrow,28.0,20.1,Partly cloudy,cloud-sun,86,27,10
+nepal-everest-base-camp,nepal,Everest Base Camp,2,Day 3,24.6,18.4,Sunny,sun,36,21,3
+nepal-everest-base-camp,nepal,Everest Base Camp,3,Day 4,17.2,10.8,Partly cloudy,cloud-sun,87,13,2
+nepal-everest-base-camp,nepal,Everest Base Camp,4,Day 5,15.9,8.6,Sunny,sun,26,22,9
+nepal-everest-base-camp,nepal,Everest Base Camp,5,Day 6,23.1,15.7,Sunny,sun,8,25,2
+nepal-everest-base-camp,nepal,Everest Base Camp,6,Day 7,20.6,12.2,Heavy rain,cloud-lightning,92,14,10
+nepal-chitwan,nepal,Chitwan,0,Today,24.7,17.7,Partly cloudy,cloud-sun,33,15,4
+nepal-chitwan,nepal,Chitwan,1,Tomorrow,15.3,8.3,Sunny,sun,73,20,7
+nepal-chitwan,nepal,Chitwan,2,Day 3,30.0,19.4,Showers,cloud-rain,11,26,10
+nepal-chitwan,nepal,Chitwan,3,Day 4,18.6,12.6,Partly cloudy,cloud-sun,26,36,10
+nepal-chitwan,nepal,Chitwan,4,Day 5,18.6,9.6,Sunny,sun,91,21,2
+nepal-chitwan,nepal,Chitwan,5,Day 6,32.7,25.4,Partly cloudy,cloud-sun,56,22,4
+nepal-chitwan,nepal,Chitwan,6,Day 7,32.7,22.4,Sunny,sun,30,22,3
+nepal-annapurna-circuit,nepal,Annapurna Circuit,0,Today,20.8,10.2,Sunny,sun,90,12,1
+nepal-annapurna-circuit,nepal,Annapurna Circuit,1,Tomorrow,24.6,18.6,Partly cloudy,cloud-sun,37,27,5
+nepal-annapurna-circuit,nepal,Annapurna Circuit,2,Day 3,20.3,9.5,Showers,cloud-rain,26,19,8
+nepal-annapurna-circuit,nepal,Annapurna Circuit,3,Day 4,15.6,8.3,Heavy rain,cloud-lightning,46,29,7
+nepal-annapurna-circuit,nepal,Annapurna Circuit,4,Day 5,32.0,25.9,Partly cloudy,cloud-sun,24,6,7
+nepal-annapurna-circuit,nepal,Annapurna Circuit,5,Day 6,17.4,10.4,Sunny,sun,0,30,10
+nepal-annapurna-circuit,nepal,Annapurna Circuit,6,Day 7,24.0,15.0,Sunny,sun,57,33,5
+maldives-male-atoll,maldives,Malé Atoll,0,Today,23.0,14.2,Showers,cloud-rain,55,4,7
+maldives-male-atoll,maldives,Malé Atoll,1,Tomorrow,31.1,23.0,Sunny,sun,95,25,5
+maldives-male-atoll,maldives,Malé Atoll,2,Day 3,28.2,20.2,Showers,cloud-rain,25,9,1
+maldives-male-atoll,maldives,Malé Atoll,3,Day 4,22.2,16.0,Sunny,sun,17,18,3
+maldives-male-atoll,maldives,Malé Atoll,4,Day 5,27.4,20.9,Partly cloudy,cloud-sun,86,8,4
+maldives-male-atoll,maldives,Malé Atoll,5,Day 6,22.2,15.8,Sunny,sun,97,21,3
+maldives-male-atoll,maldives,Malé Atoll,6,Day 7,27.3,18.4,Showers,cloud-rain,43,4,6
+maldives-baa-atoll,maldives,Baa Atoll,0,Today,34.7,28.7,Sunny,sun,51,37,1
+maldives-baa-atoll,maldives,Baa Atoll,1,Tomorrow,23.7,17.5,Partly cloudy,cloud-sun,13,19,4
+maldives-baa-atoll,maldives,Baa Atoll,2,Day 3,32.8,25.5,Partly cloudy,cloud-sun,11,12,1
+maldives-baa-atoll,maldives,Baa Atoll,3,Day 4,25.7,17.0,Partly cloudy,cloud-sun,65,4,9
+maldives-baa-atoll,maldives,Baa Atoll,4,Day 5,25.8,17.1,Sunny,sun,99,23,2
+maldives-baa-atoll,maldives,Baa Atoll,5,Day 6,19.9,10.4,Sunny,sun,95,21,6
+maldives-baa-atoll,maldives,Baa Atoll,6,Day 7,22.2,11.7,Sunny,sun,99,34,2
+maldives-ari-atoll,maldives,Ari Atoll,0,Today,30.8,23.1,Sunny,sun,96,12,1
+maldives-ari-atoll,maldives,Ari Atoll,1,Tomorrow,28.2,20.9,Partly cloudy,cloud-sun,27,23,7
+maldives-ari-atoll,maldives,Ari Atoll,2,Day 3,18.8,8.9,Sunny,sun,85,8,6
+maldives-ari-atoll,maldives,Ari Atoll,3,Day 4,21.1,10.8,Partly cloudy,cloud-sun,5,37,5
+maldives-ari-atoll,maldives,Ari Atoll,4,Day 5,26.6,18.4,Partly cloudy,cloud-sun,91,9,9
+maldives-ari-atoll,maldives,Ari Atoll,5,Day 6,35.5,29.4,Partly cloudy,cloud-sun,91,21,10
+maldives-ari-atoll,maldives,Ari Atoll,6,Day 7,22.7,15.9,Sunny,sun,37,19,6
+maldives-maafushi,maldives,Maafushi,0,Today,27.8,17.1,Heavy rain,cloud-lightning,87,14,7
+maldives-maafushi,maldives,Maafushi,1,Tomorrow,28.3,18.7,Sunny,sun,63,34,8
+maldives-maafushi,maldives,Maafushi,2,Day 3,28.9,18.2,Showers,cloud-rain,44,16,5
+maldives-maafushi,maldives,Maafushi,3,Day 4,35.1,26.2,Heavy rain,cloud-lightning,20,37,6
+maldives-maafushi,maldives,Maafushi,4,Day 5,34.0,23.8,Sunny,sun,33,13,3
+maldives-maafushi,maldives,Maafushi,5,Day 6,33.0,22.5,Partly cloudy,cloud-sun,68,13,8
+maldives-maafushi,maldives,Maafushi,6,Day 7,25.7,18.9,Sunny,sun,92,27,1
+philippines-el-nido,philippines,El Nido,0,Today,27.3,18.4,Sunny,sun,2,36,7
+philippines-el-nido,philippines,El Nido,1,Tomorrow,22.4,13.9,Sunny,sun,51,36,10
+philippines-el-nido,philippines,El Nido,2,Day 3,30.4,23.8,Sunny,sun,14,10,7
+philippines-el-nido,philippines,El Nido,3,Day 4,31.4,21.5,Sunny,sun,70,31,1
+philippines-el-nido,philippines,El Nido,4,Day 5,30.2,20.7,Sunny,sun,2,36,5
+philippines-el-nido,philippines,El Nido,5,Day 6,25.0,18.0,Partly cloudy,cloud-sun,13,6,3
+philippines-el-nido,philippines,El Nido,6,Day 7,20.2,12.5,Showers,cloud-rain,89,8,8
+philippines-boracay,philippines,Boracay,0,Today,27.4,20.3,Sunny,sun,8,9,4
+philippines-boracay,philippines,Boracay,1,Tomorrow,17.3,7.2,Showers,cloud-rain,78,24,3
+philippines-boracay,philippines,Boracay,2,Day 3,33.9,25.5,Partly cloudy,cloud-sun,72,5,1
+philippines-boracay,philippines,Boracay,3,Day 4,22.5,15.6,Partly cloudy,cloud-sun,36,6,6
+philippines-boracay,philippines,Boracay,4,Day 5,21.4,10.6,Sunny,sun,57,37,4
+philippines-boracay,philippines,Boracay,5,Day 6,19.7,10.0,Sunny,sun,81,8,8
+philippines-boracay,philippines,Boracay,6,Day 7,24.2,14.5,Heavy rain,cloud-lightning,60,18,2
+philippines-palawan-coron,philippines,Palawan (Coron),0,Today,28.4,18.8,Sunny,sun,29,8,1
+philippines-palawan-coron,philippines,Palawan (Coron),1,Tomorrow,29.6,20.6,Sunny,sun,31,9,7
+philippines-palawan-coron,philippines,Palawan (Coron),2,Day 3,33.8,25.8,Showers,cloud-rain,7,9,10
+philippines-palawan-coron,philippines,Palawan (Coron),3,Day 4,33.3,26.0,Partly cloudy,cloud-sun,60,21,6
+philippines-palawan-coron,philippines,Palawan (Coron),4,Day 5,31.5,21.6,Showers,cloud-rain,2,6,4
+philippines-palawan-coron,philippines,Palawan (Coron),5,Day 6,24.4,15.8,Partly cloudy,cloud-sun,7,17,1
+philippines-palawan-coron,philippines,Palawan (Coron),6,Day 7,32.6,25.3,Partly cloudy,cloud-sun,25,28,1
+philippines-siargao,philippines,Siargao,0,Today,21.4,13.3,Partly cloudy,cloud-sun,89,21,3
+philippines-siargao,philippines,Siargao,1,Tomorrow,29.3,19.7,Partly cloudy,cloud-sun,49,30,2
+philippines-siargao,philippines,Siargao,2,Day 3,18.7,7.7,Partly cloudy,cloud-sun,77,23,6
+philippines-siargao,philippines,Siargao,3,Day 4,31.4,21.7,Sunny,sun,4,31,7
+philippines-siargao,philippines,Siargao,4,Day 5,23.9,14.1,Sunny,sun,79,16,1
+philippines-siargao,philippines,Siargao,5,Day 6,29.6,20.0,Sunny,sun,22,4,5
+philippines-siargao,philippines,Siargao,6,Day 7,21.8,14.2,Partly cloudy,cloud-sun,37,21,3
+philippines-manila,philippines,Manila,0,Today,18.4,9.8,Sunny,sun,65,11,3
+philippines-manila,philippines,Manila,1,Tomorrow,27.1,17.1,Sunny,sun,55,10,6
+philippines-manila,philippines,Manila,2,Day 3,18.0,10.9,Sunny,sun,91,10,4
+philippines-manila,philippines,Manila,3,Day 4,24.6,15.3,Heavy rain,cloud-lightning,98,17,4
+philippines-manila,philippines,Manila,4,Day 5,33.8,26.5,Heavy rain,cloud-lightning,43,28,6
+philippines-manila,philippines,Manila,5,Day 6,29.4,20.4,Partly cloudy,cloud-sun,12,17,5
+philippines-manila,philippines,Manila,6,Day 7,20.0,9.7,Sunny,sun,24,25,1
+southkorea-seoul,southkorea,Seoul,0,Today,16.9,7.6,Sunny,sun,37,4,6
+southkorea-seoul,southkorea,Seoul,1,Tomorrow,25.1,18.2,Sunny,sun,32,20,4
+southkorea-seoul,southkorea,Seoul,2,Day 3,30.1,23.2,Sunny,sun,10,8,3
+southkorea-seoul,southkorea,Seoul,3,Day 4,25.7,18.2,Heavy rain,cloud-lightning,25,36,4
+southkorea-seoul,southkorea,Seoul,4,Day 5,19.5,8.7,Sunny,sun,19,19,5
+southkorea-seoul,southkorea,Seoul,5,Day 6,30.8,23.4,Sunny,sun,91,20,8
+southkorea-seoul,southkorea,Seoul,6,Day 7,21.8,14.1,Sunny,sun,67,9,10
+southkorea-busan,southkorea,Busan,0,Today,24.5,15.7,Sunny,sun,21,10,4
+southkorea-busan,southkorea,Busan,1,Tomorrow,26.5,19.7,Partly cloudy,cloud-sun,38,11,10
+southkorea-busan,southkorea,Busan,2,Day 3,30.5,23.9,Heavy rain,cloud-lightning,48,17,9
+southkorea-busan,southkorea,Busan,3,Day 4,31.5,20.8,Sunny,sun,59,8,10
+southkorea-busan,southkorea,Busan,4,Day 5,17.4,10.0,Showers,cloud-rain,49,6,1
+southkorea-busan,southkorea,Busan,5,Day 6,19.4,12.5,Sunny,sun,15,34,9
+southkorea-busan,southkorea,Busan,6,Day 7,32.1,21.9,Sunny,sun,36,7,9
+southkorea-jeju-island,southkorea,Jeju Island,0,Today,32.0,21.9,Heavy rain,cloud-lightning,27,20,1
+southkorea-jeju-island,southkorea,Jeju Island,1,Tomorrow,14.9,7.3,Sunny,sun,7,37,2
+southkorea-jeju-island,southkorea,Jeju Island,2,Day 3,25.8,16.4,Partly cloudy,cloud-sun,94,33,2
+southkorea-jeju-island,southkorea,Jeju Island,3,Day 4,18.6,8.6,Sunny,sun,60,18,5
+southkorea-jeju-island,southkorea,Jeju Island,4,Day 5,18.0,12.0,Sunny,sun,0,36,5
+southkorea-jeju-island,southkorea,Jeju Island,5,Day 6,15.8,5.7,Partly cloudy,cloud-sun,27,17,6
+southkorea-jeju-island,southkorea,Jeju Island,6,Day 7,24.8,14.4,Showers,cloud-rain,56,29,7
+southkorea-gyeongju,southkorea,Gyeongju,0,Today,15.4,7.3,Heavy rain,cloud-lightning,16,7,6
+southkorea-gyeongju,southkorea,Gyeongju,1,Tomorrow,19.7,8.8,Partly cloudy,cloud-sun,85,14,7
+southkorea-gyeongju,southkorea,Gyeongju,2,Day 3,15.7,5.8,Sunny,sun,0,21,2
+southkorea-gyeongju,southkorea,Gyeongju,3,Day 4,31.2,24.0,Partly cloudy,cloud-sun,88,19,7
+southkorea-gyeongju,southkorea,Gyeongju,4,Day 5,30.0,21.0,Sunny,sun,87,31,10
+southkorea-gyeongju,southkorea,Gyeongju,5,Day 6,29.0,18.9,Partly cloudy,cloud-sun,56,4,4
+southkorea-gyeongju,southkorea,Gyeongju,6,Day 7,19.3,13.0,Sunny,sun,33,11,7
+southkorea-pyeongchang,southkorea,Pyeongchang,0,Today,16.0,6.2,Sunny,sun,31,32,9
+southkorea-pyeongchang,southkorea,Pyeongchang,1,Tomorrow,19.0,9.4,Sunny,sun,90,29,4
+southkorea-pyeongchang,southkorea,Pyeongchang,2,Day 3,21.0,12.5,Sunny,sun,40,17,8
+southkorea-pyeongchang,southkorea,Pyeongchang,3,Day 4,24.0,15.6,Partly cloudy,cloud-sun,25,12,1
+southkorea-pyeongchang,southkorea,Pyeongchang,4,Day 5,28.6,19.9,Sunny,sun,96,14,8
+southkorea-pyeongchang,southkorea,Pyeongchang,5,Day 6,15.7,8.8,Partly cloudy,cloud-sun,85,12,7
+southkorea-pyeongchang,southkorea,Pyeongchang,6,Day 7,16.9,8.2,Heavy rain,cloud-lightning,94,14,9
+china-beijing,china,Beijing,0,Today,29.2,18.4,Heavy rain,cloud-lightning,90,22,7
+china-beijing,china,Beijing,1,Tomorrow,27.1,19.2,Sunny,sun,63,28,2
+china-beijing,china,Beijing,2,Day 3,31.4,24.3,Showers,cloud-rain,59,10,2
+china-beijing,china,Beijing,3,Day 4,27.7,19.7,Sunny,sun,25,35,10
+china-beijing,china,Beijing,4,Day 5,23.2,16.8,Sunny,sun,34,28,9
+china-beijing,china,Beijing,5,Day 6,14.4,4.7,Showers,cloud-rain,19,17,8
+china-beijing,china,Beijing,6,Day 7,17.5,11.0,Heavy rain,cloud-lightning,61,16,9
+china-shanghai,china,Shanghai,0,Today,30.8,21.4,Sunny,sun,66,10,7
+china-shanghai,china,Shanghai,1,Tomorrow,31.0,24.4,Showers,cloud-rain,84,18,10
+china-shanghai,china,Shanghai,2,Day 3,28.9,19.0,Sunny,sun,28,5,8
+china-shanghai,china,Shanghai,3,Day 4,19.7,11.0,Sunny,sun,15,31,5
+china-shanghai,china,Shanghai,4,Day 5,29.8,21.0,Showers,cloud-rain,24,37,4
+china-shanghai,china,Shanghai,5,Day 6,17.6,8.1,Sunny,sun,12,16,4
+china-shanghai,china,Shanghai,6,Day 7,26.8,19.3,Sunny,sun,43,23,1
+china-zhangjiajie,china,Zhangjiajie,0,Today,19.3,12.0,Sunny,sun,35,30,8
+china-zhangjiajie,china,Zhangjiajie,1,Tomorrow,23.9,13.7,Partly cloudy,cloud-sun,15,29,5
+china-zhangjiajie,china,Zhangjiajie,2,Day 3,20.7,12.1,Partly cloudy,cloud-sun,50,35,5
+china-zhangjiajie,china,Zhangjiajie,3,Day 4,21.9,13.3,Sunny,sun,91,22,7
+china-zhangjiajie,china,Zhangjiajie,4,Day 5,15.7,8.3,Sunny,sun,15,5,5
+china-zhangjiajie,china,Zhangjiajie,5,Day 6,15.8,9.4,Sunny,sun,94,24,1
+china-zhangjiajie,china,Zhangjiajie,6,Day 7,29.5,19.9,Partly cloudy,cloud-sun,2,29,7
+china-xi-an,china,Xi'an,0,Today,31.1,23.5,Showers,cloud-rain,97,37,9
+china-xi-an,china,Xi'an,1,Tomorrow,20.0,11.5,Sunny,sun,71,9,9
+china-xi-an,china,Xi'an,2,Day 3,25.0,18.7,Showers,cloud-rain,45,4,2
+china-xi-an,china,Xi'an,3,Day 4,28.5,22.3,Sunny,sun,60,15,2
+china-xi-an,china,Xi'an,4,Day 5,22.0,12.1,Partly cloudy,cloud-sun,41,10,7
+china-xi-an,china,Xi'an,5,Day 6,26.6,17.5,Sunny,sun,62,18,6
+china-xi-an,china,Xi'an,6,Day 7,17.5,8.1,Sunny,sun,70,28,8
+china-guilin-yangshuo,china,Guilin & Yangshuo,0,Today,33.5,27.1,Partly cloudy,cloud-sun,65,29,8
+china-guilin-yangshuo,china,Guilin & Yangshuo,1,Tomorrow,20.9,14.7,Partly cloudy,cloud-sun,43,27,6
+china-guilin-yangshuo,china,Guilin & Yangshuo,2,Day 3,28.4,20.1,Sunny,sun,38,11,4
+china-guilin-yangshuo,china,Guilin & Yangshuo,3,Day 4,23.0,16.5,Sunny,sun,21,10,10
+china-guilin-yangshuo,china,Guilin & Yangshuo,4,Day 5,26.1,15.8,Sunny,sun,74,22,6
+china-guilin-yangshuo,china,Guilin & Yangshuo,5,Day 6,19.4,13.1,Sunny,sun,79,28,2
+china-guilin-yangshuo,china,Guilin & Yangshuo,6,Day 7,23.3,16.4,Heavy rain,cloud-lightning,85,26,4
+china-chengdu,china,Chengdu,0,Today,20.2,13.7,Partly cloudy,cloud-sun,69,36,10
+china-chengdu,china,Chengdu,1,Tomorrow,17.7,9.0,Partly cloudy,cloud-sun,85,20,7
+china-chengdu,china,Chengdu,2,Day 3,26.2,19.7,Showers,cloud-rain,0,10,9
+china-chengdu,china,Chengdu,3,Day 4,28.9,21.9,Showers,cloud-rain,83,29,1
+china-chengdu,china,Chengdu,4,Day 5,18.2,7.9,Showers,cloud-rain,74,18,10
+china-chengdu,china,Chengdu,5,Day 6,26.0,15.2,Showers,cloud-rain,67,16,1
+china-chengdu,china,Chengdu,6,Day 7,28.4,20.9,Sunny,sun,81,35,1
+iceland-reykjavik,iceland,Reykjavík,0,Today,20.9,13.5,Partly cloudy,cloud-sun,96,31,2
+iceland-reykjavik,iceland,Reykjavík,1,Tomorrow,25.4,17.9,Sunny,sun,54,32,6
+iceland-reykjavik,iceland,Reykjavík,2,Day 3,22.7,14.1,Sunny,sun,11,8,10
+iceland-reykjavik,iceland,Reykjavík,3,Day 4,20.8,10.9,Sunny,sun,38,29,6
+iceland-reykjavik,iceland,Reykjavík,4,Day 5,19.0,10.0,Sunny,sun,23,29,5
+iceland-reykjavik,iceland,Reykjavík,5,Day 6,24.2,14.6,Sunny,sun,66,11,10
+iceland-reykjavik,iceland,Reykjavík,6,Day 7,22.6,13.3,Heavy rain,cloud-lightning,29,21,6
+iceland-golden-circle,iceland,Golden Circle,0,Today,18.7,8.2,Showers,cloud-rain,66,21,6
+iceland-golden-circle,iceland,Golden Circle,1,Tomorrow,24.9,16.2,Showers,cloud-rain,64,25,7
+iceland-golden-circle,iceland,Golden Circle,2,Day 3,16.1,7.2,Partly cloudy,cloud-sun,10,26,10
+iceland-golden-circle,iceland,Golden Circle,3,Day 4,24.4,13.7,Showers,cloud-rain,88,11,9
+iceland-golden-circle,iceland,Golden Circle,4,Day 5,24.6,16.1,Sunny,sun,57,36,1
+iceland-golden-circle,iceland,Golden Circle,5,Day 6,21.6,15.6,Partly cloudy,cloud-sun,19,6,3
+iceland-golden-circle,iceland,Golden Circle,6,Day 7,24.6,18.0,Sunny,sun,3,10,2
+iceland-vik-south-coast,iceland,Vík & South Coast,0,Today,12.4,2.9,Sunny,sun,68,14,3
+iceland-vik-south-coast,iceland,Vík & South Coast,1,Tomorrow,14.2,7.4,Sunny,sun,91,23,7
+iceland-vik-south-coast,iceland,Vík & South Coast,2,Day 3,21.3,10.4,Sunny,sun,95,13,8
+iceland-vik-south-coast,iceland,Vík & South Coast,3,Day 4,19.7,12.2,Showers,cloud-rain,48,22,1
+iceland-vik-south-coast,iceland,Vík & South Coast,4,Day 5,21.8,11.4,Showers,cloud-rain,45,21,2
+iceland-vik-south-coast,iceland,Vík & South Coast,5,Day 6,28.0,20.8,Partly cloudy,cloud-sun,66,35,9
+iceland-vik-south-coast,iceland,Vík & South Coast,6,Day 7,16.2,8.0,Sunny,sun,90,12,2
+iceland-jokulsarlon,iceland,Jökulsárlón,0,Today,26.4,18.5,Sunny,sun,13,34,7
+iceland-jokulsarlon,iceland,Jökulsárlón,1,Tomorrow,21.5,15.0,Partly cloudy,cloud-sun,15,8,4
+iceland-jokulsarlon,iceland,Jökulsárlón,2,Day 3,28.4,18.3,Sunny,sun,15,8,9
+iceland-jokulsarlon,iceland,Jökulsárlón,3,Day 4,11.9,2.5,Partly cloudy,cloud-sun,32,18,9
+iceland-jokulsarlon,iceland,Jökulsárlón,4,Day 5,16.8,9.5,Showers,cloud-rain,90,12,7
+iceland-jokulsarlon,iceland,Jökulsárlón,5,Day 6,13.0,6.3,Sunny,sun,61,33,8
+iceland-jokulsarlon,iceland,Jökulsárlón,6,Day 7,13.9,3.3,Sunny,sun,10,16,7
+iceland-akureyri,iceland,Akureyri,0,Today,15.2,8.2,Sunny,sun,75,31,3
+iceland-akureyri,iceland,Akureyri,1,Tomorrow,27.4,16.6,Showers,cloud-rain,16,31,4
+iceland-akureyri,iceland,Akureyri,2,Day 3,18.5,11.1,Sunny,sun,26,25,4
+iceland-akureyri,iceland,Akureyri,3,Day 4,12.7,6.2,Sunny,sun,22,34,7
+iceland-akureyri,iceland,Akureyri,4,Day 5,15.4,5.4,Sunny,sun,61,27,5
+iceland-akureyri,iceland,Akureyri,5,Day 6,15.8,8.4,Sunny,sun,58,5,6
+iceland-akureyri,iceland,Akureyri,6,Day 7,25.6,17.8,Partly cloudy,cloud-sun,53,29,1
+norway-oslo,norway,Oslo,0,Today,19.5,12.6,Heavy rain,cloud-lightning,23,4,2
+norway-oslo,norway,Oslo,1,Tomorrow,27.0,20.0,Partly cloudy,cloud-sun,73,37,4
+norway-oslo,norway,Oslo,2,Day 3,14.4,4.6,Partly cloudy,cloud-sun,93,25,4
+norway-oslo,norway,Oslo,3,Day 4,15.5,6.1,Sunny,sun,49,29,4
+norway-oslo,norway,Oslo,4,Day 5,13.4,5.2,Partly cloudy,cloud-sun,59,28,4
+norway-oslo,norway,Oslo,5,Day 6,23.2,14.4,Heavy rain,cloud-lightning,94,30,9
+norway-oslo,norway,Oslo,6,Day 7,24.9,17.0,Showers,cloud-rain,78,16,4
+norway-bergen,norway,Bergen,0,Today,15.3,5.9,Showers,cloud-rain,4,28,3
+norway-bergen,norway,Bergen,1,Tomorrow,14.2,8.1,Sunny,sun,92,36,6
+norway-bergen,norway,Bergen,2,Day 3,27.9,20.8,Partly cloudy,cloud-sun,77,4,7
+norway-bergen,norway,Bergen,3,Day 4,13.2,3.0,Sunny,sun,0,16,4
+norway-bergen,norway,Bergen,4,Day 5,28.7,19.7,Sunny,sun,50,9,1
+norway-bergen,norway,Bergen,5,Day 6,26.4,19.8,Partly cloudy,cloud-sun,69,37,6
+norway-bergen,norway,Bergen,6,Day 7,21.1,14.0,Sunny,sun,14,6,7
+norway-troms,norway,Tromsø,0,Today,15.9,6.5,Partly cloudy,cloud-sun,56,29,4
+norway-troms,norway,Tromsø,1,Tomorrow,11.3,5.1,Showers,cloud-rain,92,8,5
+norway-troms,norway,Tromsø,2,Day 3,19.1,9.2,Sunny,sun,74,35,8
+norway-troms,norway,Tromsø,3,Day 4,22.3,11.4,Partly cloudy,cloud-sun,37,8,3
+norway-troms,norway,Tromsø,4,Day 5,26.5,16.8,Partly cloudy,cloud-sun,83,7,3
+norway-troms,norway,Tromsø,5,Day 6,18.2,11.7,Partly cloudy,cloud-sun,50,13,10
+norway-troms,norway,Tromsø,6,Day 7,22.8,14.7,Partly cloudy,cloud-sun,69,25,7
+norway-lofoten-islands,norway,Lofoten Islands,0,Today,27.1,20.5,Sunny,sun,99,23,5
+norway-lofoten-islands,norway,Lofoten Islands,1,Tomorrow,11.7,1.7,Partly cloudy,cloud-sun,99,10,9
+norway-lofoten-islands,norway,Lofoten Islands,2,Day 3,20.4,13.6,Heavy rain,cloud-lightning,42,32,9
+norway-lofoten-islands,norway,Lofoten Islands,3,Day 4,23.0,14.0,Partly cloudy,cloud-sun,20,6,2
+norway-lofoten-islands,norway,Lofoten Islands,4,Day 5,14.3,4.3,Partly cloudy,cloud-sun,64,8,5
+norway-lofoten-islands,norway,Lofoten Islands,5,Day 6,24.5,17.5,Sunny,sun,81,17,5
+norway-lofoten-islands,norway,Lofoten Islands,6,Day 7,20.6,12.5,Showers,cloud-rain,99,31,10
+norway-geirangerfjord,norway,Geirangerfjord,0,Today,15.9,8.7,Partly cloudy,cloud-sun,23,33,10
+norway-geirangerfjord,norway,Geirangerfjord,1,Tomorrow,22.1,14.2,Sunny,sun,37,17,5
+norway-geirangerfjord,norway,Geirangerfjord,2,Day 3,27.4,17.4,Sunny,sun,74,13,4
+norway-geirangerfjord,norway,Geirangerfjord,3,Day 4,12.7,5.8,Sunny,sun,98,36,6
+norway-geirangerfjord,norway,Geirangerfjord,4,Day 5,23.5,16.9,Sunny,sun,72,35,1
+norway-geirangerfjord,norway,Geirangerfjord,5,Day 6,28.9,18.7,Heavy rain,cloud-lightning,85,28,2
+norway-geirangerfjord,norway,Geirangerfjord,6,Day 7,17.8,7.5,Partly cloudy,cloud-sun,98,4,7
+czechia-prague,czechia,Prague,0,Today,18.6,12.2,Sunny,sun,63,29,7
+czechia-prague,czechia,Prague,1,Tomorrow,13.9,7.7,Partly cloudy,cloud-sun,86,28,2
+czechia-prague,czechia,Prague,2,Day 3,13.6,6.2,Sunny,sun,64,6,10
+czechia-prague,czechia,Prague,3,Day 4,17.9,11.2,Partly cloudy,cloud-sun,1,26,3
+czechia-prague,czechia,Prague,4,Day 5,20.8,11.9,Partly cloudy,cloud-sun,64,6,1
+czechia-prague,czechia,Prague,5,Day 6,24.9,15.2,Partly cloudy,cloud-sun,74,35,7
+czechia-prague,czechia,Prague,6,Day 7,29.7,22.4,Partly cloudy,cloud-sun,95,15,7
+czechia-cesky-krumlov,czechia,Český Krumlov,0,Today,18.3,11.3,Showers,cloud-rain,63,20,6
+czechia-cesky-krumlov,czechia,Český Krumlov,1,Tomorrow,30.1,23.0,Sunny,sun,16,37,8
+czechia-cesky-krumlov,czechia,Český Krumlov,2,Day 3,23.7,12.7,Sunny,sun,22,7,5
+czechia-cesky-krumlov,czechia,Český Krumlov,3,Day 4,18.0,10.9,Sunny,sun,93,35,9
+czechia-cesky-krumlov,czechia,Český Krumlov,4,Day 5,13.3,2.5,Sunny,sun,70,22,6
+czechia-cesky-krumlov,czechia,Český Krumlov,5,Day 6,19.4,11.1,Partly cloudy,cloud-sun,20,13,3
+czechia-cesky-krumlov,czechia,Český Krumlov,6,Day 7,21.9,13.8,Sunny,sun,97,12,7
+czechia-karlovy-vary,czechia,Karlovy Vary,0,Today,21.1,13.6,Partly cloudy,cloud-sun,9,25,10
+czechia-karlovy-vary,czechia,Karlovy Vary,1,Tomorrow,13.7,6.0,Sunny,sun,23,13,1
+czechia-karlovy-vary,czechia,Karlovy Vary,2,Day 3,13.8,4.6,Partly cloudy,cloud-sun,12,22,7
+czechia-karlovy-vary,czechia,Karlovy Vary,3,Day 4,15.8,7.3,Sunny,sun,62,21,3
+czechia-karlovy-vary,czechia,Karlovy Vary,4,Day 5,26.8,19.7,Showers,cloud-rain,92,25,10
+czechia-karlovy-vary,czechia,Karlovy Vary,5,Day 6,16.7,9.4,Showers,cloud-rain,59,15,6
+czechia-karlovy-vary,czechia,Karlovy Vary,6,Day 7,25.7,16.0,Partly cloudy,cloud-sun,22,16,5
+czechia-brno,czechia,Brno,0,Today,26.5,17.1,Sunny,sun,22,37,8
+czechia-brno,czechia,Brno,1,Tomorrow,24.6,17.6,Partly cloudy,cloud-sun,3,13,10
+czechia-brno,czechia,Brno,2,Day 3,20.6,10.2,Sunny,sun,73,9,4
+czechia-brno,czechia,Brno,3,Day 4,28.5,20.7,Partly cloudy,cloud-sun,46,21,4
+czechia-brno,czechia,Brno,4,Day 5,30.4,22.8,Sunny,sun,31,15,8
+czechia-brno,czechia,Brno,5,Day 6,25.5,17.6,Sunny,sun,98,8,5
+czechia-brno,czechia,Brno,6,Day 7,23.4,16.6,Sunny,sun,92,36,6
+czechia-bohemian-switzerland,czechia,Bohemian Switzerland,0,Today,22.6,11.9,Heavy rain,cloud-lightning,71,27,10
+czechia-bohemian-switzerland,czechia,Bohemian Switzerland,1,Tomorrow,26.2,18.0,Sunny,sun,47,12,2
+czechia-bohemian-switzerland,czechia,Bohemian Switzerland,2,Day 3,24.3,17.6,Partly cloudy,cloud-sun,81,5,2
+czechia-bohemian-switzerland,czechia,Bohemian Switzerland,3,Day 4,27.9,18.7,Heavy rain,cloud-lightning,57,25,3
+czechia-bohemian-switzerland,czechia,Bohemian Switzerland,4,Day 5,22.6,12.4,Sunny,sun,15,7,4
+czechia-bohemian-switzerland,czechia,Bohemian Switzerland,5,Day 6,28.8,18.7,Showers,cloud-rain,43,33,9
+czechia-bohemian-switzerland,czechia,Bohemian Switzerland,6,Day 7,23.9,15.6,Sunny,sun,7,20,9

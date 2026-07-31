@@ -1,0 +1,51 @@
+offer_id,country_id,country,type,title,discount_pct,code,valid_until,min_spend_inr,partner,terms
+of0001,india,India,Flight,Up to 15% off return fares,15,FLIIN15,2026-11-13,49000,SkyFare,One redemption per user. Cannot be combined with other offers.
+of0002,india,India,Insurance,Flat 19% off annual multi-trip cover,19,INSIN19,2026-09-16,52000,SafeTrip,One redemption per user. Cannot be combined with other offers.
+of0003,thailand,Thailand,Activity,33% off top-rated experiences,33,ACTTH33,2026-12-16,24000,Wanderpass,One redemption per user. Cannot be combined with other offers.
+of0004,indonesia,Indonesia,Package,"Flight + hotel bundle, 14% cheaper",14,PACID14,2026-10-19,48000,GlobeBundle,One redemption per user. Cannot be combined with other offers.
+of0005,japan,Japan,Hotel,Save 29% on stays of 3+ nights,29,HOTJP29,2026-11-22,7000,StayNest,One redemption per user. Cannot be combined with other offers.
+of0006,singapore,Singapore,Flight,Up to 19% off return fares,19,FLISG19,2026-10-19,45000,SkyFare,One redemption per user. Cannot be combined with other offers.
+of0007,singapore,Singapore,Insurance,Flat 15% off annual multi-trip cover,15,INSSG15,2026-11-28,35000,SafeTrip,One redemption per user. Cannot be combined with other offers.
+of0008,uae,United Arab Emirates,Activity,32% off top-rated experiences,32,ACTAE32,2026-10-15,45000,Wanderpass,One redemption per user. Cannot be combined with other offers.
+of0009,france,France,Package,"Flight + hotel bundle, 23% cheaper",23,PACFR23,2026-09-27,14000,GlobeBundle,One redemption per user. Cannot be combined with other offers.
+of0010,italy,Italy,Hotel,Save 16% on stays of 3+ nights,16,HOTIT16,2026-12-20,52000,StayNest,One redemption per user. Cannot be combined with other offers.
+of0011,spain,Spain,Flight,Up to 20% off return fares,20,FLIES20,2026-12-26,11000,SkyFare,One redemption per user. Cannot be combined with other offers.
+of0012,spain,Spain,Insurance,Flat 25% off annual multi-trip cover,25,INSES25,2026-12-22,53000,SafeTrip,One redemption per user. Cannot be combined with other offers.
+of0013,uk,United Kingdom,Activity,25% off top-rated experiences,25,ACTGB25,2026-08-24,47000,Wanderpass,One redemption per user. Cannot be combined with other offers.
+of0014,switzerland,Switzerland,Package,"Flight + hotel bundle, 24% cheaper",24,PACCH24,2026-11-14,18000,GlobeBundle,One redemption per user. Cannot be combined with other offers.
+of0015,greece,Greece,Hotel,Save 19% on stays of 3+ nights,19,HOTGR19,2026-12-14,47000,StayNest,One redemption per user. Cannot be combined with other offers.
+of0016,turkey,Türkiye,Flight,Up to 18% off return fares,18,FLITR18,2026-08-15,27000,SkyFare,One redemption per user. Cannot be combined with other offers.
+of0017,turkey,Türkiye,Insurance,Flat 22% off annual multi-trip cover,22,INSTR22,2026-12-25,41000,SafeTrip,One redemption per user. Cannot be combined with other offers.
+of0018,portugal,Portugal,Activity,14% off top-rated experiences,14,ACTPT14,2026-11-27,57000,Wanderpass,One redemption per user. Cannot be combined with other offers.
+of0019,germany,Germany,Package,"Flight + hotel bundle, 16% cheaper",16,PACDE16,2026-11-24,35000,GlobeBundle,One redemption per user. Cannot be combined with other offers.
+of0020,netherlands,Netherlands,Hotel,Save 30% on stays of 3+ nights,30,HOTNL30,2026-11-21,10000,StayNest,One redemption per user. Cannot be combined with other offers.
+of0021,usa,United States,Flight,Up to 21% off return fares,21,FLIUS21,2026-10-14,40000,SkyFare,One redemption per user. Cannot be combined with other offers.
+of0022,usa,United States,Insurance,Flat 25% off annual multi-trip cover,25,INSUS25,2026-12-12,5000,SafeTrip,One redemption per user. Cannot be combined with other offers.
+of0023,canada,Canada,Activity,22% off top-rated experiences,22,ACTCA22,2026-10-16,53000,Wanderpass,One redemption per user. Cannot be combined with other offers.
+of0024,mexico,Mexico,Package,"Flight + hotel bundle, 13% cheaper",13,PACMX13,2026-09-21,45000,GlobeBundle,One redemption per user. Cannot be combined with other offers.
+of0025,brazil,Brazil,Hotel,Save 29% on stays of 3+ nights,29,HOTBR29,2026-08-13,22000,StayNest,One redemption per user. Cannot be combined with other offers.
+of0026,argentina,Argentina,Flight,Up to 20% off return fares,20,FLIAR20,2026-12-16,37000,SkyFare,One redemption per user. Cannot be combined with other offers.
+of0027,argentina,Argentina,Insurance,Flat 15% off annual multi-trip cover,15,INSAR15,2026-12-25,31000,SafeTrip,One redemption per user. Cannot be combined with other offers.
+of0028,peru,Peru,Activity,21% off top-rated experiences,21,ACTPE21,2026-09-21,53000,Wanderpass,One redemption per user. Cannot be combined with other offers.
+of0029,australia,Australia,Package,"Flight + hotel bundle, 22% cheaper",22,PACAU22,2026-08-16,55000,GlobeBundle,One redemption per user. Cannot be combined with other offers.
+of0030,newzealand,New Zealand,Hotel,Save 27% on stays of 3+ nights,27,HOTNZ27,2026-08-15,48000,StayNest,One redemption per user. Cannot be combined with other offers.
+of0031,southafrica,South Africa,Flight,Up to 12% off return fares,12,FLIZA12,2026-11-26,20000,SkyFare,One redemption per user. Cannot be combined with other offers.
+of0032,southafrica,South Africa,Insurance,Flat 22% off annual multi-trip cover,22,INSZA22,2026-09-21,44000,SafeTrip,One redemption per user. Cannot be combined with other offers.
+of0033,egypt,Egypt,Activity,27% off top-rated experiences,27,ACTEG27,2026-09-16,56000,Wanderpass,One redemption per user. Cannot be combined with other offers.
+of0034,morocco,Morocco,Package,"Flight + hotel bundle, 9% cheaper",9,PACMA9,2026-11-14,16000,GlobeBundle,One redemption per user. Cannot be combined with other offers.
+of0035,kenya,Kenya,Hotel,Save 22% on stays of 3+ nights,22,HOTKE22,2026-08-23,18000,StayNest,One redemption per user. Cannot be combined with other offers.
+of0036,tanzania,Tanzania,Flight,Up to 14% off return fares,14,FLITZ14,2026-09-27,17000,SkyFare,One redemption per user. Cannot be combined with other offers.
+of0037,tanzania,Tanzania,Insurance,Flat 17% off annual multi-trip cover,17,INSTZ17,2026-12-11,16000,SafeTrip,One redemption per user. Cannot be combined with other offers.
+of0038,vietnam,Vietnam,Activity,33% off top-rated experiences,33,ACTVN33,2026-10-23,24000,Wanderpass,One redemption per user. Cannot be combined with other offers.
+of0039,malaysia,Malaysia,Package,"Flight + hotel bundle, 24% cheaper",24,PACMY24,2026-11-27,16000,GlobeBundle,One redemption per user. Cannot be combined with other offers.
+of0040,srilanka,Sri Lanka,Hotel,Save 27% on stays of 3+ nights,27,HOTLK27,2026-11-16,56000,StayNest,One redemption per user. Cannot be combined with other offers.
+of0041,nepal,Nepal,Flight,Up to 13% off return fares,13,FLINP13,2026-12-27,29000,SkyFare,One redemption per user. Cannot be combined with other offers.
+of0042,nepal,Nepal,Insurance,Flat 21% off annual multi-trip cover,21,INSNP21,2026-08-22,18000,SafeTrip,One redemption per user. Cannot be combined with other offers.
+of0043,maldives,Maldives,Activity,12% off top-rated experiences,12,ACTMV12,2026-08-21,30000,Wanderpass,One redemption per user. Cannot be combined with other offers.
+of0044,philippines,Philippines,Package,"Flight + hotel bundle, 12% cheaper",12,PACPH12,2026-09-18,21000,GlobeBundle,One redemption per user. Cannot be combined with other offers.
+of0045,southkorea,South Korea,Hotel,Save 27% on stays of 3+ nights,27,HOTKR27,2026-08-16,24000,StayNest,One redemption per user. Cannot be combined with other offers.
+of0046,china,China,Flight,Up to 22% off return fares,22,FLICN22,2026-11-24,18000,SkyFare,One redemption per user. Cannot be combined with other offers.
+of0047,china,China,Insurance,Flat 16% off annual multi-trip cover,16,INSCN16,2026-09-19,32000,SafeTrip,One redemption per user. Cannot be combined with other offers.
+of0048,iceland,Iceland,Activity,29% off top-rated experiences,29,ACTIS29,2026-12-27,50000,Wanderpass,One redemption per user. Cannot be combined with other offers.
+of0049,norway,Norway,Package,"Flight + hotel bundle, 10% cheaper",10,PACNO10,2026-08-28,33000,GlobeBundle,One redemption per user. Cannot be combined with other offers.
+of0050,czechia,Czechia,Hotel,Save 13% on stays of 3+ nights,13,HOTCZ13,2026-11-13,26000,StayNest,One redemption per user. Cannot be combined with other offers.

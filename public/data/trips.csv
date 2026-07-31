@@ -1,0 +1,13 @@
+trip_id,title,country_id,country,city_id,city,start_date,end_date,nights,travellers,style,status,planning_progress_pct,budget_inr,spent_inr,hotel_id,hotel_name,cover_tags,notes
+trip-001,Goa Beach Escape,india,India,india-goa,Goa,2026-08-01,2026-08-06,5,2,Budget,upcoming,60,96000,52282,india-h10,Zostel Goa (Anjuna),beach|nightlife|relax,
+trip-002,Manali Snow Run,india,India,india-manali,Manali,2026-08-09,2026-08-14,5,3,Standard,upcoming,40,142000,53539,india-h07,The Himalayan,mountains|snow|adventure,
+trip-003,Paris in Autumn,france,France,france-paris,Paris,2026-08-25,2026-09-01,6,2,Luxury,upcoming,20,468000,89816,france-h03,Hôtel Le Meurice,art|romance|food,
+trip-004,Swiss Alps Rail Loop,switzerland,Switzerland,switzerland-zermatt,Zermatt,2026-05-04,2026-05-12,8,2,Luxury,completed,100,512000,469596,switzerland-h02,Mont Cervin Palace,mountains|snow|scenic,
+trip-005,Bali Wellness Reset,indonesia,Indonesia,indonesia-ubud,Ubud,2026-03-11,2026-03-19,8,1,Standard,completed,100,168000,155947,indonesia-h02,COMO Shambhala Estate,wellness|nature|culture,
+trip-006,Tokyo & Kyoto,japan,Japan,japan-tokyo,Tokyo,2025-11-02,2025-11-12,10,2,Standard,completed,100,386000,396668,japan-h02,Park Hyatt Tokyo,cities|food|shopping,
+trip-007,Dubai Long Weekend,uae,United Arab Emirates,uae-dubai,Dubai,2025-12-19,2025-12-23,4,4,Standard,completed,100,214000,190289,uae-h03,Bulgari Resort Dubai,luxury|shopping|desert,
+trip-008,Maldives Anniversary,maldives,Maldives,maldives-male-atoll,Malé Atoll,2025-09-08,2025-09-13,5,2,Luxury,completed,100,640000,588075,maldives-h05,One&Only Reethi Rah,beach|luxury|diving,
+trip-009,Vietnam Street Food Trail,vietnam,Vietnam,vietnam-hanoi,Hanoi,2025-06-14,2025-06-24,10,2,Budget,completed,100,148000,136484,vietnam-h10,Old Quarter View Hostel,food|culture|cities,
+trip-010,Kerala Backwaters,india,India,india-kochi,Kochi,2025-02-07,2025-02-13,6,4,Standard,completed,100,132000,138073,india-h06,Brunton Boatyard,backwaters|food|heritage,
+trip-011,Rajasthan Forts Circuit,india,India,india-jaipur,Jaipur,2024-11-15,2024-11-23,8,2,Standard,completed,100,118000,113488,india-h03,Rambagh Palace,heritage|shopping|photography,
+trip-012,Singapore Family Break,singapore,Singapore,singapore-marina-bay,Marina Bay,2024-06-02,2024-06-08,6,4,Standard,completed,100,268000,259225,singapore-h02,Raffles Singapore,architecture|family|nightlife,

@@ -1,0 +1,35 @@
+currency_code,currency_name,symbol,inr_per_unit,countries
+INR,Indian Rupee,₹,1.0,India
+AED,UAE Dirham,د.إ,24.1,United Arab Emirates
+ARS,Argentine Peso,$,0.086,Argentina
+AUD,Australian Dollar,A$,57.6,Australia
+BRL,Brazilian Real,R$,15.9,Brazil
+CAD,Canadian Dollar,C$,63.8,Canada
+CHF,Swiss Franc,CHF,101.2,Switzerland
+CNY,Chinese Yuan,¥,12.1,China
+CZK,Czech Koruna,Kč,3.85,Czechia
+EGP,Egyptian Pound,E£,1.82,Egypt
+EUR,Euro,€,94.5,"France, Italy, Spain, Greece, Portugal, Germany, Netherlands"
+GBP,Pound Sterling,£,110.4,United Kingdom
+IDR,Indonesian Rupiah,Rp,0.0053,Indonesia
+ISK,Icelandic Krona,kr,0.62,Iceland
+JPY,Japanese Yen,¥,0.57,Japan
+KES,Kenyan Shilling,KSh,0.68,Kenya
+KRW,South Korean Won,₩,0.063,South Korea
+LKR,Sri Lankan Rupee,Rs,0.29,Sri Lanka
+MAD,Moroccan Dirham,DH,8.75,Morocco
+MVR,Maldivian Rufiyaa,Rf,5.68,Maldives
+MXN,Mexican Peso,$,4.35,Mexico
+MYR,Malaysian Ringgit,RM,19.8,Malaysia
+NOK,Norwegian Krone,kr,8.35,Norway
+NPR,Nepalese Rupee,रु,0.625,Nepal
+NZD,New Zealand Dollar,NZ$,52.9,New Zealand
+PEN,Peruvian Sol,S/,23.3,Peru
+PHP,Philippine Peso,₱,1.52,Philippines
+SGD,Singapore Dollar,S$,65.2,Singapore
+THB,Thai Baht,฿,2.45,Thailand
+TRY,Turkish Lira,₺,2.55,Türkiye
+TZS,Tanzanian Shilling,TSh,0.033,Tanzania
+USD,US Dollar,$,87.4,United States
+VND,Vietnamese Dong,₫,0.0034,Vietnam
+ZAR,South African Rand,R,4.85,South Africa

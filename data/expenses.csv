@@ -1,0 +1,61 @@
+expense_id,trip_id,country_id,category,amount_inr,budgeted_inr,date,payment_method
+ex0001,trip-001,india,Flights,20188,36480,2026-08-01,Forex card
+ex0002,trip-001,india,Hotels,17474,30720,2026-08-01,Cash
+ex0003,trip-001,india,Activities,8216,14400,2026-08-01,Cash
+ex0004,trip-001,india,Food,5073,9600,2026-08-01,Credit card
+ex0005,trip-001,india,Transport,2397,4800,2026-08-01,Credit card
+ex0006,trip-002,india,Flights,21420,53960,2026-08-09,Credit card
+ex0007,trip-002,india,Hotels,16650,45440,2026-08-09,Forex card
+ex0008,trip-002,india,Activities,7432,21300,2026-08-09,Cash
+ex0009,trip-002,india,Food,5109,14200,2026-08-09,UPI
+ex0010,trip-002,india,Transport,2975,7100,2026-08-09,Forex card
+ex0011,trip-003,france,Flights,36047,177840,2026-08-25,Forex card
+ex0012,trip-003,france,Hotels,26190,149760,2026-08-25,Credit card
+ex0013,trip-003,france,Activities,15375,70200,2026-08-25,UPI
+ex0014,trip-003,france,Food,8936,46800,2026-08-25,Cash
+ex0015,trip-003,france,Transport,4100,23400,2026-08-25,Cash
+ex0016,trip-004,switzerland,Flights,155359,194560,2026-05-04,UPI
+ex0017,trip-004,switzerland,Hotels,148392,163840,2026-05-04,Credit card
+ex0018,trip-004,switzerland,Activities,80091,76800,2026-05-04,Credit card
+ex0019,trip-004,switzerland,Food,43228,51200,2026-05-04,Credit card
+ex0020,trip-004,switzerland,Transport,23102,25600,2026-05-04,Cash
+ex0021,trip-005,indonesia,Flights,58157,63840,2026-03-11,UPI
+ex0022,trip-005,indonesia,Hotels,42938,53760,2026-03-11,Credit card
+ex0023,trip-005,indonesia,Activities,25808,25200,2026-03-11,Credit card
+ex0024,trip-005,indonesia,Food,13403,16800,2026-03-11,Forex card
+ex0025,trip-005,indonesia,Transport,8535,8400,2026-03-11,Cash
+ex0026,trip-006,japan,Flights,129599,146680,2025-11-02,Cash
+ex0027,trip-006,japan,Hotels,117204,123520,2025-11-02,Credit card
+ex0028,trip-006,japan,Activities,52710,57900,2025-11-02,UPI
+ex0029,trip-006,japan,Food,43148,38600,2025-11-02,Cash
+ex0030,trip-006,japan,Transport,18557,19300,2025-11-02,Forex card
+ex0031,trip-007,uae,Flights,82476,81320,2025-12-19,UPI
+ex0032,trip-007,uae,Hotels,67659,68480,2025-12-19,UPI
+ex0033,trip-007,uae,Activities,26190,32100,2025-12-19,UPI
+ex0034,trip-007,uae,Food,21467,21400,2025-12-19,UPI
+ex0035,trip-007,uae,Transport,9365,10700,2025-12-19,Credit card
+ex0036,trip-008,maldives,Flights,194699,243200,2025-09-08,Cash
+ex0037,trip-008,maldives,Hotels,197142,204800,2025-09-08,UPI
+ex0038,trip-008,maldives,Activities,91985,96000,2025-09-08,Cash
+ex0039,trip-008,maldives,Food,67490,64000,2025-09-08,Cash
+ex0040,trip-008,maldives,Transport,26029,32000,2025-09-08,Credit card
+ex0041,trip-009,vietnam,Flights,52675,56240,2025-06-14,Cash
+ex0042,trip-009,vietnam,Hotels,38295,47360,2025-06-14,Forex card
+ex0043,trip-009,vietnam,Activities,20506,22200,2025-06-14,Cash
+ex0044,trip-009,vietnam,Food,15026,14800,2025-06-14,UPI
+ex0045,trip-009,vietnam,Transport,6383,7400,2025-06-14,Credit card
+ex0046,trip-010,india,Flights,58413,50160,2025-02-07,UPI
+ex0047,trip-010,india,Hotels,47174,42240,2025-02-07,Credit card
+ex0048,trip-010,india,Activities,17685,19800,2025-02-07,UPI
+ex0049,trip-010,india,Food,13738,13200,2025-02-07,Cash
+ex0050,trip-010,india,Transport,7014,6600,2025-02-07,Cash
+ex0051,trip-011,india,Flights,44167,44840,2024-11-15,Credit card
+ex0052,trip-011,india,Hotels,35986,37760,2024-11-15,UPI
+ex0053,trip-011,india,Activities,15988,17700,2024-11-15,Forex card
+ex0054,trip-011,india,Food,9796,11800,2024-11-15,UPI
+ex0055,trip-011,india,Transport,6446,5900,2024-11-15,Cash
+ex0056,trip-012,singapore,Flights,93323,101840,2024-06-02,Cash
+ex0057,trip-012,singapore,Hotels,85320,85760,2024-06-02,UPI
+ex0058,trip-012,singapore,Activities,39201,40200,2024-06-02,Cash
+ex0059,trip-012,singapore,Food,26205,26800,2024-06-02,Credit card
+ex0060,trip-012,singapore,Transport,13013,13400,2024-06-02,Credit card

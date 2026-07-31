@@ -1,0 +1,31 @@
+airline_code,name,type,rating,baggage_checked_kg,baggage_cabin_kg
+AI,Air India,Full service,4.0,30,10
+6E,IndiGo,Low cost,4.2,15,7
+UK,Vistara,Full service,4.4,30,10
+SG,SpiceJet,Low cost,3.6,15,7
+EK,Emirates,Full service,4.7,30,10
+QR,Qatar Airways,Full service,4.8,30,10
+EY,Etihad Airways,Full service,4.5,30,10
+SQ,Singapore Airlines,Full service,4.8,30,10
+TG,Thai Airways,Full service,4.3,30,10
+CX,Cathay Pacific,Full service,4.5,30,10
+LH,Lufthansa,Full service,4.3,30,10
+BA,British Airways,Full service,4.1,30,10
+AF,Air France,Full service,4.2,30,10
+KL,KLM,Full service,4.3,30,10
+TK,Turkish Airlines,Full service,4.4,30,10
+QF,Qantas,Full service,4.5,30,10
+NZ,Air New Zealand,Full service,4.6,30,10
+JL,Japan Airlines,Full service,4.7,30,10
+KE,Korean Air,Full service,4.5,30,10
+MH,Malaysia Airlines,Full service,4.1,30,10
+VN,Vietnam Airlines,Full service,4.2,30,10
+UL,SriLankan Airlines,Full service,4.0,30,10
+ET,Ethiopian Airlines,Full service,4.1,30,10
+KQ,Kenya Airways,Full service,4.0,30,10
+MS,EgyptAir,Full service,3.9,30,10
+SV,Saudia,Full service,4.0,30,10
+DL,Delta Air Lines,Full service,4.2,30,10
+UA,United Airlines,Full service,4.0,30,10
+AC,Air Canada,Full service,4.1,30,10
+LA,LATAM Airlines,Full service,4.2,30,10
