@@ -1,0 +1,173 @@
+"""Agent loop tests (Gemini is faked with real SDK response objects) and a Streamlit AppTest."""
+
+from pathlib import Path
+
+import pytest
+from google.genai import types
+
+from tripfoundry.agent import OfflineAgent, run_turn, system_prompt
+from tripfoundry.tools import Toolbox
+
+APP = str(Path(__file__).resolve().parent.parent / "streamlit_app.py")
+
+
+def _call(name, args, call_id):
+    return types.GenerateContentResponse(candidates=[types.Candidate(content=types.Content(
+        role="model", parts=[types.Part(function_call=types.FunctionCall(name=name, args=args, id=call_id))]))])
+
+
+def _text(text):
+    return types.GenerateContentResponse(candidates=[types.Candidate(content=types.Content(
+        role="model", parts=[types.Part.from_text(text=text)]))])
+
+
+class FakeModels:
+    def __init__(self, script):
+        self.script = list(script)
+        self.requests = []
+
+    def generate_content(self, *, model, contents, config):
+        self.requests.append({"model": model, "contents": list(contents), "config": config})
+        step = self.script.pop(0)
+        if isinstance(step, Exception):
+            raise step
+        return step
+
+
+class FakeClient:
+    def __init__(self, script):
+        self.models = FakeModels(script)
+
+
+# --------------------------------------------------------------------------- Gemini loop
+
+
+def test_gemini_tool_loop_runs_tools_and_returns_answer():
+    client = FakeClient([
+        _call("search_flights", {"destination": "Japan", "origin": "Mumbai"}, "c1"),
+        _call("plan_trip", {"destination": "Japan", "days": 5, "budget_inr": 600000, "style": "auto"}, "c2"),
+        _text("Here's your 5-day Japan plan."),
+    ])
+    steps = []
+    result = run_turn("5 days in Japan under 6 lakh", [], gemini_client=client, model="test-model",
+                      defaults={"origin": "BOM", "travellers": 2}, on_step=steps.append)
+    assert result.mode == "gemini" and result.reply == "Here's your 5-day Japan plan."
+    assert [s["tool"] for s in steps] == ["search_flights", "plan_trip"]
+    assert result.plan and result.plan["days"] == 5 and result.plan["within_budget"]
+
+    reqs = client.models.requests
+    assert len(reqs) == 3 and reqs[0]["model"] == "test-model"
+    tools = reqs[0]["config"].tools[0].function_declarations
+    assert {t.name for t in tools} >= {"plan_trip", "search_flights", "recommend_destinations"}
+    # Second request carries the model's call and our function response (role user, same id).
+    second = reqs[1]["contents"]
+    assert second[-2].role == "model" and second[-2].parts[0].function_call.name == "search_flights"
+    fr = second[-1].parts[0].function_response
+    assert second[-1].role == "user" and fr.name == "search_flights" and fr.id == "c1"
+    assert fr.response["result"]["flights"]
+    # The model sees the compact plan, not the full payload.
+    plan_view = reqs[2]["contents"][-1].parts[0].function_response.response["result"]
+    assert "days_outline" in plan_view and "itinerary" not in plan_view
+
+
+def test_gemini_history_is_passed_as_turns():
+    client = FakeClient([_text("Sure.")])
+    history = [{"role": "user", "content": "plan japan"}, {"role": "assistant", "content": "Done."}]
+    run_turn("thanks", history, gemini_client=client)
+    contents = client.models.requests[0]["contents"]
+    assert [c.role for c in contents] == ["user", "model", "user"]
+
+
+def test_gemini_failure_falls_back_to_offline():
+    client = FakeClient([RuntimeError("quota exceeded")])
+    result = run_turn("plan 4 days in bali", [], gemini_client=client)
+    assert result.mode == "offline" and "quota exceeded" in result.notice
+    assert result.plan and result.plan["country"] == "Indonesia"
+
+
+def test_gemini_stops_calling_tools_after_max_rounds():
+    script = [_call("get_weather", {"destination": "Japan"}, f"c{i}") for i in range(6)] + [_text("Final.")]
+    client = FakeClient(script)
+    result = run_turn("weather?", [], gemini_client=client)
+    assert result.reply == "Final."
+    last_config = client.models.requests[-1]["config"]
+    assert last_config.tool_config.function_calling_config.mode == "NONE"
+
+
+def test_system_prompt_mentions_plan_on_screen():
+    box = Toolbox()
+    plan = box.call("plan_trip", {"destination": "Japan", "days": 5})
+    prompt = system_prompt({"origin": "DEL", "travellers": 2}, plan)
+    assert "Plan currently on screen" in prompt and "Japan" in prompt and "New Delhi" in prompt
+
+
+# --------------------------------------------------------------------------- offline agent
+
+
+def _chat(messages, defaults=None):
+    history, plan, results = [], None, []
+    for msg in messages:
+        r = run_turn(msg, history, defaults=defaults or {"origin": "DEL", "travellers": 2}, current_plan=plan)
+        plan = r.plan or plan
+        history += [{"role": "user", "content": msg}, {"role": "assistant", "content": r.reply}]
+        results.append((r, plan))
+    return results
+
+
+def test_offline_conversation_with_follow_ups():
+    res = _chat(["Plan 7 days in Japan for 2 from Mumbai", "make it cheaper", "make it 5 days",
+                 "what's the weather like?", "do I need a visa?"])
+    first, cheaper, shorter, weather, visa = res
+    assert first[1]["days"] == 7 and first[1]["origin"] == "BOM" and first[1]["style"] == "Standard"
+    assert cheaper[1]["style"] == "Budget" and cheaper[1]["cost"]["total_inr"] < first[1]["cost"]["total_inr"]
+    assert shorter[1]["days"] == 5 and shorter[1]["style"] == "Budget"
+    assert weather[0].trace[0]["tool"] == "get_weather" and "Tokyo" in weather[0].reply
+    assert visa[0].trace[0]["tool"] == "destination_info" and "e-Visa" in visa[0].reply
+
+
+def test_offline_already_cheapest_and_unknown_place():
+    res = _chat(["plan 5 days in japan, budget style", "make it cheaper", "plan a trip to atlantis"])
+    assert "already the cheapest" in res[1][0].reply and not res[1][0].trace
+    assert "Atlantis" in res[2][0].reply and not res[2][0].trace
+    assert res[2][1]["country"] == "Japan"  # the plan on screen is untouched
+
+
+@pytest.mark.parametrize("message, tool", [
+    ("where should i go in december for beaches under 1.5 lakh", "recommend_destinations"),
+    ("japan vs south korea", "compare_budget_styles"),
+    ("packing list for ladakh in october", "packing_list"),
+    ("how much is ₹50,000 in thailand?", "convert_currency"),
+    ("cheap flights to dubai", "search_flights"),
+    ("hotels in kyoto", "search_hotels"),
+    ("budget for 10 days in vietnam for 3", "compare_budget_styles"),
+])
+def test_offline_intents_use_tools(message, tool):
+    r = run_turn(message, [])
+    assert tool in [s["tool"] for s in r.trace]
+    assert all(s["ok"] for s in r.trace)
+    assert len(r.reply) > 40
+
+
+def test_offline_asks_for_destination_when_missing():
+    reply = OfflineAgent().run([], "do I need a visa?", Toolbox(), {}, None)
+    assert "Which destination" in reply
+
+
+# --------------------------------------------------------------------------- Streamlit app
+
+
+def test_streamlit_app_end_to_end(monkeypatch):
+    from streamlit.testing.v1 import AppTest
+
+    monkeypatch.delenv("GEMINI_API_KEY", raising=False)
+    monkeypatch.delenv("GOOGLE_API_KEY", raising=False)
+    at = AppTest.from_file(APP, default_timeout=60).run()
+    assert not at.exception
+    at.button(key="suggest-0").click().run()
+    assert not at.exception
+    assert at.session_state.plan["country"] == "Japan"
+    assert [t.label for t in at.tabs][:2] == ["📅 Itinerary", "🏨 Flight & stays"]
+    at.chat_input[0].set_value("make it 4 days").run()
+    assert not at.exception and at.session_state.plan["days"] == 4
+    at.chat_input[0].set_value("japan vs south korea").run()
+    assert not at.exception and len(at.session_state.messages) == 6

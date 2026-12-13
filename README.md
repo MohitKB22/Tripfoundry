@@ -1,193 +1,123 @@
-# AI Travel Planner
+# ✈️ Tripfoundry — Agentic AI Travel Planner
 
-**Plan smarter. Travel better.**
+Tell it where, how long and your budget. The agent searches flights, hotels, weather and visa rules, then builds and costs a day-by-day trip — and you refine it in plain English (*"make it cheaper"*, *"5 days instead"*).
 
-A production-ready agentic travel planning application. It ships with a curated CSV dataset of **40 countries, 211 cities, 400 hotels, 314 attractions and 1,764 flight fares**, and a deterministic planning engine that turns a one-line brief into a costed, day-by-day itinerary — with no API key, no backend and no network calls.
+Built with **Streamlit** and **Google Gemini** (function calling), on a curated dataset of **40 countries, 211 cities, 400 hotels, 314 attractions and 1,764 flight fares** from six Indian cities.
 
----
-
-## Quick start
-
-```bash
-npm install
-npm run dev          # http://localhost:5173
-```
-
-Requires Node 18 or newer.
-
-```bash
-npm run build        # production build into dist/
-npm run preview      # serve the production build on :4173
-npm run verify       # lint + 75 unit tests + production build
-```
+![Tripfoundry: chat with the agent on the left, live trip plan on the right](docs/screenshot.png)
 
 ---
 
-## What's in it
+## Features
 
-### 17 fully-built pages
+- **Chat + live plan** — talk to the agent on the left; the plan panel on the right updates with every change.
+- **Real agent loop** — Gemini decides which tools to call, reads the results and calls more until it can answer. Every step is shown under the reply ("🔧 agent steps").
+- **Complete trip plans** — route across cities, day-by-day itinerary, hotels per city, flight, visa, cost breakdown, weather chart and packing checklist. Download as Markdown.
+- **Budget-aware** — give a budget and it picks the most comfortable style (Budget / Standard / Luxury) that fits, and tells you if it can't.
+- **Works without an API key** — a built-in offline planner uses the same tools, so the demo never breaks. Add a Gemini key to switch on the LLM agent.
 
-| Page | What it does |
+## How the agent works
+
+```
+user message ─▶ Gemini (system prompt + 9 tool declarations)
+                   │  function call, e.g. plan_trip(destination="Japan", days=7, budget_inr=600000)
+                   ▼
+               Toolbox ──▶ planner / dataset (CSV)  ──▶ result back to Gemini
+                   │                                        (loop, up to 6 rounds)
+                   ▼
+               final answer  +  latest plan ─▶ plan panel
+```
+
+| Tool | What it does |
 |---|---|
-| **Dashboard** | Stats, world map of popular destinations, spending donut, upcoming trips, weather, live activity feed, inline AI assistant |
-| **Trip Planner** | Four-step wizard → generated itinerary, hotel, flight, full cost breakdown |
-| **My Trips** | Grid and table views, search, sort, delete, progress tracking |
-| **Trip Detail** | Itinerary, budget with expense entry, stays, interactive packing list, documents, notes |
-| **Explore Destinations** | Faceted search over 40 countries — continent, month, budget, 26 interest tags, world map |
-| **Destination Guide** | Six tabs: overview, cities, 10 hotels, things to do, full climate, practical (visa/money/power/safety) |
-| **Flights** | Origin/destination search, price + stops + airline filters, five sort orders, price-by-airline chart |
-| **Hotels** | All 400 properties, filters for price, stars, rating, 17 property types and amenities |
-| **Weather** | 7-day forecast, 12-month climate charts, month-by-month table, multi-city comparison |
-| **AI Assistant** | Full chat with 17 intents and rich structured answers |
-| **Budget Planner** | Budget/Standard/Luxury costing, currency conversion, savings tips, actual-vs-planned |
-| **Itineraries** | Every saved trip expanded day by day, exportable as text |
-| **Documents** | Passport/visa/insurance tracking with expiry warnings |
-| **Analytics** | Spend trends, seasonality, category and continent splits, ranked destinations, travel map |
-| **Offers & Deals** | 50 promo codes with one-click copy |
-| **Saved Items** | Shortlisted destinations, hotels, flights, experiences and offers |
-| **Settings** | Profile, travel defaults, theme, regional, notifications, privacy, plan, dataset browser |
+| `recommend_destinations` | Ranks the 40 countries for interests, month, party size and budget |
+| `destination_info` | Country facts, cities, top attractions, visa rules for Indian passports, deals |
+| `search_flights` | Return fares from DEL / BOM / BLR / MAA / HYD / CCU, sortable |
+| `search_hotels` | Hotels by city, style band or max nightly price |
+| `get_weather` | 12-month climate and best months for a city |
+| `plan_trip` | Builds the full costed itinerary (renders in the plan panel) |
+| `compare_budget_styles` | Same trip at Budget / Standard / Luxury vs. your budget |
+| `packing_list` | Checklist from destination tags, season and trip length |
+| `convert_currency` | Converts between INR and 30+ currencies |
 
-### The AI engine
+If Gemini is unreachable (bad key, quota, network), the turn is answered by the offline agent and the reply says so.
 
-Rule-based, deterministic, and entirely offline (`src/lib/ai/`):
-
-- **`nlu.js`** — intent classification across 17 intents plus entity extraction for place, duration, party size, month, budget (`₹1.5 lakh`, `80k`, `under 50,000`), interests and travel style.
-- **`vocab.js`** — place vocabulary with informal aliases, so *"bali"* → Indonesia, *"nyc"* → USA, *"the uk"* → United Kingdom.
-- **`planner.js`** — itinerary generation, multi-city routing, price-band hotel selection, flight selection, cost modelling, budget optimisation, packing-list generation and best-time analysis.
-- **`engine.js`** — maps an intent to a structured reply: prose plus renderable blocks (itinerary, flights, hotels, budget, weather, comparison…).
-
-Ask it things like:
-
-```
-plan 7 days in japan for 2 people
-where should i go in december under 1 lakh
-japan vs south korea
-packing list for ladakh in october
-how much is ₹50,000 in thailand?
-best time to visit iceland
-```
-
----
-
-## The dataset — CSV is the source of truth
-
-Every row lives in a plain CSV file you can open in Excel, edit by hand, or diff in git.
-
-```
-data/
-├── countries.csv          40 rows × 30 cols
-├── cities.csv            211 rows × 12 cols
-├── hotels.csv            400 rows × 20 cols   (exactly 10 per country)
-├── attractions.csv       314 rows × 15 cols
-├── airlines.csv           30 rows ×  6 cols
-├── flights.csv         1,764 rows × 26 cols
-├── weather_monthly.csv 2,532 rows × 13 cols   (12 months × every city)
-├── weather_forecast.csv 1,477 rows × 12 cols  (7 days × every city)
-├── currencies.csv         34 rows ×  5 cols
-├── visa_rules.csv         40 rows × 10 cols
-├── offers.csv             50 rows × 11 cols
-├── packing_rules.csv      42 rows ×  7 cols
-├── trips.csv              12 rows × 19 cols   (demo seed)
-├── expenses.csv           60 rows ×  8 cols   (demo seed)
-└── documents.csv          21 rows ×  9 cols   (demo seed)
-```
-
-The same files are copied to `public/data/` so they're served alongside the app.
-
-### Editing the data
+## Run locally
 
 ```bash
-# 1. edit any file in /data with Excel or a text editor
-# 2. recompile the JS bundle the app imports
-npm run data:build
+git clone https://github.com/MohitKB22/Tripfoundry.git
+cd Tripfoundry
+pip install -r requirements.txt
+streamlit run streamlit_app.py
 ```
 
-### Regenerating from source
+To use Gemini locally, create `.streamlit/secrets.toml` (it's git-ignored):
 
-The CSVs are themselves generated from curated Python sources, which is where you add a new country:
+```toml
+GEMINI_API_KEY = "your-key"
+# GEMINI_MODEL = "gemini-flash-latest"   # optional
+```
+
+Or paste a key into the sidebar — it's kept only for that browser session. Get a free key at [Google AI Studio](https://aistudio.google.com/apikey).
+
+## Deploy on Streamlit Community Cloud
+
+1. Go to [share.streamlit.io](https://share.streamlit.io) and sign in with GitHub.
+2. Click **Create app** → **Yup, I have an app**.
+3. Repository `MohitKB22/Tripfoundry`, branch `main`, main file path `streamlit_app.py`.
+4. Open **Advanced settings** and paste into **Secrets**:
+   ```toml
+   GEMINI_API_KEY = "your-key"
+   ```
+   (Skip this to deploy in offline mode; you can add the key later from the app's settings.)
+5. Click **Save**, then **Deploy**. The first build takes a few minutes.
+
+## Configuration
+
+| Secret / env var | Default | Purpose |
+|---|---|---|
+| `GEMINI_API_KEY` (or `GOOGLE_API_KEY`) | — | Switches on the Gemini agent |
+| `GEMINI_MODEL` | `gemini-flash-latest` | Any Gemini model that supports function calling |
+
+## Project structure
+
+```
+streamlit_app.py        UI: chat, agent steps, live plan panel
+tripfoundry/
+├── agent.py            Gemini tool-calling loop, offline agent, fallback (run_turn)
+├── tools.py            The 9 tools, their JSON schemas and the Toolbox that runs them
+├── planner.py          Deterministic itinerary, routing, hotel bands and cost model
+├── nlu.py              Rule-based parsing for the offline agent (₹1.5 lakh, "a week", "from Mumbai"…)
+├── vocab.py            Place aliases ("bali", "nyc", "the uk") → dataset ids
+├── data.py             Typed, cached CSV access
+├── export.py           Markdown itinerary export
+└── fmt.py              Indian-style ₹ formatting
+data/                   The dataset (CSV is the source of truth)
+tools/                  Scripts that regenerate data/ from curated sources
+tests/                  107 pytest tests
+```
+
+## Dataset
+
+Every table is a plain CSV in `data/` — open it in Excel, edit it, diff it in git. All money is INR; list columns are pipe-separated (`beach|food`); flags are `0`/`1`.
+
+To regenerate the CSVs from the curated sources (`tools/source_countries.py`, `tools/source_hotels.py`):
 
 ```bash
-# edit tools/source_countries.py  (facts, cities, attractions)
-# edit tools/source_hotels.py     (10 hotels per country)
-npm run data:all      # rebuilds every CSV, then recompiles the JS bundle
+python tools/build_dataset.py   # deterministic; fails on dangling ids or a country without 10 hotels
 ```
 
-`tools/build_dataset.py` runs integrity checks as it writes and exits non-zero on any dangling foreign key, duplicate id, or country without exactly 10 hotels.
+Country facts, cities, hotel names, attractions and visa categories are real; prices, ratings, fares and weather figures are plausible synthetic values for demonstration. Always confirm visa rules with the official embassy before booking.
 
-### Schema notes
-
-- Multi-value columns (`tags`, `best_months`, `amenities`) are pipe-separated: `beach|food|nightlife`.
-- Boolean columns are `0` / `1`.
-- All money is stored in **INR**; `currencies.csv` carries the conversion rate for display.
-- Ids are stable slugs (`japan`, `japan-kyoto`, `japan-h01`), so hand-edits don't break references.
-- Every generated value is derived from a SHA-256 hash of its own key, so rebuilding the dataset produces byte-identical output.
-
----
-
-## Architecture
-
-```
-src/
-├── main.jsx                  entry — router + provider
-├── App.jsx                   routes + error boundary
-├── data/
-│   ├── index.js              indexes and query helpers (searchHotels, searchFlights, globalSearch…)
-│   └── dataset.generated.js  compiled from /data/*.csv — do not edit
-├── lib/
-│   ├── ai/{nlu,vocab,planner,engine}.js
-│   ├── store.jsx             reducer + context + persistence
-│   ├── format.js             currency, dates, durations — every function is total
-│   └── storage.js            safe localStorage wrapper
-├── components/
-│   ├── Layout.jsx            sidebar, top bar, global search, notifications
-│   ├── ui.jsx                24 primitives (Card, Button, Modal, Toaster, SceneImage…)
-│   ├── charts.jsx            hand-rolled SVG donut, bar, area, sparkline, world map
-│   ├── cards.jsx             TripCard, HotelCard, FlightRow, DestinationCard…
-│   ├── itinerary.jsx         shared day-by-day renderer
-│   ├── AssistantBlocks.jsx   structured AI reply renderer
-│   └── weather.jsx           condition icons and forecast strip
-├── pages/                    17 route components
-└── test/setup.js             jsdom setup
-```
-
-**No chart library.** Donut, bar, area, sparkline and the dotted world map are all hand-written SVG — fully themed, responsive, and zero dependency risk.
-
-**The world map** is an equirectangular dot grid: 72 columns of 5° longitude by 30 rows of 5° latitude, cropped at 65°S so Antarctica doesn't leave a dead band. Pins use the exact same projection as the mask, so a marker always sits on the land it belongs to — `worldMapGeometry.isOnLand()` is exported so the test suite can prove it for all 40 countries.
-
-**No remote images.** `SceneImage` generates deterministic SVG artwork (beach, mountain, city, desert, forest, aurora) from a hash of the destination and its tags, so nothing ever 404s and the app works completely offline.
-
----
-
-## Testing
+## Tests
 
 ```bash
-npm run test
+pip install -r requirements-dev.txt
+pytest
 ```
 
-**83 tests across 5 suites:**
+107 tests cover dataset integrity, a plan for every country × style × length, cost ordering (Budget < Standard < Luxury for all 40 countries), the parser, every tool, the Gemini loop (faked with real SDK response objects: tool calls, function responses, round limit and fallback) and an end-to-end Streamlit `AppTest`.
 
-- `src/lib/dataset.test.js` — 15 tests. Row counts, unique primary keys, every foreign key resolves, value sanity (prices, stars, temperatures, budget ordering), and every query helper facet.
-- `src/lib/ai/engine.test.js` — 21 tests. Intent classification, entity extraction, itinerary generation for **all 40 countries**, determinism, cost monotonicity across all 40 countries, budget optimisation, packing lists, and a 20-utterance robustness sweep including empty and nonsense input.
-- `src/lib/format.test.js` — 10 tests. Formatting and date maths, including the "never throws on bad input" contract.
-- `src/components/worldmap.test.jsx` — 8 tests. Asserts the projection and the land mask agree: **every one of the 40 country pins lands on a land cell**, city pins sit on or beside land, coordinates outside the frame clamp instead of escaping, and markers never clip the edges.
-- `src/app.test.jsx` — 29 tests. Renders **every route** in jsdom, asserts real content and no error boundary, then drives theme toggling, global search, the assistant, destination filters, tab switching, the planner wizard and hotel sorting. Any React warning fails the run.
+## License
 
----
-
-## Data storage and privacy
-
-Trips, expenses, documents, saved items, settings and chat history are kept in `localStorage` on the device. Nothing is uploaded. The wrapper in `src/lib/storage.js` degrades to an in-memory map if storage is blocked, full, or disabled in private browsing — the app never throws because of it.
-
-Export everything as JSON, or reset to the seed data, from **Settings → Privacy**.
-
----
-
-## Notes
-
-- Prices, ratings, review counts and fares are plausible synthetic values built for demonstration. Country facts, city descriptions, hotel names, attractions and visa categories are real. Always confirm visa rules with the official consulate before booking.
-- Dark mode is applied before first paint by an inline script in `index.html`, so there's no flash of the wrong theme.
-- Fully keyboard navigable, with ARIA roles on tabs, dialogs, switches and progress bars, and `prefers-reduced-motion` respected throughout.
-
-## Licence
-
-MIT
+[AGPL-3.0](LICENSE)

@@ -1,8 +1,8 @@
 # -*- coding: utf-8 -*-
-"""Build the AI Travel Planner CSV dataset.
+"""Build the Tripfoundry CSV dataset.
 
 Reads the curated source modules and emits deterministic, fully-relational CSV
-files into ../data (canonical) and ../public/data (served copy).
+files into ../data, which the Streamlit app reads directly.
 
 Run:  python3 tools/build_dataset.py
 """
@@ -20,7 +20,7 @@ from source_hotels import HOTELS  # noqa: E402
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, os.pardir))
-OUT_DIRS = [os.path.join(ROOT, "data"), os.path.join(ROOT, "public", "data")]
+OUT_DIRS = [os.path.join(ROOT, "data")]
 
 MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
 
@@ -550,92 +550,6 @@ def build_packing_rules():
             for i, (s, m, item, cat, e, c) in enumerate(rules)]
 
 
-def build_trips(country_index, city_index, hotels):
-    """Seed trips for the demo user, matching the dashboard design."""
-    seeds = [
-        ("trip-001", "Goa Beach Escape", "india", "Goa", "2026-08-01", "2026-08-06", 2, "Budget", "upcoming", 60, 96000),
-        ("trip-002", "Manali Snow Run", "india", "Manali", "2026-08-09", "2026-08-14", 3, "Standard", "upcoming", 40, 142000),
-        ("trip-003", "Paris in Autumn", "france", "Paris", "2026-08-25", "2026-09-01", 2, "Luxury", "upcoming", 20, 468000),
-        ("trip-004", "Swiss Alps Rail Loop", "switzerland", "Zermatt", "2026-05-04", "2026-05-12", 2, "Luxury", "completed", 100, 512000),
-        ("trip-005", "Bali Wellness Reset", "indonesia", "Ubud", "2026-03-11", "2026-03-19", 1, "Standard", "completed", 100, 168000),
-        ("trip-006", "Tokyo & Kyoto", "japan", "Tokyo", "2025-11-02", "2025-11-12", 2, "Standard", "completed", 100, 386000),
-        ("trip-007", "Dubai Long Weekend", "uae", "Dubai", "2025-12-19", "2025-12-23", 4, "Standard", "completed", 100, 214000),
-        ("trip-008", "Maldives Anniversary", "maldives", "Malé Atoll", "2025-09-08", "2025-09-13", 2, "Luxury", "completed", 100, 640000),
-        ("trip-009", "Vietnam Street Food Trail", "vietnam", "Hanoi", "2025-06-14", "2025-06-24", 2, "Budget", "completed", 100, 148000),
-        ("trip-010", "Kerala Backwaters", "india", "Kochi", "2025-02-07", "2025-02-13", 4, "Standard", "completed", 100, 132000),
-        ("trip-011", "Rajasthan Forts Circuit", "india", "Jaipur", "2024-11-15", "2024-11-23", 2, "Standard", "completed", 100, 118000),
-        ("trip-012", "Singapore Family Break", "singapore", "Marina Bay", "2024-06-02", "2024-06-08", 4, "Standard", "completed", 100, 268000),
-    ]
-    rows = []
-    for (tid, title, cid, city, start, end, travellers, style, status, progress, budget) in seeds:
-        key = f"{cid}-{slug(city)}"
-        pool = [x for x in hotels if x["city_id"] == key] or [x for x in hotels if x["country_id"] == cid]
-        pick = pool[hint(0, len(pool) - 1, "hotelpick", tid)]
-        y1, m1, d1 = (int(x) for x in start.split("-"))
-        y2, m2, d2 = (int(x) for x in end.split("-"))
-        nights = (y2 - y1) * 365 + (m2 - m1) * 30 + (d2 - d1)
-        rows.append({
-            "trip_id": tid, "title": title, "country_id": cid, "country": country_index[cid]["name"],
-            "city_id": key, "city": city, "start_date": start, "end_date": end,
-            "nights": max(1, nights), "travellers": travellers, "style": style, "status": status,
-            "planning_progress_pct": progress, "budget_inr": budget,
-            "spent_inr": int(budget * (progress / 100.0) * (0.86 + h("spend", tid) * 0.2)),
-            "hotel_id": pick["hotel_id"], "hotel_name": pick["name"],
-            "cover_tags": city_index[key]["tags"],
-            "notes": "",
-        })
-    return rows
-
-
-def build_expenses(trips):
-    """Per-trip expense breakdown driving the Budget and Analytics pages."""
-    weights = [("Flights", 0.38), ("Hotels", 0.32), ("Activities", 0.15), ("Food", 0.10), ("Transport", 0.05)]
-    rows = []
-    n = 0
-    for t in trips:
-        total = t["spent_inr"] if t["spent_inr"] > 0 else int(t["budget_inr"] * 0.4)
-        for cat, w in weights:
-            n += 1
-            jitter = 0.85 + h("exp", t["trip_id"], cat) * 0.3
-            rows.append({
-                "expense_id": f"ex{n:04d}", "trip_id": t["trip_id"], "country_id": t["country_id"],
-                "category": cat, "amount_inr": int(total * w * jitter),
-                "budgeted_inr": int(t["budget_inr"] * w),
-                "date": t["start_date"],
-                "payment_method": ["Credit card", "Forex card", "UPI", "Cash"][hint(0, 3, "pay", t["trip_id"], cat)],
-            })
-    return rows
-
-
-def build_documents(trips):
-    kinds = [("Passport", "valid", "2031-04-18"), ("Travel Insurance", "valid", "2026-12-31"),
-             ("Visa", "valid", "2026-11-30"), ("Flight Ticket", "confirmed", ""),
-             ("Hotel Voucher", "confirmed", ""), ("Vaccination Certificate", "valid", "2029-06-01")]
-    rows = []
-    n = 0
-    for t in trips:
-        if t["status"] != "upcoming":
-            continue
-        for kind, status, expiry in kinds:
-            n += 1
-            rows.append({
-                "document_id": f"doc{n:04d}", "trip_id": t["trip_id"], "name": f"{kind} — {t['title']}",
-                "type": kind, "status": status, "expiry_date": expiry,
-                "size_kb": hint(120, 4800, "doc", t["trip_id"], kind),
-                "uploaded_on": "2026-07-0" + str(hint(1, 9, "up", t["trip_id"], kind)),
-                "file_type": "PDF" if kind != "Passport" else "PDF",
-            })
-    # Standalone personal documents
-    for i, (kind, status, expiry) in enumerate(kinds[:3]):
-        n += 1
-        rows.append({
-            "document_id": f"doc{n:04d}", "trip_id": "", "name": f"{kind} — Personal",
-            "type": kind, "status": status, "expiry_date": expiry,
-            "size_kb": hint(200, 2400, "pdoc", kind), "uploaded_on": "2026-01-12", "file_type": "PDF",
-        })
-    return rows
-
-
 # --------------------------------------------------------------------------- #
 # Writer
 # --------------------------------------------------------------------------- #
@@ -657,7 +571,7 @@ def write_csv(filename, rows):
 
 
 def main():
-    print("Building AI Travel Planner CSV dataset\n")
+    print("Building Tripfoundry CSV dataset\n")
     countries = build_countries()
     country_index = {c["country_id"]: c for c in countries}
     cities = build_cities()
@@ -672,9 +586,6 @@ def main():
     visa = build_visa()
     offers = build_offers(country_index)
     packing = build_packing_rules()
-    trips = build_trips(country_index, city_index, hotels)
-    expenses = build_expenses(trips)
-    documents = build_documents(trips)
 
     write_csv("countries.csv", countries)
     write_csv("cities.csv", cities)
@@ -688,9 +599,6 @@ def main():
     write_csv("visa_rules.csv", visa)
     write_csv("offers.csv", offers)
     write_csv("packing_rules.csv", packing)
-    write_csv("trips.csv", trips)
-    write_csv("expenses.csv", expenses)
-    write_csv("documents.csv", documents)
 
     print("\nIntegrity checks")
     errors = []
