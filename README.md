@@ -55,7 +55,7 @@ To use Gemini locally, create `.streamlit/secrets.toml` (it's git-ignored):
 
 ```toml
 GEMINI_API_KEY = "your-key"
-# GEMINI_MODEL = "gemini-flash-latest"   # optional
+# GEMINI_MODEL = "gemini-3.8-flash"   # optional; picked automatically if unset
 ```
 
 Or paste a key into the sidebar — it's kept only for that browser session. Get a free key at [Google AI Studio](https://aistudio.google.com/apikey).
@@ -77,7 +77,7 @@ Or paste a key into the sidebar — it's kept only for that browser session. Get
 | Secret / env var | Default | Purpose |
 |---|---|---|
 | `GEMINI_API_KEY` (or `GOOGLE_API_KEY`) | — | Switches on the Gemini agent |
-| `GEMINI_MODEL` | `gemini-flash-latest` | Any Gemini model that supports function calling |
+| `GEMINI_MODEL` | automatic | Pin a Gemini model. If unset (or the name is retired), the agent tries current Flash models and then asks the API which models your key can use |
 
 ## Project structure
 
@@ -94,7 +94,7 @@ tripfoundry/
 └── fmt.py              Indian-style ₹ formatting
 data/                   The dataset (CSV is the source of truth)
 tools/                  Scripts that regenerate data/ from curated sources
-tests/                  107 pytest tests
+tests/                  112 pytest tests
 ```
 
 ## Dataset
@@ -116,7 +116,7 @@ pip install -r requirements-dev.txt
 pytest
 ```
 
-107 tests cover dataset integrity, a plan for every country × style × length, cost ordering (Budget < Standard < Luxury for all 40 countries), the parser, every tool, the Gemini loop (faked with real SDK response objects: tool calls, function responses, round limit and fallback) and an end-to-end Streamlit `AppTest`.
+112 tests cover dataset integrity, a plan for every country × style × length, cost ordering (Budget < Standard < Luxury for all 40 countries), the parser, every tool, the Gemini loop (faked with real SDK response objects: tool calls, function responses, round limit, retired-model fallback and offline fallback) and an end-to-end Streamlit `AppTest`.
 
 ## License
 

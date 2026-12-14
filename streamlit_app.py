@@ -99,9 +99,10 @@ with st.sidebar:
     st.markdown("### ⚙️ Agent")
     app_key = secret("GEMINI_API_KEY", "GOOGLE_API_KEY")
     model = secret("GEMINI_MODEL") or DEFAULT_MODEL
+    model_label = f"`{model}`" if model else "newest Flash model"
     if app_key:
         api_key = app_key
-        st.success(f"Gemini agent is on · `{model}`")
+        st.success(f"Gemini agent is on · {model_label}")
     else:
         st.info("Running the **offline planner**. Add a Gemini API key to switch on the AI agent.")
         api_key = st.text_input(
@@ -109,7 +110,7 @@ with st.sidebar:
             help="Get a free key at aistudio.google.com/apikey. It's used only in this browser session.",
         ).strip()
         if api_key:
-            st.success(f"Gemini agent is on · `{model}`")
+            st.success(f"Gemini agent is on · {model_label}")
 
     st.markdown("### 🧳 Trip defaults")
     origin_names = list(data.ORIGINS.values())
@@ -140,7 +141,8 @@ def render_message(msg: dict) -> None:
         st.markdown(msg["content"])
         if msg["role"] == "assistant":
             trace = msg.get("trace") or []
-            label = "Gemini" if msg.get("mode") == "gemini" else "offline planner"
+            label = (f"Gemini ({msg['model']})" if msg.get("model") else "Gemini") \
+                if msg.get("mode") == "gemini" else "offline planner"
             if trace:
                 with st.expander(f"🔧 {len(trace)} agent step{'s' if len(trace) != 1 else ''} · {label}"):
                     for step in trace:
@@ -166,7 +168,7 @@ def answer(prompt: str, box) -> None:
                 status.update(label=f"Done · {len(result.trace)} tool call{'s' if len(result.trace) != 1 else ''}",
                               state="complete", expanded=False)
     state.messages.append({"role": "assistant", "content": result.reply, "trace": result.trace,
-                           "mode": result.mode, "notice": result.notice})
+                           "mode": result.mode, "notice": result.notice, "model": result.model})
     if result.plan:
         state.plan = result.plan
     st.rerun()

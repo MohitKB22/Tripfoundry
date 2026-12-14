@@ -3,10 +3,18 @@
 from pathlib import Path
 
 import pytest
-from google.genai import types
+from google.genai import errors, types
 
-from tripfoundry.agent import OfflineAgent, run_turn, system_prompt
+from tripfoundry import agent as agent_module
+from tripfoundry.agent import MODEL_CANDIDATES, GeminiAgent, OfflineAgent, run_turn, system_prompt
 from tripfoundry.tools import Toolbox
+
+
+@pytest.fixture(autouse=True)
+def _fresh_model_cache():
+    agent_module._working_model.clear()
+    yield
+    agent_module._working_model.clear()
 
 APP = str(Path(__file__).resolve().parent.parent / "streamlit_app.py")
 
@@ -21,22 +29,34 @@ def _text(text):
         role="model", parts=[types.Part.from_text(text=text)]))])
 
 
+def _not_found(model):
+    return errors.ClientError(404, {"error": {"code": 404, "status": "NOT_FOUND",
+                                              "message": f"models/{model} is not found for API version v1beta"}})
+
+
 class FakeModels:
-    def __init__(self, script):
+    def __init__(self, script, missing=(), listed=()):
         self.script = list(script)
+        self.missing = set(missing)  # model names that answer 404
+        self.listed = list(listed)   # what models.list() returns
         self.requests = []
 
     def generate_content(self, *, model, contents, config):
         self.requests.append({"model": model, "contents": list(contents), "config": config})
+        if model in self.missing:
+            raise _not_found(model)
         step = self.script.pop(0)
         if isinstance(step, Exception):
             raise step
         return step
 
+    def list(self):
+        return [types.Model(name=f"models/{n}", supported_actions=actions) for n, actions in self.listed]
+
 
 class FakeClient:
-    def __init__(self, script):
-        self.models = FakeModels(script)
+    def __init__(self, script, missing=(), listed=()):
+        self.models = FakeModels(script, missing, listed)
 
 
 # --------------------------------------------------------------------------- Gemini loop
@@ -92,6 +112,45 @@ def test_gemini_stops_calling_tools_after_max_rounds():
     assert result.reply == "Final."
     last_config = client.models.requests[-1]["config"]
     assert last_config.tool_config.function_calling_config.mode == "NONE"
+
+
+def test_retired_model_name_falls_through_to_next_candidate():
+    client = FakeClient([_text("Hi!")], missing={"old-model", MODEL_CANDIDATES[0]})
+    result = run_turn("hello", [], gemini_client=client, model="old-model")
+    assert result.mode == "gemini" and result.model == MODEL_CANDIDATES[1]
+    assert [r["model"] for r in client.models.requests] == ["old-model", *MODEL_CANDIDATES[:2]]
+    # The working model is remembered, so the next turn goes straight to it.
+    client2 = FakeClient([_text("Again")])
+    assert run_turn("hello", [], gemini_client=client2, model="old-model").model == MODEL_CANDIDATES[1]
+    assert [r["model"] for r in client2.models.requests] == [MODEL_CANDIDATES[1]]
+
+
+def test_discovers_a_model_when_all_known_names_are_gone():
+    listed = [("gemini-9-flash-image", ["generateContent"]), ("gemini-9-flash-preview", ["generateContent"]),
+              ("gemini-9-flash", ["generateContent", "countTokens"]), ("text-embedding-9", ["embedContent"])]
+    client = FakeClient([_text("Found one")], missing=set(MODEL_CANDIDATES), listed=listed)
+    result = run_turn("hello", [], gemini_client=client)
+    assert result.mode == "gemini" and result.model == "gemini-9-flash"
+
+
+def test_no_model_available_falls_back_to_offline():
+    client = FakeClient([], missing=set(MODEL_CANDIDATES), listed=[])
+    result = run_turn("plan 3 days in dubai", [], gemini_client=client)
+    assert result.mode == "offline" and "No Gemini model available" in result.notice
+    assert result.plan["country"] == "United Arab Emirates"
+
+
+def test_other_api_errors_are_not_treated_as_missing_models():
+    quota = errors.ClientError(429, {"error": {"code": 429, "status": "RESOURCE_EXHAUSTED", "message": "quota"}})
+    client = FakeClient([quota])
+    result = run_turn("hello", [], gemini_client=client)
+    assert result.mode == "offline" and "429" in result.notice
+    assert len(client.models.requests) == 1
+
+
+def test_real_client_uses_v1beta():
+    agent = GeminiAgent("test-key")
+    assert agent.client._api_client._http_options.api_version == "v1beta"
 
 
 def test_system_prompt_mentions_plan_on_screen():
