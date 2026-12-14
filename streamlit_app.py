@@ -42,6 +42,25 @@ st.html(
       .tf-pill.off { background: #f1f5f9; color: #475569; }
       .tf-day { font-weight: 650; margin: 0.2rem 0 0.1rem; }
       .tf-muted { color: #64748b; font-size: 0.86rem; }
+
+      /* Responsive: the layout reacts to its own width (sidebar included), not the window's. */
+      .st-key-tf_layout, .st-key-tf_metrics { container-type: inline-size; }
+      @container (max-width: 760px) {
+        .st-key-tf_layout > [data-testid="stLayoutWrapper"] > [data-testid="stHorizontalBlock"] {
+          flex-direction: column; gap: 1.5rem;
+        }
+        .st-key-tf_layout > [data-testid="stLayoutWrapper"] > [data-testid="stHorizontalBlock"] > [data-testid="stColumn"] {
+          width: 100% !important; min-width: 100% !important; flex: 1 1 auto !important;
+        }
+      }
+      @container (max-width: 520px) {
+        .st-key-tf_metrics > [data-testid="stLayoutWrapper"] > [data-testid="stHorizontalBlock"] {
+          flex-wrap: wrap; row-gap: 0.5rem;
+        }
+        .st-key-tf_metrics > [data-testid="stLayoutWrapper"] > [data-testid="stHorizontalBlock"] > [data-testid="stColumn"] {
+          min-width: calc(50% - 1rem) !important; flex: 1 1 calc(50% - 1rem) !important;
+        }
+      }
     </style>
     """
 )
@@ -217,7 +236,7 @@ def render_plan(plan: dict | None) -> None:
         f"&nbsp;·&nbsp; {plan['travellers']} traveller{'s' if plan['travellers'] != 1 else ''} "
         f"&nbsp;·&nbsp; {plan['style']}</div>", unsafe_allow_html=True)
 
-    m1, m2, m3, m4 = st.columns(4)
+    m1, m2, m3, m4 = st.container(key="tf_metrics").columns(4)
     m1.metric("Total", inr_short(cost["total_inr"]), help=inr(cost["total_inr"]))
     m2.metric("Per person", inr_short(cost["per_person_inr"]), help=inr(cost["per_person_inr"]))
     m3.metric("Per day", inr_short(cost["per_day_inr"]), help=inr(cost["per_day_inr"]))
@@ -371,7 +390,8 @@ st.markdown(f"<p class='tf-title'>✈️ Tripfoundry {mode_pill}</p>"
             "it searches flights, hotels, weather and visas, then builds and costs your trip.</p>",
             unsafe_allow_html=True)
 
-left, right = st.columns([1, 1.15], gap="large")
+layout = st.container(key="tf_layout")
+left, right = layout.columns([1, 1.15], gap="large")
 
 with left:
     box = st.container(height=560, border=True)
