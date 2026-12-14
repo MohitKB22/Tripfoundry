@@ -148,6 +148,27 @@ def test_other_api_errors_are_not_treated_as_missing_models():
     assert len(client.models.requests) == 1
 
 
+def test_requests_low_thinking_and_prompt_discourages_extra_calls():
+    client = FakeClient([_text("Hi")])
+    run_turn("hello", [], gemini_client=client)
+    config = client.models.requests[0]["config"]
+    assert config.thinking_config.thinking_level == types.ThinkingLevel.LOW
+    assert "plan_trip already returns" in config.system_instruction
+
+
+def test_model_that_rejects_thinking_setting_is_retried_without_it():
+    bad = errors.ClientError(400, {"error": {"code": 400, "status": "INVALID_ARGUMENT",
+                                             "message": "thinking_level is not supported for this model"}})
+    client = FakeClient([bad, _text("Works"), _text("Second turn")])
+    result = run_turn("hello", [], gemini_client=client)
+    assert result.mode == "gemini" and result.reply == "Works"
+    assert [r["config"].thinking_config for r in client.models.requests][1] is None
+    # Unrelated 400s are not swallowed.
+    other = errors.ClientError(400, {"error": {"code": 400, "status": "INVALID_ARGUMENT", "message": "bad schema"}})
+    client2 = FakeClient([other])
+    assert run_turn("hello", [], gemini_client=client2).mode == "offline"
+
+
 def test_real_client_uses_v1beta():
     agent = GeminiAgent("test-key")
     assert agent.client._api_client._http_options.api_version == "v1beta"

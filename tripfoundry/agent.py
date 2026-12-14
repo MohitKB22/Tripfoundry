@@ -27,6 +27,7 @@ from .tools import TOOLS, Toolbox
 DEFAULT_MODEL = ""
 MODEL_CANDIDATES = ("gemini-3.8-flash", "gemini-3.6-flash", "gemini-3.5-flash-lite", "gemini-2.5-flash")
 API_VERSION = "v1beta"
+THINKING_LEVEL = "low"  # supported by gemini-3.8-flash, 3.6-flash and 2.5-flash; dropped if a model rejects it
 _NOT_CHAT_MODELS = ("image", "tts", "live", "audio", "embedding", "transcribe", "robotics", "computer-use", "omni")
 _working_model: dict[str, str] = {}  # requested model -> model that answered, reused across turns
 MAX_TOOL_ROUNDS = 6
@@ -67,6 +68,8 @@ def system_prompt(defaults: dict, current_plan: dict | None) -> str:
         "- Use the tools for every fact: prices, flights, hotels, weather, visas, attractions. Never invent numbers or names.",
         "- When the user wants a trip, call plan_trip. It renders the full itinerary in a panel beside the chat, "
         "so summarise it (route, total cost, flight, hotels, 2–3 highlights, visa) instead of repeating every day.",
+        "- plan_trip already returns the flight, hotels, visa, season and cost breakdown. Answer from it; call other "
+        "tools only for things it doesn't cover (e.g. a different destination, packing, currency). Fewer calls = faster replies.",
         "- If the user gives a budget, pass budget_inr and style 'auto'. Say clearly whether the plan fits.",
         "- If they haven't chosen a destination, call recommend_destinations, then offer to plan the best fit.",
         "- To revise a plan ('make it cheaper', '5 days instead', 'add Kyoto'), call plan_trip again with the changed arguments.",
@@ -121,12 +124,24 @@ class GeminiAgent:
                 found.append(name)
         return sorted(found, key=lambda n: ("preview" in n or "exp" in n, n))
 
+    def _call(self, name: str, contents: list, config: Any):
+        """One generate_content call; retries once without the thinking setting if the model rejects it."""
+        from google.genai import errors
+
+        try:
+            return self.client.models.generate_content(model=name, contents=contents, config=config)
+        except errors.ClientError as exc:
+            if exc.code == 400 and config.thinking_config is not None and "think" in str(exc).lower():
+                config.thinking_config = None
+                return self.client.models.generate_content(model=name, contents=contents, config=config)
+            raise
+
     def _generate(self, contents: list, config: Any):
         """generate_content on the first model that exists; remembers it for later turns."""
         from google.genai import errors
 
         if self.model:
-            return self.client.models.generate_content(model=self.model, contents=contents, config=config)
+            return self._call(self.model, contents, config)
         tried: list[str] = []
         pending = self._candidates()
         discovered = False
@@ -138,7 +153,7 @@ class GeminiAgent:
                 raise RuntimeError("No Gemini model available to this API key (tried " + ", ".join(tried) + ")")
             name = pending.pop(0)
             try:
-                response = self.client.models.generate_content(model=name, contents=contents, config=config)
+                response = self._call(name, contents, config)
             except errors.ClientError as exc:
                 if exc.code == 404:  # unknown or retired model name: try the next one
                     tried.append(name)
@@ -160,6 +175,8 @@ class GeminiAgent:
             tools=[types.Tool(function_declarations=declarations)],
             automatic_function_calling=types.AutomaticFunctionCallingConfig(disable=True),
             temperature=0.4,
+            # Flash models think at "medium" by default, which made each tool round ~25 s.
+            thinking_config=types.ThinkingConfig(thinking_level=THINKING_LEVEL),
         )
         contents: list = []
         for turn in history[-HISTORY_TURNS:]:

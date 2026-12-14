@@ -235,14 +235,16 @@ def _distance(a: dict, b: dict) -> float:
 
 
 def _route(country_id: str, city_id: str, days: int, interests: list[str], month: int) -> list[dict]:
-    """Cities to visit (about one per two days), ordered so each hop goes to the nearest next city."""
+    """Cities to visit (at least two days in each), ordered so each hop goes to the nearest next city."""
     all_cities = data.cities_of(country_id)
     if not all_cities:
         return []
     sights = {}
     for a in data.attractions_of(country_id):
         sights[a["city_id"]] = sights.get(a["city_id"], 0) + 1
-    count = max(1, min(len(all_cities), -(-days // 2)))
+    # days // 2 (not rounded up) so no city gets a single day — otherwise the last stop
+    # would be "arrive, then fly home" on the same day.
+    count = max(1, min(len(all_cities), days // 2))
 
     def score(c: dict) -> float:
         s = c["popularity"] / 10 + c["rating"] * 4 + 5 * sights.get(c["city_id"], 0)
@@ -377,11 +379,11 @@ def _days(country: dict, route: list[dict], days_in: list[int], start: date,
                               "hours": 4, "cost_inr": int(base_standard * 0.3 * travellers)})
 
             want = per_day - (1 if slots else 0)
-            # This city's own sights first; on the last day here, a sight from a city
-            # not on the route can be done as a day trip.
+            # This city's own sights first; on the last day here (but never on the day you
+            # fly home), a sight from a nearby city not on the route can be done as a day trip.
             local = sorted((a for a in pool if a["city_id"] == city["city_id"] and a["attraction_id"] not in used),
                            key=lambda a: (-score(a), a["attraction_id"]))
-            if d == days_in[idx] - 1 and len(local) < want:
+            if d == days_in[idx] - 1 and day_no != days and len(local) < want:
                 nearby = (a for a in pool if a["city_id"] not in route_ids and a["attraction_id"] not in used
                           and _distance(city, a) <= DAY_TRIP_DEGREES)
                 local += sorted(nearby, key=lambda a: (-score(a), a["attraction_id"]))[:1]

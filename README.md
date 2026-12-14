@@ -94,7 +94,7 @@ tripfoundry/
 └── fmt.py              Indian-style ₹ formatting
 data/                   The dataset (CSV is the source of truth)
 tools/                  Scripts that regenerate data/ from curated sources
-tests/                  112 pytest tests
+tests/                  154 pytest tests
 ```
 
 ## Dataset
@@ -116,7 +116,7 @@ pip install -r requirements-dev.txt
 pytest
 ```
 
-112 tests cover dataset integrity, a plan for every country × style × length, cost ordering (Budget < Standard < Luxury for all 40 countries), the parser, every tool, the Gemini loop (faked with real SDK response objects: tool calls, function responses, round limit, retired-model fallback and offline fallback) and an end-to-end Streamlit `AppTest`.
+154 tests cover dataset integrity, a plan for every country × style × length, cost ordering (Budget < Standard < Luxury for all 40 countries), the parser, every tool, the Gemini loop (faked with real SDK response objects: tool calls, function responses, round limit, retired-model fallback and offline fallback) and an end-to-end Streamlit `AppTest`.
 
 ## License
 

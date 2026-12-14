@@ -81,6 +81,17 @@ def test_plan_every_country_every_style(country_id):
     assert totals[0] < totals[1] < totals[2], (country_id, totals)
 
 
+@pytest.mark.parametrize("country_id", COUNTRY_IDS)
+def test_every_city_gets_at_least_two_days_and_no_departure_day_trips(country_id):
+    for days in range(2, 15):
+        plan = planner.build_plan(country_id, days=days, start_date=FUTURE)
+        per_city = Counter(d["city"] for d in plan["itinerary"])
+        assert min(per_city.values()) >= 2, (country_id, days, per_city)
+        assert all(s["nights"] >= 1 for s in plan["stays"]), (country_id, days)
+        last = plan["itinerary"][-1]["slots"]
+        assert not any("day trip" in s["title"] for s in last), (country_id, days)
+
+
 def test_plan_is_deterministic():
     a = planner.build_plan("japan", days=7, travellers=2, start_date=FUTURE)
     b = planner.build_plan("japan", days=7, travellers=2, start_date=FUTURE)
