@@ -22,7 +22,13 @@ from . import data, nlu, planner
 from .fmt import inr, inr_short
 from .tools import TOOLS, Toolbox
 
-DEFAULT_MODEL = "gemini-flash-latest"
+# Model names change often, so none is hard-wired: the agent tries GEMINI_MODEL (if set),
+# then these current Flash models in order, and finally asks the API which models exist.
+DEFAULT_MODEL = ""
+MODEL_CANDIDATES = ("gemini-3.8-flash", "gemini-3.6-flash", "gemini-3.5-flash-lite", "gemini-2.5-flash")
+API_VERSION = "v1beta"
+_NOT_CHAT_MODELS = ("image", "tts", "live", "audio", "embedding", "transcribe", "robotics", "computer-use", "omni")
+_working_model: dict[str, str] = {}  # requested model -> model that answered, reused across turns
 MAX_TOOL_ROUNDS = 6
 HISTORY_TURNS = 12
 
@@ -34,6 +40,7 @@ class TurnResult:
     plan: dict | None = None
     mode: str = "offline"  # "gemini" | "offline"
     notice: str = ""  # e.g. why Gemini wasn't used
+    model: str = ""  # the Gemini model that answered
 
 
 def plan_context(plan: dict | None) -> dict:
@@ -89,11 +96,56 @@ def system_prompt(defaults: dict, current_plan: dict | None) -> str:
 
 
 class GeminiAgent:
-    def __init__(self, api_key: str, model: str = DEFAULT_MODEL, client: Any = None):
+    def __init__(self, api_key: str, model: str = DEFAULT_MODEL, client: Any = None,
+                 api_version: str = API_VERSION):
         from google import genai  # imported lazily so the offline mode needs no SDK
+        from google.genai import types
 
-        self.model = model or DEFAULT_MODEL
-        self.client = client or genai.Client(api_key=api_key)
+        self.requested = (model or "").strip()
+        self.model = _working_model.get(self.requested, "")
+        self.client = client or genai.Client(
+            api_key=api_key, http_options=types.HttpOptions(api_version=api_version or API_VERSION))
+
+    def _candidates(self) -> list[str]:
+        names = [self.requested, *MODEL_CANDIDATES]
+        return [n for i, n in enumerate(names) if n and n not in names[:i]]
+
+    def _discover(self, exclude: list[str]) -> list[str]:
+        """Ask the API for chat-capable Flash models, stable ones first."""
+        found = []
+        for m in self.client.models.list():
+            name = (m.name or "").removeprefix("models/")
+            actions = m.supported_actions or []
+            if ("generateContent" in actions and "flash" in name and name not in exclude
+                    and not any(tag in name for tag in _NOT_CHAT_MODELS)):
+                found.append(name)
+        return sorted(found, key=lambda n: ("preview" in n or "exp" in n, n))
+
+    def _generate(self, contents: list, config: Any):
+        """generate_content on the first model that exists; remembers it for later turns."""
+        from google.genai import errors
+
+        if self.model:
+            return self.client.models.generate_content(model=self.model, contents=contents, config=config)
+        tried: list[str] = []
+        pending = self._candidates()
+        discovered = False
+        while True:
+            if not pending and not discovered:
+                discovered = True
+                pending = self._discover(tried)
+            if not pending:
+                raise RuntimeError("No Gemini model available to this API key (tried " + ", ".join(tried) + ")")
+            name = pending.pop(0)
+            try:
+                response = self.client.models.generate_content(model=name, contents=contents, config=config)
+            except errors.ClientError as exc:
+                if exc.code == 404:  # unknown or retired model name: try the next one
+                    tried.append(name)
+                    continue
+                raise
+            self.model = _working_model[self.requested] = name
+            return response
 
     def run(self, history: list[dict], message: str, toolbox: Toolbox, defaults: dict,
             current_plan: dict | None) -> str:
@@ -121,7 +173,7 @@ class GeminiAgent:
                 # Out of tool rounds: ask for a final answer from what has been gathered.
                 config.tool_config = types.ToolConfig(
                     function_calling_config=types.FunctionCallingConfig(mode="NONE"))
-            response = self.client.models.generate_content(model=self.model, contents=contents, config=config)
+            response = self._generate(contents, config)
             calls = response.function_calls or []
             if not calls:
                 text = (response.text or "").strip()
@@ -427,7 +479,7 @@ def run_turn(message: str, history: list[dict], *, api_key: str = "", model: str
         try:
             agent = GeminiAgent(api_key, model, client=gemini_client)
             reply = agent.run(history, message, toolbox, defaults, current_plan)
-            return TurnResult(reply, toolbox.trace, toolbox.plan, mode="gemini")
+            return TurnResult(reply, toolbox.trace, toolbox.plan, mode="gemini", model=agent.model)
         except Exception as exc:  # network, quota, bad key, model name...
             notice = f"Gemini was unavailable ({type(exc).__name__}: {str(exc)[:160]}), so the offline planner answered."
             toolbox = Toolbox(defaults=defaults, on_call=on_step)
