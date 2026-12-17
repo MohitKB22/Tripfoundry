@@ -12,11 +12,21 @@ from tripfoundry.tools import Toolbox
 
 @pytest.fixture(autouse=True)
 def _fresh_model_cache():
-    agent_module._working_model.clear()
-    agent_module._missing_models.clear()
+    for cache in (agent_module._working_model, agent_module._missing_models, agent_module._slow_until):
+        cache.clear()
     yield
-    agent_module._working_model.clear()
-    agent_module._missing_models.clear()
+    for cache in (agent_module._working_model, agent_module._missing_models, agent_module._slow_until):
+        cache.clear()
+
+
+class FakeClock:
+    """Stands in for time.monotonic; tests move it forward by hand."""
+
+    def __init__(self, t=0.0):
+        self.t = t
+
+    def __call__(self):
+        return self.t
 
 APP = str(Path(__file__).resolve().parent.parent / "streamlit_app.py")
 
@@ -149,9 +159,16 @@ def test_gemini_client_has_a_request_timeout():
 
 
 def test_slow_gemini_turn_falls_back_to_offline(monkeypatch):
-    ticks = iter([0, agent_module.TURN_BUDGET_S + 1])  # second round starts after the budget
-    monkeypatch.setattr(agent_module, "_clock", lambda: next(ticks))
+    clock = FakeClock()
+    monkeypatch.setattr(agent_module, "_clock", clock)
     client = FakeClient([_call("get_weather", {"destination": "Bali"}, "c1"), _text("too late")])
+    real_generate = client.models.generate_content
+
+    def generate_slowly(**kwargs):
+        clock.t += agent_module.TURN_BUDGET_S + 1  # the first round alone uses up the budget
+        return real_generate(**kwargs)
+
+    client.models.generate_content = generate_slowly
     result = run_turn("plan 4 days in bali", [], gemini_client=client)
     assert result.mode == "offline" and "TimeoutError" in result.notice
     assert len(client.models.requests) == 1
@@ -217,6 +234,60 @@ def test_model_tries_are_capped():
     client = FakeClient([_busy() for _ in range(20)], listed=listed)
     result = run_turn("hello", [], gemini_client=client)
     assert result.mode == "offline" and len(client.models.requests) == agent_module.MAX_MODEL_TRIES
+
+
+def _deadline():
+    return errors.ServerError(504, {"error": {"code": 504, "status": "DEADLINE_EXCEEDED",
+                                              "message": "Deadline expired before operation could complete."}})
+
+
+def test_slow_model_fails_over_and_sits_out_later_turns(monkeypatch):
+    monkeypatch.setattr(agent_module, "_clock", FakeClock())
+    client = FakeClient([_deadline(), _text("Answered in time")])
+    result = run_turn("hello", [], gemini_client=client)
+    assert result.mode == "gemini" and result.reply == "Answered in time"
+    assert result.model == MODEL_CANDIDATES[1]
+    assert [r["model"] for r in client.models.requests] == list(MODEL_CANDIDATES[:2])
+    client2 = FakeClient([_text("Straight to the fast one")])
+    assert run_turn("hello", [], gemini_client=client2).model == MODEL_CANDIDATES[1]
+    assert [r["model"] for r in client2.models.requests] == [MODEL_CANDIDATES[1]]
+
+
+def test_slow_model_is_first_again_after_its_cooldown(monkeypatch):
+    clock = FakeClock()
+    monkeypatch.setattr(agent_module, "_clock", clock)
+    run_turn("hello", [], gemini_client=FakeClient([_deadline(), _text("backup")]))
+    clock.t += agent_module.SLOW_COOLDOWN_S + 1
+    client = FakeClient([_text("newest is quick again")])
+    assert run_turn("hello", [], gemini_client=client).model == MODEL_CANDIDATES[0]
+    assert [r["model"] for r in client.models.requests] == [MODEL_CANDIDATES[0]]
+
+
+def test_slow_model_is_still_tried_last_when_nothing_else_answers(monkeypatch):
+    monkeypatch.setattr(agent_module, "_clock", FakeClock())
+    run_turn("hello", [], gemini_client=FakeClient([_deadline(), _text("backup")]))
+    client = FakeClient([_busy(), _busy(), _busy(), _text("slow one answered")], listed=[])
+    result = run_turn("hello", [], gemini_client=client)
+    assert result.model == MODEL_CANDIDATES[0] and result.reply == "slow one answered"
+    assert [r["model"] for r in client.models.requests] == [*MODEL_CANDIDATES[1:], MODEL_CANDIDATES[0]]
+    assert MODEL_CANDIDATES[0] not in agent_module._slow_until  # answering clears its cooldown
+
+
+def test_failover_stops_once_the_turn_budget_is_spent(monkeypatch):
+    clock = FakeClock()
+    monkeypatch.setattr(agent_module, "_clock", clock)
+    client = FakeClient([_deadline() for _ in MODEL_CANDIDATES], listed=[])
+    real_generate = client.models.generate_content
+
+    def generate_until_deadline(**kwargs):
+        clock.t += agent_module.REQUEST_TIMEOUT_S  # each 504 arrives after the full request timeout
+        return real_generate(**kwargs)
+
+    client.models.generate_content = generate_until_deadline
+    result = run_turn("plan 3 days in dubai", [], gemini_client=client)
+    assert result.mode == "offline" and "no answer within" in result.notice
+    assert len(client.models.requests) == 3  # 45 s, 90 s, 135 s: no fourth try past 100 s
+    assert result.plan["country"] == "United Arab Emirates"
 
 
 def test_other_api_errors_are_not_treated_as_missing_models():

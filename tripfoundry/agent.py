@@ -32,6 +32,9 @@ _NOT_CHAT_MODELS = ("image", "tts", "live", "audio", "embedding", "transcribe", 
 _working_model: dict[str, str] = {}  # requested model -> preferred model (first one that exists)
 _missing_models: set[str] = set()    # names that answered 404, skipped on later calls
 _BUSY = (429, 503)                   # out of quota / overloaded: another model may still answer
+_SLOW = 504                          # missed the REQUEST_TIMEOUT_S deadline (the SDK sends it to Google)
+SLOW_COOLDOWN_S = 30 * 60            # a slow model goes to the back of the line for this long
+_slow_until: dict[str, float] = {}   # model -> clock time its cooldown ends
 MAX_MODEL_TRIES = 8                  # models tried for one call before giving up
 MAX_TOOL_ROUNDS = 6
 HISTORY_TURNS = 12
@@ -118,6 +121,7 @@ class GeminiAgent:
         self.requested = (model or "").strip()
         self.model = _working_model.get(self.requested, "")
         self.answered_by = ""  # model behind the latest reply (differs from self.model after a failover)
+        self._deadline = 0.0   # clock time after which no new model is tried (set per turn by run)
         self.client = client or genai.Client(api_key=api_key, http_options=http_options(api_version))
 
     def _candidates(self) -> list[str]:
@@ -138,16 +142,20 @@ class GeminiAgent:
     def _generate(self, contents: list, config: Any):
         """generate_content on the first model that answers.
 
-        404 (unknown or retired name) and 429/503 (out of quota or overloaded) move on to the
-        next model; any other error is raised and run_turn falls back to the offline planner.
-        The first model that exists stays preferred for later calls, so a busy spell on the
-        newest model doesn't pin the app to an older one.
+        404 (unknown or retired name), 429/503 (out of quota or overloaded) and 504 (missed the
+        deadline) move on to the next model; any other error is raised and run_turn falls back
+        to the offline planner. The first model that exists stays preferred for later calls, so a
+        busy spell on the newest model doesn't pin the app to an older one. A model that missed
+        the deadline goes to the back of the line for SLOW_COOLDOWN_S, so later turns start with
+        one that answers in time.
         """
         from google.genai import errors
 
         preferred = self.model
-        pending = [n for n in [preferred, *self._candidates()] if n and n not in _missing_models]
-        pending = list(dict.fromkeys(pending))
+        now = _clock()
+        cooling = {n for n, until in _slow_until.items() if until > now}
+        names = [n for n in dict.fromkeys([preferred, *self._candidates()]) if n and n not in _missing_models]
+        pending = [n for n in names if n not in cooling] + [n for n in names if n in cooling]
         tried: list[str] = []
         busy: Exception | None = None
         discovered = False
@@ -158,6 +166,8 @@ class GeminiAgent:
                     pending = [n for n in self._discover(tried) if n not in _missing_models]
                 if not pending:
                     break
+                if tried and self._deadline and _clock() > self._deadline:
+                    raise TimeoutError(f"no answer within {TURN_BUDGET_S} s (tried " + ", ".join(tried) + ")")
                 name = pending.pop(0)
                 tried.append(name)
                 try:
@@ -168,12 +178,15 @@ class GeminiAgent:
                         if name == preferred:
                             preferred = ""
                         continue
-                    if exc.code not in _BUSY:
+                    if exc.code == _SLOW:
+                        _slow_until[name] = _clock() + SLOW_COOLDOWN_S
+                    elif exc.code not in _BUSY:
                         raise
                     busy = exc  # the model exists but can't answer right now: try another
                     preferred = preferred or name
                     continue
                 preferred = preferred or name
+                _slow_until.pop(name, None)
                 self.answered_by = name
                 return response
         finally:
@@ -208,6 +221,7 @@ class GeminiAgent:
         contents.append(types.Content(role="user", parts=[types.Part.from_text(text=message)]))
 
         started = _clock()
+        self._deadline = started + TURN_BUDGET_S
         for round_no in range(MAX_TOOL_ROUNDS + 1):
             if round_no and _clock() - started > TURN_BUDGET_S:
                 raise TimeoutError(f"no answer within {TURN_BUDGET_S} s")
