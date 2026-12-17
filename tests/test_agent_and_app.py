@@ -13,8 +13,10 @@ from tripfoundry.tools import Toolbox
 @pytest.fixture(autouse=True)
 def _fresh_model_cache():
     agent_module._working_model.clear()
+    agent_module._missing_models.clear()
     yield
     agent_module._working_model.clear()
+    agent_module._missing_models.clear()
 
 APP = str(Path(__file__).resolve().parent.parent / "streamlit_app.py")
 
@@ -162,11 +164,66 @@ def test_gemini_request_timeout_falls_back_to_offline():
     assert result.mode == "offline" and "read timed out" in result.notice
 
 
-def test_other_api_errors_are_not_treated_as_missing_models():
-    quota = errors.ClientError(429, {"error": {"code": 429, "status": "RESOURCE_EXHAUSTED", "message": "quota"}})
-    client = FakeClient([quota])
+def _busy():
+    return errors.ServerError(503, {"error": {"code": 503, "status": "UNAVAILABLE",
+                                              "message": "This model is currently experiencing high demand."}})
+
+
+def _quota():
+    return errors.ClientError(429, {"error": {"code": 429, "status": "RESOURCE_EXHAUSTED", "message": "quota"}})
+
+
+def test_busy_model_fails_over_to_the_next_one():
+    client = FakeClient([_busy(), _text("Hi from the backup!")])
     result = run_turn("hello", [], gemini_client=client)
-    assert result.mode == "offline" and "429" in result.notice
+    assert result.mode == "gemini" and result.reply == "Hi from the backup!"
+    assert result.model == MODEL_CANDIDATES[1]
+    assert [r["model"] for r in client.models.requests] == list(MODEL_CANDIDATES[:2])
+
+
+def test_busy_model_stays_preferred_for_the_next_turn():
+    run_turn("hello", [], gemini_client=FakeClient([_busy(), _text("backup")]))
+    client = FakeClient([_text("newest is back")])
+    result = run_turn("hello", [], gemini_client=client)
+    assert result.model == MODEL_CANDIDATES[0]
+    assert [r["model"] for r in client.models.requests] == [MODEL_CANDIDATES[0]]
+
+
+def test_failover_mid_turn_keeps_the_tool_results():
+    client = FakeClient([_call("get_weather", {"destination": "Bali"}, "c1"), _quota(), _text("Sunny in Bali.")])
+    result = run_turn("weather in bali", [], gemini_client=client)
+    assert result.mode == "gemini" and result.reply == "Sunny in Bali."
+    retry = client.models.requests[-1]
+    assert retry["model"] == MODEL_CANDIDATES[1] and len(retry["contents"]) == 3  # question, call, result
+
+
+def test_missing_models_are_skipped_on_later_calls():
+    client = FakeClient([_call("get_weather", {"destination": "Bali"}, "c1"), _text("Done.")],
+                        missing={MODEL_CANDIDATES[0]})
+    run_turn("weather in bali", [], gemini_client=client)
+    assert [r["model"] for r in client.models.requests] == [MODEL_CANDIDATES[0], *[MODEL_CANDIDATES[1]] * 2]
+
+
+def test_all_models_busy_falls_back_to_offline_with_the_api_error():
+    client = FakeClient([_busy() for _ in MODEL_CANDIDATES], listed=[])
+    result = run_turn("plan 3 days in dubai", [], gemini_client=client)
+    assert result.mode == "offline" and "503" in result.notice and "high demand" in result.notice
+    assert [r["model"] for r in client.models.requests] == list(MODEL_CANDIDATES)
+    assert result.plan["country"] == "United Arab Emirates"
+
+
+def test_model_tries_are_capped():
+    listed = [(f"gemini-x{i}-flash", ["generateContent"]) for i in range(10)]
+    client = FakeClient([_busy() for _ in range(20)], listed=listed)
+    result = run_turn("hello", [], gemini_client=client)
+    assert result.mode == "offline" and len(client.models.requests) == agent_module.MAX_MODEL_TRIES
+
+
+def test_other_api_errors_are_not_treated_as_missing_models():
+    denied = errors.ClientError(403, {"error": {"code": 403, "status": "PERMISSION_DENIED", "message": "denied"}})
+    client = FakeClient([denied])
+    result = run_turn("hello", [], gemini_client=client)
+    assert result.mode == "offline" and "403" in result.notice
     assert len(client.models.requests) == 1
 
 

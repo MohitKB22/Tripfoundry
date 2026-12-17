@@ -29,7 +29,10 @@ DEFAULT_MODEL = ""
 MODEL_CANDIDATES = ("gemini-3.8-flash", "gemini-3.6-flash", "gemini-3.5-flash-lite", "gemini-2.5-flash")
 API_VERSION = "v1beta"
 _NOT_CHAT_MODELS = ("image", "tts", "live", "audio", "embedding", "transcribe", "robotics", "computer-use", "omni")
-_working_model: dict[str, str] = {}  # requested model -> model that answered, reused across turns
+_working_model: dict[str, str] = {}  # requested model -> preferred model (first one that exists)
+_missing_models: set[str] = set()    # names that answered 404, skipped on later calls
+_BUSY = (429, 503)                   # out of quota / overloaded: another model may still answer
+MAX_MODEL_TRIES = 8                  # models tried for one call before giving up
 MAX_TOOL_ROUNDS = 6
 HISTORY_TURNS = 12
 # Without these a stalled Gemini call leaves the app on "Planning…" forever. On a timeout
@@ -114,6 +117,7 @@ class GeminiAgent:
 
         self.requested = (model or "").strip()
         self.model = _working_model.get(self.requested, "")
+        self.answered_by = ""  # model behind the latest reply (differs from self.model after a failover)
         self.client = client or genai.Client(api_key=api_key, http_options=http_options(api_version))
 
     def _candidates(self) -> list[str]:
@@ -132,30 +136,55 @@ class GeminiAgent:
         return sorted(found, key=lambda n: ("preview" in n or "exp" in n, n))
 
     def _generate(self, contents: list, config: Any):
-        """generate_content on the first model that exists; remembers it for later turns."""
+        """generate_content on the first model that answers.
+
+        404 (unknown or retired name) and 429/503 (out of quota or overloaded) move on to the
+        next model; any other error is raised and run_turn falls back to the offline planner.
+        The first model that exists stays preferred for later calls, so a busy spell on the
+        newest model doesn't pin the app to an older one.
+        """
         from google.genai import errors
 
-        if self.model:
-            return self.client.models.generate_content(model=self.model, contents=contents, config=config)
+        preferred = self.model
+        pending = [n for n in [preferred, *self._candidates()] if n and n not in _missing_models]
+        pending = list(dict.fromkeys(pending))
         tried: list[str] = []
-        pending = self._candidates()
+        busy: Exception | None = None
         discovered = False
-        while True:
-            if not pending and not discovered:
-                discovered = True
-                pending = self._discover(tried)
-            if not pending:
-                raise RuntimeError("No Gemini model available to this API key (tried " + ", ".join(tried) + ")")
-            name = pending.pop(0)
-            try:
-                response = self.client.models.generate_content(model=name, contents=contents, config=config)
-            except errors.ClientError as exc:
-                if exc.code == 404:  # unknown or retired model name: try the next one
-                    tried.append(name)
+        try:
+            while len(tried) < MAX_MODEL_TRIES:
+                if not pending and not discovered:
+                    discovered = True
+                    pending = [n for n in self._discover(tried) if n not in _missing_models]
+                if not pending:
+                    break
+                name = pending.pop(0)
+                tried.append(name)
+                try:
+                    response = self.client.models.generate_content(model=name, contents=contents, config=config)
+                except errors.APIError as exc:
+                    if exc.code == 404:
+                        _missing_models.add(name)
+                        if name == preferred:
+                            preferred = ""
+                        continue
+                    if exc.code not in _BUSY:
+                        raise
+                    busy = exc  # the model exists but can't answer right now: try another
+                    preferred = preferred or name
                     continue
-                raise
-            self.model = _working_model[self.requested] = name
-            return response
+                preferred = preferred or name
+                self.answered_by = name
+                return response
+        finally:
+            self.model = preferred
+            if preferred:
+                _working_model[self.requested] = preferred
+            else:
+                _working_model.pop(self.requested, None)
+        if busy:
+            raise busy
+        raise RuntimeError("No Gemini model available to this API key (tried " + ", ".join(tried) + ")")
 
     def run(self, history: list[dict], message: str, toolbox: Toolbox, defaults: dict,
             current_plan: dict | None) -> str:
@@ -492,7 +521,7 @@ def run_turn(message: str, history: list[dict], *, api_key: str = "", model: str
         try:
             agent = GeminiAgent(api_key, model, client=gemini_client)
             reply = agent.run(history, message, toolbox, defaults, current_plan)
-            return TurnResult(reply, toolbox.trace, toolbox.plan, mode="gemini", model=agent.model)
+            return TurnResult(reply, toolbox.trace, toolbox.plan, mode="gemini", model=agent.answered_by)
         except Exception as exc:  # network, quota, bad key, model name...
             notice = f"Gemini was unavailable ({type(exc).__name__}: {str(exc)[:160]}), so the offline planner answered."
             toolbox = Toolbox(defaults=defaults, on_call=on_step)

@@ -38,7 +38,7 @@ user message ─▶ Gemini (system prompt + 9 tool declarations)
 | `packing_list` | Checklist from destination tags, season and trip length |
 | `convert_currency` | Converts between INR and 30+ currencies |
 
-If Gemini is unreachable (bad key, quota, network) or too slow (45 s per call, 100 s per turn), the turn is answered by the offline agent and the reply says so.
+If a Gemini model is overloaded (503) or out of quota (429), the agent moves on to the next Flash model and still answers; the newest model stays first in line for later turns. If no model can answer (bad key, network) or Gemini is too slow (45 s per call, 100 s per turn), the turn is answered by the offline agent and the reply says so.
 
 ## Run locally
 
@@ -77,7 +77,7 @@ Or paste a key into the sidebar — it's kept only for that browser session. Get
 | Secret / env var | Default | Purpose |
 |---|---|---|
 | `GEMINI_API_KEY` (or `GOOGLE_API_KEY`) | — | Switches on the Gemini agent |
-| `GEMINI_MODEL` | automatic | Pin a Gemini model. If unset (or the name is retired), the agent tries current Flash models and then asks the API which models your key can use |
+| `GEMINI_MODEL` | automatic | Pin a Gemini model. If unset (or the name is retired, overloaded or out of quota), the agent tries current Flash models and then asks the API which models your key can use |
 
 ## Project structure
 
@@ -94,7 +94,7 @@ tripfoundry/
 └── fmt.py              Indian-style ₹ formatting
 data/                   The dataset (CSV is the source of truth)
 tools/                  Scripts that regenerate data/ from curated sources
-tests/                  115 pytest tests
+tests/                  121 pytest tests
 vercel.json             Redirects the old Vercel URL to the Streamlit app (no build)
 ```
 
@@ -117,7 +117,7 @@ pip install -r requirements-dev.txt
 pytest
 ```
 
-115 tests cover dataset integrity, a plan for every country × style × length, cost ordering (Budget < Standard < Luxury for all 40 countries), the parser, every tool, the Gemini loop (faked with real SDK response objects: tool calls, function responses, round limit, retired-model fallback, timeouts and offline fallback) and an end-to-end Streamlit `AppTest`.
+121 tests cover dataset integrity, a plan for every country × style × length, cost ordering (Budget < Standard < Luxury for all 40 countries), the parser, every tool, the Gemini loop (faked with real SDK response objects: tool calls, function responses, round limit, retired-model and busy-model failover, timeouts and offline fallback) and an end-to-end Streamlit `AppTest`.
 
 ## License
 
