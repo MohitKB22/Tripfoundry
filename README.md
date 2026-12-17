@@ -4,10 +4,6 @@ Tell it where, how long and your budget. The agent searches flights, hotels, wea
 
 Built with **Streamlit** and **Google Gemini** (function calling), on a curated dataset of **40 countries, 211 cities, 400 hotels, 314 attractions and 1,764 flight fares** from six Indian cities.
 
-**Live app:** [tripfoundry.streamlit.app](https://tripfoundry.streamlit.app)
-
-![Tripfoundry: chat with the agent on the left, live trip plan on the right](docs/screenshot.png)
-
 ---
 
 ## Features
