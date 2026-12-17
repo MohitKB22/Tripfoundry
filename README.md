@@ -42,7 +42,7 @@ user message ─▶ Gemini (system prompt + 9 tool declarations)
 | `packing_list` | Checklist from destination tags, season and trip length |
 | `convert_currency` | Converts between INR and 30+ currencies |
 
-If Gemini is unreachable (bad key, quota, network), the turn is answered by the offline agent and the reply says so.
+If Gemini is unreachable (bad key, quota, network) or too slow (45 s per call, 100 s per turn), the turn is answered by the offline agent and the reply says so.
 
 ## Run locally
 
@@ -98,7 +98,7 @@ tripfoundry/
 └── fmt.py              Indian-style ₹ formatting
 data/                   The dataset (CSV is the source of truth)
 tools/                  Scripts that regenerate data/ from curated sources
-tests/                  112 pytest tests
+tests/                  115 pytest tests
 vercel.json             Redirects the old Vercel URL to the Streamlit app (no build)
 ```
 
@@ -121,7 +121,7 @@ pip install -r requirements-dev.txt
 pytest
 ```
 
-112 tests cover dataset integrity, a plan for every country × style × length, cost ordering (Budget < Standard < Luxury for all 40 countries), the parser, every tool, the Gemini loop (faked with real SDK response objects: tool calls, function responses, round limit, retired-model fallback and offline fallback) and an end-to-end Streamlit `AppTest`.
+115 tests cover dataset integrity, a plan for every country × style × length, cost ordering (Budget < Standard < Luxury for all 40 countries), the parser, every tool, the Gemini loop (faked with real SDK response objects: tool calls, function responses, round limit, retired-model fallback, timeouts and offline fallback) and an end-to-end Streamlit `AppTest`.
 
 ## License
 

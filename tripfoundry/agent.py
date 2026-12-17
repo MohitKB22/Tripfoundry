@@ -14,6 +14,7 @@ the tool trace and the latest plan.
 from __future__ import annotations
 
 import re
+import time
 from dataclasses import dataclass, field
 from datetime import date
 from typing import Any, Callable
@@ -31,6 +32,11 @@ _NOT_CHAT_MODELS = ("image", "tts", "live", "audio", "embedding", "transcribe", 
 _working_model: dict[str, str] = {}  # requested model -> model that answered, reused across turns
 MAX_TOOL_ROUNDS = 6
 HISTORY_TURNS = 12
+# Without these a stalled Gemini call leaves the app on "Planning…" forever. On a timeout
+# the turn raises, and run_turn answers with the offline planner instead.
+REQUEST_TIMEOUT_S = 45   # one generate_content / models.list call
+TURN_BUDGET_S = 100      # no new Gemini round starts after this much of the turn has passed
+_clock = time.monotonic  # swapped out in tests
 
 
 @dataclass
@@ -95,16 +101,20 @@ def system_prompt(defaults: dict, current_plan: dict | None) -> str:
 # --------------------------------------------------------------------------- Gemini
 
 
+def http_options(api_version: str = API_VERSION) -> Any:
+    from google.genai import types
+
+    return types.HttpOptions(api_version=api_version or API_VERSION, timeout=REQUEST_TIMEOUT_S * 1000)  # ms
+
+
 class GeminiAgent:
     def __init__(self, api_key: str, model: str = DEFAULT_MODEL, client: Any = None,
                  api_version: str = API_VERSION):
         from google import genai  # imported lazily so the offline mode needs no SDK
-        from google.genai import types
 
         self.requested = (model or "").strip()
         self.model = _working_model.get(self.requested, "")
-        self.client = client or genai.Client(
-            api_key=api_key, http_options=types.HttpOptions(api_version=api_version or API_VERSION))
+        self.client = client or genai.Client(api_key=api_key, http_options=http_options(api_version))
 
     def _candidates(self) -> list[str]:
         names = [self.requested, *MODEL_CANDIDATES]
@@ -168,7 +178,10 @@ class GeminiAgent:
                 contents.append(types.Content(role=role, parts=[types.Part.from_text(text=turn["content"])]))
         contents.append(types.Content(role="user", parts=[types.Part.from_text(text=message)]))
 
+        started = _clock()
         for round_no in range(MAX_TOOL_ROUNDS + 1):
+            if round_no and _clock() - started > TURN_BUDGET_S:
+                raise TimeoutError(f"no answer within {TURN_BUDGET_S} s")
             if round_no == MAX_TOOL_ROUNDS:
                 # Out of tool rounds: ask for a final answer from what has been gathered.
                 config.tool_config = types.ToolConfig(

@@ -140,6 +140,28 @@ def test_no_model_available_falls_back_to_offline():
     assert result.plan["country"] == "United Arab Emirates"
 
 
+def test_gemini_client_has_a_request_timeout():
+    agent = GeminiAgent("test-key")  # real SDK client; nothing is sent until a call is made
+    assert agent_module.http_options().timeout == agent_module.REQUEST_TIMEOUT_S * 1000
+    assert agent.client._api_client._http_options.timeout == agent_module.REQUEST_TIMEOUT_S * 1000
+
+
+def test_slow_gemini_turn_falls_back_to_offline(monkeypatch):
+    ticks = iter([0, agent_module.TURN_BUDGET_S + 1])  # second round starts after the budget
+    monkeypatch.setattr(agent_module, "_clock", lambda: next(ticks))
+    client = FakeClient([_call("get_weather", {"destination": "Bali"}, "c1"), _text("too late")])
+    result = run_turn("plan 4 days in bali", [], gemini_client=client)
+    assert result.mode == "offline" and "TimeoutError" in result.notice
+    assert len(client.models.requests) == 1
+    assert result.plan and result.plan["country"] == "Indonesia"
+
+
+def test_gemini_request_timeout_falls_back_to_offline():
+    client = FakeClient([TimeoutError("read timed out")])
+    result = run_turn("plan 3 days in dubai", [], gemini_client=client)
+    assert result.mode == "offline" and "read timed out" in result.notice
+
+
 def test_other_api_errors_are_not_treated_as_missing_models():
     quota = errors.ClientError(429, {"error": {"code": 429, "status": "RESOURCE_EXHAUSTED", "message": "quota"}})
     client = FakeClient([quota])
