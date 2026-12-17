@@ -4,6 +4,8 @@ Tell it where, how long and your budget. The agent searches flights, hotels, wea
 
 Built with **Streamlit** and **Google Gemini** (function calling), on a curated dataset of **40 countries, 211 cities, 400 hotels, 314 attractions and 1,764 flight fares** from six Indian cities.
 
+**Live app:** [tripfoundry.streamlit.app](https://tripfoundry.streamlit.app)
+
 ![Tripfoundry: chat with the agent on the left, live trip plan on the right](docs/screenshot.png)
 
 ---
@@ -72,6 +74,8 @@ Or paste a key into the sidebar — it's kept only for that browser session. Get
    (Skip this to deploy in offline mode; you can add the key later from the app's settings.)
 5. Click **Save**, then **Deploy**. The first build takes a few minutes.
 
+**Why there's a `vercel.json`:** the repo is still linked to a Vercel project from the earlier web version. Vercel can't host a Streamlit server, so `vercel.json` skips the build and redirects `agentic-travel-planner.vercel.app` to the Streamlit app — old links keep working and the Vercel check stays green.
+
 ## Configuration
 
 | Secret / env var | Default | Purpose |
@@ -95,6 +99,7 @@ tripfoundry/
 data/                   The dataset (CSV is the source of truth)
 tools/                  Scripts that regenerate data/ from curated sources
 tests/                  112 pytest tests
+vercel.json             Redirects the old Vercel URL to the Streamlit app (no build)
 ```
 
 ## Dataset
